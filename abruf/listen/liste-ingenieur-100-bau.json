@@ -1,0 +1,464 @@
+{
+ "quelle": "liste-ingenieur-100-bau",
+ "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
+ "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
+ "abgerufen": "2026-12-13",
+ "koepfe": [
+  "Top Beiträge",
+  "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
+  "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
+  "Audi plant erstes US-Werk: Wie viel Autoindustrie bleibt noch in Deutschland?",
+  "Altautos werden bisher von Hand zerlegt, jetzt sollen Roboter die intakten Teile retten",
+  "Weniger als 8000 Autos verkauft: Jetzt soll China-Technik Maserati retten",
+  "Bautechnik und mehr",
+  "1. Bauprojekt-Management",
+  "2. Baustoffe und -elemente",
+  "3. Datenerfassung und Sensorik",
+  "4. Einkauf und Beschaffung",
+  "5. Entwurf und Modellierung",
+  "6. Fahrzeuge und Geräte",
+  "7. Kommunikation und Kontakte",
+  "8. Planung, Auslegung, Bauprozesse",
+  "9. Immobilien und Wohnen",
+  "Ihre Vorschläge: Einfach per E-Mail senden!",
+  "Empfehlung der Redaktion – das könnte Sie auch interessieren:",
+  "Start-up-Unternehmen",
+  "Ein Beitrag von:",
+  "Verwandte Artikel",
+  "Verstecktes Bauland: KI macht sichtbar, wo noch gebaut werden kann",
+  "Wie digitale Zwillinge Schäden verhindern",
+  "„Bauen braucht eine neue Datenkultur“",
+  "Neuer Standard IDS v1.0 von buildingSMART",
+  "Green-BIM Award für KI-gestützte Nachhaltigkeitsbewertung von Gebäuden",
+  "Historische Entwicklung der Digitalisierung im Bauwesen",
+  "Stellenangebote im Bereich Immobilien, Bau, Finanzierung",
+  "Weitere Artikel",
+  "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
+  "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
+  "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
+  "Audi plant erstes US-Werk: Wie viel Autoindustrie bleibt noch in Deutschland?",
+  "Altautos werden bisher von Hand zerlegt, jetzt sollen Roboter die intakten Teile retten",
+  "Das könnte Sie auch interessieren",
+  "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
+  "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
+  "Erdbebensicher bauen: Die klugen Tricks gegen Erdstöße",
+  "Das Kolosseum in Rom: Darum war es technisch seiner Zeit weit voraus",
+  "Firmenprofile",
+  "Inhalte merken"
+ ],
+ "links": [
+  {
+   "text": "Zum Inhalt springen",
+   "url": "https://www.ingenieur.de/100-bau-start-ups-die-sie-kennen-sollten-a332b269-cbcc-4280-bf6a-d2310ad01daf/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
+   "extern": false
+  },
+  {
+   "text": "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
+   "url": "https://www.ingenieur.de/bis-zu-500-mio-fur-wasserstoff-forschung-die-technik-ist-serienreif-doch-es-fehlen-die-kaufer-fcccd206-95f6-4ebd-ac5f-0c8a292469c2/",
+   "extern": false
+  },
+  {
+   "text": "Maschinenbau",
+   "url": "https://www.ingenieur.de/maschinenbau/",
+   "extern": false
+  },
+  {
+   "text": "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
+   "url": "https://www.ingenieur.de/24-mehr-auftrage-wie-der-ki-boom-den-deutschen-werkzeugmaschinenbau-anschiebt-520651dc-f38d-4bf2-8b3d-1da568fc467b/",
+   "extern": false
+  },
+  {
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
+   "extern": false
+  },
+  {
+   "text": "Audi plant erstes US-Werk: Wie viel Autoindustrie bleibt noch in Deutschland?",
+   "url": "https://www.ingenieur.de/audi-plant-erstes-us-werk-wie-viel-autoindustrie-bleibt-noch-in-deutschland-1d1a490b-52cb-4719-8a9d-4d6907189626/",
+   "extern": false
+  },
+  {
+   "text": "Automatisierung & Robotik",
+   "url": "https://www.ingenieur.de/automatisierung-robotik/",
+   "extern": false
+  },
+  {
+   "text": "Altautos werden bisher von Hand zerlegt, jetzt sollen Roboter die intakten Teile retten",
+   "url": "https://www.ingenieur.de/altautos-werden-bisher-von-hand-zerlegt-jetzt-sollen-roboter-die-intakten-teile-retten-1e8387ca-5b44-4718-a600-4cebd3e8ff52/",
+   "extern": false
+  },
+  {
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
+   "extern": false
+  },
+  {
+   "text": "Weniger als 8000 Autos verkauft: Jetzt soll China-Technik Maserati retten",
+   "url": "https://www.ingenieur.de/weniger-als-8000-autos-verkauft-jetzt-soll-china-technik-maserati-retten-5d945b1a-eb7f-43a9-a1ba-ff5e22182059/",
+   "extern": false
+  },
+  {
+   "text": "E-Paper (öffnet in neuem Fenster)",
+   "url": "https://e-paper.vdi-fachmedien.de/",
+   "extern": true
+  },
+  {
+   "text": "eLibrary (öffnet in neuem Fenster)",
+   "url": "https://elibrary.vdi-verlag.de/",
+   "extern": true
+  },
+  {
+   "text": "Nichts mehr verpassen: Hier geht‘s zur Newsletter-Anmeldung (öffnet in neuem Fenster)",
+   "url": "https://www.ingenieur.de/newsletter/",
+   "extern": false
+  },
+  {
+   "text": "Zum Autorenprofil",
+   "url": "https://www.ingenieur.de/autoren/sladmin/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Verstecktes Bauland: KI macht sichtbar, wo noch gebaut werden kann",
+   "url": "https://www.ingenieur.de/verstecktes-bauland-ki-macht-sichtbar-wo-noch-gebaut-werden-kann-6de62db5-da24-480f-ab7d-39c8e4842bd6/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Wie digitale Zwillinge Schäden verhindern",
+   "url": "https://www.ingenieur.de/wie-digitale-zwillinge-schaeden-verhindern-50b2f1c9-81ef-456b-97bd-ebd0fc0477a1/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "„Bauen braucht eine neue Datenkultur“",
+   "url": "https://www.ingenieur.de/bauen-braucht-eine-neue-datenkultur-84aad01a-50fd-458e-9b99-008a977614a8/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Neuer Standard IDS v1.0 von buildingSMART",
+   "url": "https://www.ingenieur.de/neuer-standard-ids-v1-0-von-buildingsmart-46becd27-fe24-4c77-a8c9-d61cbd38f895/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Green-BIM Award für KI-gestützte Nachhaltigkeitsbewertung von Gebäuden",
+   "url": "https://www.ingenieur.de/green-bim-award-fuer-ki-gestuetzte-nachhaltigkeitsbewertung-von-gebaeuden-dd287a9b-c945-4200-8c92-45a29da9d5bc/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Historische Entwicklung der Digitalisierung im Bauwesen",
+   "url": "https://www.ingenieur.de/historische-entwicklung-der-digitalisierung-im-bauwesen-94e3e848-032a-4aab-aec9-05628545e298/",
+   "extern": false
+  },
+  {
+   "text": "Immobilien, Bau, Finanzierung Jobs (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/jobs--fuer-immobilien-bau-finanzierung?q=Immobilien%2C%20Bau%2C%20Finanzierung",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Cost Engineer (w/m/d) bei WITTENSTEIN cyber motor GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/cost-engineer-w-m-d-064685998?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leiter Spezialisten im Bereich Neubau und Sanierung (m/w/d) bei HOWOGE Wohnungsbaugesellschaft mbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leiter-spezialisten-im-bereich-neubau-und-sanierung-m-w-d-064991067?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieurin / Bauingenieur (w/m/d) für den Bereich Straßenbau bei Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieurin-bauingenieur-w-m-d-fuer-den-bereich-strassenbau-064601882?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leitung für das Amt Städte- und Hochbau (m/w/d) bei Gemeinde Heddesheim (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/leitung-fuer-das-amt-staedte-und-hochbau-m-w-d-064614362?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauprojektleiter (m/w/d) bei Allbau Managementgesellschaft mbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauprojektleiter-m-w-d-064614389?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Forschungsingenieur im Vessel LAB (m/w/d) bei TKMS GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/forschungsingenieur-im-vessel-lab-m-w-d-064584433?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Abteilungsleiter Planung (m/w/d) Reihenhäuser bei weisenburger bau GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/abteilungsleiter-planung-m-w-d-reihenhaeuser-064621286?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur (m/w/d) Betrieb, Schwerpunkt Betreuung der Autobahnmeistereien bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-m-w-d-betrieb-schwerpunkt-betreuung-der-autobahnmeistereien-064731797?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieurin (w/m/d) für die Projektleitung Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieurin-w-m-d-fuer-die-projektleitung-konstruktiver-ingenieurbau-064825188?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Mitarbeiter Wohnungswirtschaft Technik (m/w/d) bei Wohnungsbaugenossenschaft Zukunft eG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/mitarbeiter-wohnungswirtschaft-technik-m-w-d-064908636?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Leiterin (all genders) IT-Security-Team (Security Operations & Governance) bei Stadtreinigung Hamburg Anstalt des öffentlichen Rechts (öffnet in neuem F",
+   "url": "https://jobs.ingenieur.de/job/leiterin-all-genders-it-security-team-security-operations-governance-064908873?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Sachbearbeiter Hochbau (m/w/d) bei Große Kreisstadt Radeberg (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/sachbearbeiter-hochbau-m-w-d-064909493?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Produktmanager – Infantry Fighting Systems (w/m/d) bei HENSOLDT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/produktmanager-infantry-fighting-systems-w-m-d-064655960?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur/in oder Techniker/in für unseren Straßenbau und unsere Ingenieurbauwerke (w/m/d) bei Stadt Hemer (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-in-oder-techniker-in-fuer-unseren-strassenbau-und-unsere-ingenieurbauwerke-w-m-d-064666063?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur / Techniker (m/w/d) HKLS im Bundesbau bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-techniker-m-w-d-hkls-im-bundesbau-064759468?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiterin (w/m/d) Tunnelbauprojekte bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiterin-w-m-d-tunnelbauprojekte-064825186?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieurin (m/w/d) für Raumlufttechnik bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieurin-m-w-d-fuer-raumlufttechnik-064759467?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
+   "url": "https://www.ingenieur.de/5-t-baumaschine-tanzt-mit-hilfe-von-ki-auf-zwei-raedern-wofuer-ist-das-gut-b9632eb5-4998-4166-b8ce-57a55d37ecb5/",
+   "extern": false
+  },
+  {
+   "text": "Digitalisierung Bau",
+   "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+   "url": "https://www.ingenieur.de/sie-ist-nur-23-cm-gross-und-sucht-selbststaendig-nach-rissen-in-bruecken-ddacd0fe-df20-4f24-b92c-bb415f1f5a7d/",
+   "extern": false
+  },
+  {
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
+   "extern": false
+  },
+  {
+   "text": "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
+   "url": "https://www.ingenieur.de/bis-zu-500-mio-fur-wasserstoff-forschung-die-technik-ist-serienreif-doch-es-fehlen-die-kaufer-fcccd206-95f6-4ebd-ac5f-0c8a292469c2/",
+   "extern": false
+  },
+  {
+   "text": "Maschinenbau",
+   "url": "https://www.ingenieur.de/maschinenbau/",
+   "extern": false
+  },
+  {
+   "text": "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
+   "url": "https://www.ingenieur.de/24-mehr-auftrage-wie-der-ki-boom-den-deutschen-werkzeugmaschinenbau-anschiebt-520651dc-f38d-4bf2-8b3d-1da568fc467b/",
+   "extern": false
+  },
+  {
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
+   "extern": false
+  },
+  {
+   "text": "Audi plant erstes US-Werk: Wie viel Autoindustrie bleibt noch in Deutschland?",
+   "url": "https://www.ingenieur.de/audi-plant-erstes-us-werk-wie-viel-autoindustrie-bleibt-noch-in-deutschland-1d1a490b-52cb-4719-8a9d-4d6907189626/",
+   "extern": false
+  },
+  {
+   "text": "Automatisierung & Robotik",
+   "url": "https://www.ingenieur.de/automatisierung-robotik/",
+   "extern": false
+  },
+  {
+   "text": "Altautos werden bisher von Hand zerlegt, jetzt sollen Roboter die intakten Teile retten",
+   "url": "https://www.ingenieur.de/altautos-werden-bisher-von-hand-zerlegt-jetzt-sollen-roboter-die-intakten-teile-retten-1e8387ca-5b44-4718-a600-4cebd3e8ff52/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
+   "url": "https://www.ingenieur.de/millionen-tonnen-stein-so-bauten-die-aegypter-ihre-pyramiden-b23fb53f-ba4d-4984-acca-a0ef5ad32cc4/",
+   "extern": false
+  },
+  {
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
+   "extern": false
+  },
+  {
+   "text": "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
+   "url": "https://www.ingenieur.de/notre-dame-paris-heute-tagebuch-des-wiederaufbaus-bc964f53-9e7f-4321-b4df-776b3635d388/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Erdbebensicher bauen: Die klugen Tricks gegen Erdstöße",
+   "url": "https://www.ingenieur.de/erdbebensicher-bauen-die-klugen-tricks-gegen-erdstoesse-48bddf62-cf70-4bc6-8027-84452d399bcb/",
+   "extern": false
+  },
+  {
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
+   "extern": false
+  },
+  {
+   "text": "Das Kolosseum in Rom: Darum war es technisch seiner Zeit weit voraus",
+   "url": "https://www.ingenieur.de/das-kolosseum-in-rom-darum-war-es-technisch-seiner-zeit-weit-voraus-7bfdf515-c210-4765-aab3-befed2d66496/",
+   "extern": false
+  },
+  {
+   "text": "Alle Arbeitgeber",
+   "url": "https://www.ingenieur.de/firmenprofile/",
+   "extern": false
+  },
+  {
+   "text": "ATP architekten ingenieure",
+   "url": "https://www.ingenieur.de/firmenprofile/atp-architekten-ingenieure/",
+   "extern": false
+  },
+  {
+   "text": "Mooser EMC Technik GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/mooser-emc-technik-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "TenneT TSO GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/tennet-tso-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "TKMS GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/tkms-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Akkodis",
+   "url": "https://www.ingenieur.de/firmenprofile/akkodis/",
+   "extern": false
+  },
+  {
+   "text": "SKF Deutschland",
+   "url": "https://www.ingenieur.de/firmenprofile/skf-deutschland/",
+   "extern": false
+  },
+  {
+   "text": "ecb | energie.concept.bayern. GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/ecb-energie-concept-bayern-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Unilever",
+   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
+   "extern": false
+  },
+  {
+   "text": "telent GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/telent-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Deutsche Energie-Agentur GmbH (dena)",
+   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
+   "extern": false
+  },
+  {
+   "text": "Beckhoff Automation",
+   "url": "https://www.ingenieur.de/firmenprofile/beckhoff-automation/",
+   "extern": false
+  },
+  {
+   "text": "REMBE® GmbH Safety + Control",
+   "url": "https://www.ingenieur.de/firmenprofile/rember-gmbh-safety-control/",
+   "extern": false
+  }
+ ],
+ "eintraege": [],
+ "firmen": []
+}

@@ -1,0 +1,2886 @@
+{
+ "quelle": "liste-groundbreakers",
+ "name": "GROUNDBREAKERS – Start-ups",
+ "url": "https://groundbreakers.io/en",
+ "abgerufen": "2026-12-13",
+ "koepfe": [
+  "What brings you here?",
+  "From pitch deck to paying customer",
+  "From idea to running pilot",
+  "From MVP to market maturity",
+  "GROUNDBREAKERS Accelerator",
+  "Investment Readiness",
+  "International Batch",
+  "European Challenge",
+  "GROUNDBREAKERS Alumni",
+  "Nice to meet you",
+  "AECO Hackathon @BAU 2027",
+  "Bauen der Zukunft – Heilbronn",
+  "Bauen der Zukunft – Berlin",
+  "Bauen der Zukunft – Hamburg",
+  "Your Innovation­Department",
+  "Venture Clienting",
+  "GROUNDBREAKERS Tool",
+  "Our Services",
+  "Become a Partner",
+  "Our Partners",
+  "Knowledge, network and formats – open to the whole ecosystem",
+  "Events",
+  "Trend Radar",
+  "Success Stories",
+  "Podcast",
+  "European GROUNDBREAKERS Challenge",
+  "Magazine",
+  "What's new at GROUNDBREAKERS",
+  "5 reasons to attend the GROUNDBREAKERS Summit",
+  "Kickoff for Accelerator Batch #3",
+  "AI revolution on fast-forward: PELICAD & WOLFF & MÜLLER",
+  "Who's behind it",
+  "About GROUNDBREAKERS",
+  "The Ecosystem",
+  "Our Advisory Board",
+  "What our partners say about working with us",
+  "Become a GROUNDBREAKER",
+  "Stay Up to Date",
+  "What to expect at the GROUNDBREAKERS Accelerator",
+  "Close relationships with corporates & investors",
+  "Initiation of PoC projects",
+  "Tailored to the industry",
+  "Honest 1:1 coaching",
+  "Learn from other founders",
+  "Compatible with your daily work",
+  "Your direct line into the construction and real estate industry",
+  "We connect you directly with companies",
+  "What you get with us",
+  "Pilot projects instead of PowerPoint",
+  "Stages where you get seen",
+  "Know-how that makes you faster",
+  "Access to capital",
+  "Test your solution in real labs",
+  "Are you a fit for us?",
+  "Free.And you give up no equity",
+  "Who we're looking for in the GROUNDBREAKERS Accelerator",
+  "Requirements",
+  "Your focus areas",
+  "Good to know",
+  "Bring your solution into practice",
+  "Most founders lose their investors before the pitch",
+  "Standard VC playbooks aren't built for this",
+  "When you raise doesn't matter.Being ready does",
+  "Build the asset base now",
+  "Compress 6 months into 6 weeks",
+  "Prevent the round from stalling",
+  "The GROUNDBREAKERS Funding House",
+  "Pitch Day",
+  "Masterclass M3–M7",
+  "M1–M2",
+  "Five modules.One investment-ready company",
+  "Funding Strategy & Target Map",
+  "Financial Plan & Cap Table",
+  "Pitch Deck & Narrative",
+  "Data Room & Operational Readiness",
+  "Investor Outreach & Negotiation",
+  "The ConTech Capital Stack",
+  "Non-dilutive",
+  "Strategic / Corporate",
+  "Specialist VCs",
+  "Generalists",
+  "Bring your solution into practice",
+  "What is the Hi Tech! Startup Welcome Package?",
+  "Who runs it",
+  "What it is",
+  "New in Batch #11",
+  "Two phases – remote first,then on-site in Stuttgart",
+  "4 weeks. Zero friction. Maximum alignment.",
+  "10 days in Stuttgart. Where deals and foundations are made.",
+  "Meet our corporate partners",
+  "Key dates at a glance",
+  "Application deadline",
+  "Phase 1 / Remote",
+  "Phase 2 / On-Site Stuttgart",
+  "Good to know",
+  "Ask Nelly",
+  "Anyone can google startups. Finding the right ones is different.",
+  "What the GROUNDBREAKERS Tool can do",
+  "Discover relevant startups",
+  "Capture innovation needs",
+  "Evaluate with confidence",
+  "Manage pilot projects",
+  "Assess the business case",
+  "Innovate together",
+  "Bring in industry experts",
+  "Why the tool is worth it for your company",
+  "Save time",
+  "Better decisions",
+  "Built with and for partners",
+  "Three steps to the right startup",
+  "Define your search field",
+  "Get your selection",
+  "Start the conversation",
+  "Good to know",
+  "Get to know the GROUNDBREAKERS Tool",
+  "AI-RE",
+  "Arctis AI",
+  "Azekura",
+  "bimeto",
+  "brixl",
+  "dcarbonize",
+  "Diafania",
+  "Earth Tech Materials",
+  "EcoTool",
+  "Flinq",
+  "focused ai",
+  "Foldcast",
+  "Fünf Prozent",
+  "GreyLoop",
+  "HeatPump23",
+  "Hempstatic",
+  "Lastbim",
+  "Make a BIM",
+  "MayimFlow",
+  "Metroc",
+  "Myceen",
+  "Natstruct AG",
+  "OnSite Solutions",
+  "Pelicad",
+  "Planlabs",
+  "powerIO",
+  "RefinemySite.ai",
+  "revitalyze",
+  "Timber Carbon",
+  "VisioPlan",
+  "VOUND",
+  "Vyzn",
+  "Xplora",
+  "3D-bautec",
+  "Aithon Robotics",
+  "Arctis AI",
+  "Azekura",
+  "bimeto",
+  "Carbonaide",
+  "CMiD",
+  "CO2Materials",
+  "Diafania",
+  "Drilltek Systems",
+  "Ekotekt",
+  "Foldcast",
+  "Hempstatic",
+  "Impact Build",
+  "Kalz",
+  "LAYERED",
+  "MayimFlow",
+  "MELT",
+  "Monco.ai",
+  "Myceen",
+  "MycoLutions",
+  "Nanolope",
+  "powerIO",
+  "RefinemySite.ai",
+  "ReWorth Blocks",
+  "Sitegeist",
+  "Timber Carbon",
+  "VOUND",
+  "Wallrus",
+  "Xplora",
+  "Aithon Robotics",
+  "Azekura",
+  "bimeto",
+  "CMiD",
+  "Diafania",
+  "Drilltek Systems",
+  "Earth Tech Materials",
+  "Effinigo",
+  "energieleser",
+  "Hempstatic",
+  "Hydrop systems",
+  "Make a BIM",
+  "MayimFlow",
+  "Myceen",
+  "OnSite Solutions",
+  "Otter Energy Trading",
+  "powerIO",
+  "TALPA-Inspection",
+  "Wallrus",
+  "Xplora",
+  "Abnoba",
+  "Azekura",
+  "bimeto",
+  "CMiD",
+  "GreyLoop",
+  "LAYERED",
+  "Make a BIM",
+  "Optocycle",
+  "Rement",
+  "Find 1200+ more startups in our GROUNDBREAKERS Tool",
+  "Team",
+  "Interested in AI-RE?",
+  "Team",
+  "Interested in Arctis AI?",
+  "Team",
+  "Interested in bimeto?",
+  "Team",
+  "Interested in brixl?",
+  "Team",
+  "Interested in CMiD?",
+  "Team",
+  "Interested in CO2Materials?",
+  "Team",
+  "Interested in Azekura?",
+  "Team",
+  "Interested in energieleser?",
+  "Team",
+  "Interested in Kalz?",
+  "Team",
+  "Interested in OnSite Solutions?",
+  "Team",
+  "Interested in Planlabs?",
+  "Team",
+  "Interested in powerIO?",
+  "Team",
+  "Interested in RefinemySite.ai?",
+  "Team",
+  "Interested in ReWorth Blocks?",
+  "Team",
+  "Interested in TALPA-Inspection?",
+  "Team",
+  "Interested in VisioPlan?",
+  "Team",
+  "Interested in VOUND?",
+  "Team",
+  "Interested in GreyLoop?",
+  "Team",
+  "Interested in LAYERED?",
+  "Team",
+  "Interested in Aithon Robotics?",
+  "Team",
+  "Interested in Timber Carbon?",
+  "Team",
+  "Interested in Myceen?",
+  "Team",
+  "Interested in Foldcast?",
+  "Team",
+  "Interested in Xplora?",
+  "Team",
+  "Interested in Carbonaide?",
+  "Team",
+  "Interested in Hempstatic?",
+  "Team",
+  "Interested in Wallrus?",
+  "Team",
+  "Interested in Ekotekt?",
+  "Team",
+  "Interested in Drilltek Systems?",
+  "Team",
+  "Interested in Impact Build?",
+  "Team",
+  "Interested in Earth Tech Materials?",
+  "Team",
+  "Interested in revitalyze?",
+  "Team",
+  "Interested in Make a BIM?",
+  "Team",
+  "Interested in MayimFlow?",
+  "Team",
+  "Interested in Metroc?",
+  "Team",
+  "Interested in EcoTool?",
+  "Team",
+  "Interested in dcarbonize?",
+  "Team",
+  "Interested in Diafania?",
+  "Team",
+  "Interested in Flinq?",
+  "Team",
+  "Interested in focused ai?",
+  "Team",
+  "Interested in Fünf Prozent?",
+  "Team",
+  "Interested in HeatPump23?",
+  "Team",
+  "Interested in Lastbim?",
+  "Team",
+  "Interested in Natstruct AG?",
+  "Team",
+  "Interested in Pelicad?",
+  "Team",
+  "Interested in Vyzn?",
+  "Team",
+  "Interested in 3D-bautec?",
+  "Team",
+  "Interested in MELT?",
+  "Team",
+  "Interested in Monco.ai?",
+  "Team",
+  "Interested in MycoLutions?",
+  "Team",
+  "Interested in Nanolope?",
+  "Team",
+  "Interested in Sitegeist?",
+  "Team",
+  "Interested in Effinigo?",
+  "Team",
+  "Interested in Hydrop systems?",
+  "Team",
+  "Interested in Otter Energy Trading?",
+  "Team",
+  "Interested in Abnoba?",
+  "Team",
+  "Interested in Optocycle?",
+  "Team",
+  "Interested in Rement?",
+  "One Ecosystem, Many Perspectives",
+  "Access to Startups & Innovation",
+  "Full Focus on the Industry",
+  "Neutral Platform",
+  "From Contact to Project",
+  "Our Partners",
+  "The Extended Arm of Your Innovation Department",
+  "Scouting & Matchmaking",
+  "Pilot Projects",
+  "Network & Exchange",
+  "Market Overview",
+  "Visibility & Talent",
+  "Strategy & Structure",
+  "Networking Isn't a Coincidence – It Has a Calendar",
+  "GROUNDBREAKERS Summit",
+  "Corporate Dinner",
+  "Pitch Formats",
+  "On-Site Innovation Formats",
+  "All Events at a Glance",
+  "1200+ Curated Startups. One Access Point.",
+  "What Partners Say About Working With Us",
+  "Become a Groundbreaker Now",
+  "Three areas where we make you stronger",
+  "Strategy & Structures",
+  "Venture Clienting & Platform",
+  "Network & Visibility",
+  "How a pilot project works",
+  "Focus",
+  "Selection",
+  "Pilot",
+  "Integration",
+  "What that means in practice",
+  "Ready for the first step?",
+  "Sika Deutschland",
+  "WOLFF & MÜLLER",
+  "Schwarz Campus Service",
+  "Köster",
+  "Unternehmensgruppe Metzger + Co.",
+  "MÖRK",
+  "SchwörerHaus",
+  "Werner Sobek",
+  "albrings + müller",
+  "JKM consult",
+  "Mailänder Consult",
+  "RSE+",
+  "TBF + Partner",
+  "Wurster Bau",
+  "Ready to Move the Industry Together?",
+  "Four Hurdles Where Innovation Projects Usually Get Stuck",
+  "No Overview",
+  "No Process",
+  "No Owner",
+  "No Path Into Operations",
+  "Industry Focus That Makes the Difference",
+  "Full Industry Focus",
+  "Curated, Not Random",
+  "Vendor-Neutral",
+  "Anchored in the Ecosystem",
+  "Regionally Rooted",
+  "Tailored to Your Company",
+  "GROUNDBREAKERS Tool",
+  "Scouting & Matchmaking",
+  "Pilot Projects & Venture Clienting",
+  "Network & Events",
+  "Visibility & Communication",
+  "Talent & Enablement",
+  "What Companies Often Ask Us",
+  "A First Conversation – As Equals",
+  "Hi Tech! Batch #11: International ConTech Startups Meet Stuttgart’s Construction Industry",
+  "That Was the GROUNDBREAKERS Summit 2026",
+  "Straw That Bears Loads: Topping-Out for the StrawBrick Pavilion",
+  "Renderings in Minutes Instead of Hours: VisioPlan & SchwörerHaus",
+  "How a StrawBrick is made",
+  "ConTech and PropTech Explained: Definition, Origin, Difference",
+  "5 Reasons to Attend the GROUNDBREAKERS Summit",
+  "Kickoff for Accelerator Batch #3"
+ ],
+ "links": [
+  {
+   "text": "Skip to main content",
+   "url": "https://www.groundbreakers.io/en",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Accelerator >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "View GROUNDBREAKERS Alumni >",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "To the Collaboration >",
+   "url": "https://www.groundbreakers.io/en/unternehmen",
+   "extern": false
+  },
+  {
+   "text": "Our Services >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/services",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Accelerator >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "To the Accelerator >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "To the Masterclass >",
+   "url": "https://www.groundbreakers.io/en/investment-readiness-masterclass",
+   "extern": false
+  },
+  {
+   "text": "To the International Batch >",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "To the Challenge >",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "View GROUNDBREAKERS Alumni >",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "Info & Application >",
+   "url": "https://hackathonhub.eu/aeco-bau-2027",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "+2 more events View All >",
+   "url": "https://www.groundbreakers.io/en/events",
+   "extern": false
+  },
+  {
+   "text": "Overview for Companies >",
+   "url": "https://www.groundbreakers.io/en/unternehmen",
+   "extern": false
+  },
+  {
+   "text": "How Venture Clienting works >",
+   "url": "https://www.groundbreakers.io/en/topics/venture-clienting",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Tool >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-tool",
+   "extern": false
+  },
+  {
+   "text": "All Services >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/services",
+   "extern": false
+  },
+  {
+   "text": "Request a Partnership >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "View Partners >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner",
+   "extern": false
+  },
+  {
+   "text": "All Events >",
+   "url": "https://www.groundbreakers.io/en/events",
+   "extern": false
+  },
+  {
+   "text": "To the Trend Radar >",
+   "url": "https://www.groundbreakers.io/en/topics/trend-radar",
+   "extern": false
+  },
+  {
+   "text": "View Stories >",
+   "url": "https://www.groundbreakers.io/en/topics/success-stories",
+   "extern": false
+  },
+  {
+   "text": "Listen In >",
+   "url": "https://www.groundbreakers.io/en/podcast",
+   "extern": false
+  },
+  {
+   "text": "To the Challenge >",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "To the Magazine >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "All Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "Read More >",
+   "url": "https://www.groundbreakers.io/en/magazin/5-gruende-summit",
+   "extern": false
+  },
+  {
+   "text": "Read More >",
+   "url": "https://www.groundbreakers.io/en/magazin/accelerator-batch-3",
+   "extern": false
+  },
+  {
+   "text": "Read More >",
+   "url": "https://www.groundbreakers.io/en/magazin/pelicad",
+   "extern": false
+  },
+  {
+   "text": "About us >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns",
+   "extern": false
+  },
+  {
+   "text": "About us >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns",
+   "extern": false
+  },
+  {
+   "text": "To the Ecosystem >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/oekosystem",
+   "extern": false
+  },
+  {
+   "text": "To the Advisory Board >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/beirat",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Call >",
+   "url": "https://www.groundbreakers.io/en",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Call >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=5dea16de-332b-40a5-8407-35f95ab602be",
+   "extern": true
+  },
+  {
+   "text": "Subscribe to Newsletter >",
+   "url": "https://share.hsforms.com/2rvfjnOSMSL-nlC2N6Z2WuAthq6d",
+   "extern": true
+  },
+  {
+   "text": "pilot project",
+   "url": "https://www.groundbreakers.io/en/magazin/pelicad",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Summit",
+   "url": "https://www.groundbreakers.io/en/summit",
+   "extern": false
+  },
+  {
+   "text": "Investment Readiness Program",
+   "url": "https://www.groundbreakers.io/en/investment-readiness-masterclass",
+   "extern": false
+  },
+  {
+   "text": "Labs & SpacesTest your solution in real labsFrom material testing to coworking space: through our network you have access to labs and test infrastructure at lea",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/labore-und-spaces",
+   "extern": false
+  },
+  {
+   "text": "Apply now >",
+   "url": "https://thq6d.share.hsforms.com/28GM2XiLiRmex3dXj61mEnw",
+   "extern": true
+  },
+  {
+   "text": "Accelerator 2027Apply now for the GROUNDBREAKERS Accelerator 2027 >",
+   "url": "https://thq6d.share.hsforms.com/28GM2XiLiRmex3dXj61mEnw",
+   "extern": true
+  },
+  {
+   "text": "Book a free intro session >",
+   "url": "https://meetings.hubspot.com/wimlev/meet?uuid=b0959951-a52e-4af9-b980-5b6934707dc0",
+   "extern": true
+  },
+  {
+   "text": "Investor Ready? Book an Intro Session Now >",
+   "url": "https://meetings.hubspot.com/wimlev/meet?uuid=b0959951-a52e-4af9-b980-5b6934707dc0",
+   "extern": true
+  },
+  {
+   "text": "Schedule a Call with Wim >",
+   "url": "https://meetings.hubspot.com/wimlev/meet?uuid=b0959951-a52e-4af9-b980-5b6934707dc0",
+   "extern": true
+  },
+  {
+   "text": "Stuttgart Region Economic Development Corporation (WRS)",
+   "url": "https://wrs.region-stuttgart.de",
+   "extern": true
+  },
+  {
+   "text": "Startup Welcome Package",
+   "url": "https://wesayhi.tech/startup-welcome-package",
+   "extern": true
+  },
+  {
+   "text": "Stuttgart Region Economic Development Corporation (WRS)",
+   "url": "https://wrs.region-stuttgart.de",
+   "extern": true
+  },
+  {
+   "text": "Startup Welcome Package",
+   "url": "https://wesayhi.tech/startup-welcome-package",
+   "extern": true
+  },
+  {
+   "text": "Become a partner",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Book a Demo with Frieder Lindner >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=5dea16de-332b-40a5-8407-35f95ab602be",
+   "extern": true
+  },
+  {
+   "text": "AI-REAI platform for project developmentMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/ai-re",
+   "extern": false
+  },
+  {
+   "text": "Arctis AIAI agents for tendering & procurementMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/arctis-ai",
+   "extern": false
+  },
+  {
+   "text": "AzekuraAI infrastructure for construction planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "bimetoAutomated as-built models from 3D point cloudsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/bimeto",
+   "extern": false
+  },
+  {
+   "text": "brixlCentral platform for construction tendersMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/brixl",
+   "extern": false
+  },
+  {
+   "text": "dcarbonizeSerial facade renovation for existing buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/dcarbonize",
+   "extern": false
+  },
+  {
+   "text": "DiafaniaAI for unstructured building dataMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/diafania",
+   "extern": false
+  },
+  {
+   "text": "Earth Tech MaterialsEarth Tech MaterialsBuilding materials from mining and plastic wasteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/earth-tech-materials",
+   "extern": false
+  },
+  {
+   "text": "EcoToolEcoToolLife cycle assessment from the first sketchMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/ecotool",
+   "extern": false
+  },
+  {
+   "text": "FlinqEmbedding API for construction dataMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/flinq",
+   "extern": false
+  },
+  {
+   "text": "focused aiThe AI layer for the construction and real estate industryMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/focused-ai",
+   "extern": false
+  },
+  {
+   "text": "FoldcastConcrete elements cast in paper mouldsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/foldcast",
+   "extern": false
+  },
+  {
+   "text": "Fünf ProzentOperating system for the municipal heat transitionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/fuenf-prozent",
+   "extern": false
+  },
+  {
+   "text": "GreyLoopPlatform for concrete reuseMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/greyloop",
+   "extern": false
+  },
+  {
+   "text": "HeatPump23Floor-level heat pump for existing buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/heatpump23",
+   "extern": false
+  },
+  {
+   "text": "HempstaticAcoustic elements made from hempMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/hempstatic",
+   "extern": false
+  },
+  {
+   "text": "LastbimCollaborative BIM data managementMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/lastbim",
+   "extern": false
+  },
+  {
+   "text": "Make a BIMBIM models generated automatically from drawingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/make-a-bim",
+   "extern": false
+  },
+  {
+   "text": "MayimFlowMayimFlowEarly warning for leaks in buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/mayimflow",
+   "extern": false
+  },
+  {
+   "text": "MetrocMarket data for construction and real estateMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/metroc",
+   "extern": false
+  },
+  {
+   "text": "MyceenInsulation made from myceliumMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/myceen",
+   "extern": false
+  },
+  {
+   "text": "Natstruct AGNatural fibers instead of petroleum-based materialsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/natstruct",
+   "extern": false
+  },
+  {
+   "text": "OnSite SolutionsDigitalization strategies for real estate portfoliosMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/onsite-solutions",
+   "extern": false
+  },
+  {
+   "text": "PelicadAI renderings from CAD modelsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/pelicad",
+   "extern": false
+  },
+  {
+   "text": "PlanlabsAI planning for building technologyMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/planlabs",
+   "extern": false
+  },
+  {
+   "text": "powerIODecentralized building automationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/powerio",
+   "extern": false
+  },
+  {
+   "text": "RefinemySite.aiCollaborative construction schedule planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/refinemysite",
+   "extern": false
+  },
+  {
+   "text": "revitalyzeAI platform for tender estimatingMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/revitalyze",
+   "extern": false
+  },
+  {
+   "text": "Timber CarbonTimber CarbonCarbon credits from timber buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/timber-carbon",
+   "extern": false
+  },
+  {
+   "text": "VisioPlanAI visualization from CAD modelsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/visioplan",
+   "extern": false
+  },
+  {
+   "text": "VOUNDAI employee for tender acquisitionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/vound",
+   "extern": false
+  },
+  {
+   "text": "VyznAI-powered 3D/BIM optimizationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/vyzn",
+   "extern": false
+  },
+  {
+   "text": "XploraXploraAI-powered 3D mapping of the subsurfaceMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/xplora",
+   "extern": false
+  },
+  {
+   "text": "3D-bautecMobile 3D printing, building climate-neutralMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/3d-bautec",
+   "extern": false
+  },
+  {
+   "text": "Aithon RoboticsAithon RoboticsAerial robots for work at heightMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/aithon-robotics",
+   "extern": false
+  },
+  {
+   "text": "Arctis AIAI agents for tendering & procurementMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/arctis-ai",
+   "extern": false
+  },
+  {
+   "text": "AzekuraAI infrastructure for construction planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "bimetoAutomated as-built models from 3D point cloudsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/bimeto",
+   "extern": false
+  },
+  {
+   "text": "CarbonaideCO₂ curing for precast concreteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/carbonaide",
+   "extern": false
+  },
+  {
+   "text": "CMiDDigital fingerprint for building componentsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/cmid",
+   "extern": false
+  },
+  {
+   "text": "CO2MaterialsCO₂ storage in construction sandMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/co2materials",
+   "extern": false
+  },
+  {
+   "text": "DiafaniaAI for unstructured building dataMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/diafania",
+   "extern": false
+  },
+  {
+   "text": "Drilltek SystemsDrilling robot for trenchless utility installationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/drilltek-systems",
+   "extern": false
+  },
+  {
+   "text": "Ekotekt3D-printed precast elements made of hempcreteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/ekotekt",
+   "extern": false
+  },
+  {
+   "text": "FoldcastConcrete elements cast in paper mouldsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/foldcast",
+   "extern": false
+  },
+  {
+   "text": "HempstaticAcoustic elements made from hempMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/hempstatic",
+   "extern": false
+  },
+  {
+   "text": "Impact BuildRobotically printed walls made from excavated soilMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/impact-build",
+   "extern": false
+  },
+  {
+   "text": "KalzCO2 mineralization into building materialsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/kalz",
+   "extern": false
+  },
+  {
+   "text": "LAYEREDMobile robot for plaster and coatingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/layered",
+   "extern": false
+  },
+  {
+   "text": "MayimFlowMayimFlowEarly warning for leaks in buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/mayimflow",
+   "extern": false
+  },
+  {
+   "text": "MELTThermal mass for lightweight constructionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/melt",
+   "extern": false
+  },
+  {
+   "text": "Monco.aiAutomated job site data analysisMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/monco-ai",
+   "extern": false
+  },
+  {
+   "text": "MyceenInsulation made from myceliumMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/myceen",
+   "extern": false
+  },
+  {
+   "text": "MycoLutionsCircular acoustic materials from myceliumMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/mycolutions",
+   "extern": false
+  },
+  {
+   "text": "NanolopeHeat storage with high energy densityMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/nanolope",
+   "extern": false
+  },
+  {
+   "text": "powerIODecentralized building automationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/powerio",
+   "extern": false
+  },
+  {
+   "text": "RefinemySite.aiCollaborative construction schedule planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/refinemysite",
+   "extern": false
+  },
+  {
+   "text": "ReWorth BlocksCircular lightweight blocks from construction wasteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/reworth-blocks",
+   "extern": false
+  },
+  {
+   "text": "SitegeistRobot-assisted concrete repairMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/sitegeist",
+   "extern": false
+  },
+  {
+   "text": "Timber CarbonTimber CarbonCarbon credits from timber buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/timber-carbon",
+   "extern": false
+  },
+  {
+   "text": "VOUNDAI employee for tender acquisitionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/vound",
+   "extern": false
+  },
+  {
+   "text": "WallrusUltra-thin decorative interior insulationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/wallrus",
+   "extern": false
+  },
+  {
+   "text": "XploraXploraAI-powered 3D mapping of the subsurfaceMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/xplora",
+   "extern": false
+  },
+  {
+   "text": "Aithon RoboticsAithon RoboticsAerial robots for work at heightMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/aithon-robotics",
+   "extern": false
+  },
+  {
+   "text": "AzekuraAI infrastructure for construction planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "bimetoAutomated as-built models from 3D point cloudsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/bimeto",
+   "extern": false
+  },
+  {
+   "text": "CMiDDigital fingerprint for building componentsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/cmid",
+   "extern": false
+  },
+  {
+   "text": "DiafaniaAI for unstructured building dataMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/diafania",
+   "extern": false
+  },
+  {
+   "text": "Drilltek SystemsDrilling robot for trenchless utility installationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/drilltek-systems",
+   "extern": false
+  },
+  {
+   "text": "Earth Tech MaterialsEarth Tech MaterialsBuilding materials from mining and plastic wasteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/earth-tech-materials",
+   "extern": false
+  },
+  {
+   "text": "EffinigoEnergy control for existing buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/effinigo",
+   "extern": false
+  },
+  {
+   "text": "energieleserDigitalization of electricity, water & gas metersMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/energieleser",
+   "extern": false
+  },
+  {
+   "text": "HempstaticAcoustic elements made from hempMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/hempstatic",
+   "extern": false
+  },
+  {
+   "text": "Hydrop systemsWater monitoring & leak detectionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/hydrop-systems",
+   "extern": false
+  },
+  {
+   "text": "Make a BIMBIM models generated automatically from drawingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/make-a-bim",
+   "extern": false
+  },
+  {
+   "text": "MayimFlowMayimFlowEarly warning for leaks in buildingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/mayimflow",
+   "extern": false
+  },
+  {
+   "text": "MyceenInsulation made from myceliumMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/myceen",
+   "extern": false
+  },
+  {
+   "text": "OnSite SolutionsDigitalization strategies for real estate portfoliosMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/onsite-solutions",
+   "extern": false
+  },
+  {
+   "text": "Otter Energy TradingTrading infrastructure for solar powerMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/otter-energy-trading",
+   "extern": false
+  },
+  {
+   "text": "powerIODecentralized building automationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/powerio",
+   "extern": false
+  },
+  {
+   "text": "TALPA-InspectionDrone-based corrosion inspectionMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/talpa-inspection",
+   "extern": false
+  },
+  {
+   "text": "WallrusUltra-thin decorative interior insulationMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/wallrus",
+   "extern": false
+  },
+  {
+   "text": "XploraXploraAI-powered 3D mapping of the subsurfaceMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/xplora",
+   "extern": false
+  },
+  {
+   "text": "AbnobaComputer vision for recycling streamsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/abnoba",
+   "extern": false
+  },
+  {
+   "text": "AzekuraAI infrastructure for construction planningMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/azekura",
+   "extern": false
+  },
+  {
+   "text": "bimetoAutomated as-built models from 3D point cloudsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/bimeto",
+   "extern": false
+  },
+  {
+   "text": "CMiDDigital fingerprint for building componentsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/cmid",
+   "extern": false
+  },
+  {
+   "text": "GreyLoopPlatform for concrete reuseMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/greyloop",
+   "extern": false
+  },
+  {
+   "text": "LAYEREDMobile robot for plaster and coatingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/layered",
+   "extern": false
+  },
+  {
+   "text": "Make a BIMBIM models generated automatically from drawingsMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/make-a-bim",
+   "extern": false
+  },
+  {
+   "text": "OptocycleReal-time AI detection of construction wasteMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/optocycle",
+   "extern": false
+  },
+  {
+   "text": "RementLow-CO₂ concrete recyclingMore >",
+   "url": "https://www.groundbreakers.io/en/alumni/rement",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-tool",
+   "extern": false
+  },
+  {
+   "text": "Website >",
+   "url": "https://ai-re.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://arctisai.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.bimeto.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://brixl.tech",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.cm-id.eu",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.co2materials.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://azekura.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.energieleser.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.kalz.tech",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://onsite-solutions.eu",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.planlabs.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.powerio.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://refinemysite.ai",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.reworthblocks.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.talpa-inspection.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://visioplan.io",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.vound.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.greyloop.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.layered.ch",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://aithon-robotics.ch",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.timbercarbon.ch",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://myceen.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.foldcast.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://xploragroup.ai/en/homepage-en/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://carbonaide.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://hempstatic.at/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.wallrus.fr",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.ekotekt.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.drillteksys.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.impactbuild.ch",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://earthtechmaterials.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.revitalyze.io",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://makeabim.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.mayimflow.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://metroc.ai/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://ecotool.org",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.dcarbonize.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.diafania.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://flinq.ai/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.focused.construction/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://5-prozent.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://heatpump23.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://lastbim.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://natstruct.de",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.pelicad.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.vyzn.tech/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.3d-bautec.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.meetmelt.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://monco.ai/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://mycolutions.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://nanolope.de/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://aiina-robotics.com/en/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://effinigo.com/",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://hydrop-systems.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://otter-energy-trading.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.abnoba-systems.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://optocycle.com",
+   "extern": true
+  },
+  {
+   "text": "Website >",
+   "url": "https://www.rement.tech/",
+   "extern": true
+  },
+  {
+   "text": "View All Partner Profiles →",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner",
+   "extern": false
+  },
+  {
+   "text": "Our Services for Companies in Detail >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "More →",
+   "url": "https://www.groundbreakers.io/en/summit",
+   "extern": false
+  },
+  {
+   "text": "XAll Events at a GlanceSummit, dinner, pitch events and more: all dates and formats at a glance.To the Events >",
+   "url": "https://www.groundbreakers.io/en/events",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Tool >",
+   "url": "https://tool.groundbreakers.io/auth",
+   "extern": true
+  },
+  {
+   "text": "More About Partnership >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Meeting with Frieder >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=0c73dc66-c587-4158-8cad-c9f028162612",
+   "extern": true
+  },
+  {
+   "text": "View our offering >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Schedule a conversation >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.sika.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.wolff-mueller.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://bildungscampus.hn",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.koester-bau.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.metzger-co.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.moerk.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.schwoererhaus.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.wernersobek.com",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.am-ag.de/home.html",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.jkm-consult.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.mic.de",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.rse.plus",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.tbf.ch",
+   "extern": true
+  },
+  {
+   "text": "Visit Website >",
+   "url": "https://www.wurster-bau.de",
+   "extern": true
+  },
+  {
+   "text": "Become a Partner >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Conversation >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Meeting with Frieder >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=5dea16de-332b-40a5-8407-35f95ab602be",
+   "extern": true
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/hi-tech-batch-11-stuttgart",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
+   "url": "https://www.groundbreakers.io/en/magazin/summit-2026",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
+   "url": "https://www.groundbreakers.io/en/magazin/richtfest-strawbrick-pavillon",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
+   "url": "https://www.groundbreakers.io/en/magazin/visioplan-schwoerer",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
+   "url": "https://www.groundbreakers.io/en/magazin/so-entsteht-ein-strawbrick",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/contech-proptech-erklaert",
+   "extern": false
+  },
+  {
+   "text": "Read more >",
+   "url": "https://www.groundbreakers.io/en/magazin/5-gruende-summit",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/accelerator-batch-3",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/pelicad",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/strawbrick",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/summit",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/strategiedialog",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/bw-summit",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/zia",
+   "extern": false
+  },
+  {
+   "text": "Learn More >",
+   "url": "https://www.groundbreakers.io/en/magazin/israel",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Alumni",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "Trend Radar",
+   "url": "https://www.groundbreakers.io/en/topics/trend-radar",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Accelerator",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Alumni",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Tool",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-tool",
+   "extern": false
+  },
+  {
+   "text": "Venture Clienting",
+   "url": "https://www.groundbreakers.io/en/topics/venture-clienting",
+   "extern": false
+  },
+  {
+   "text": "Trend Radar",
+   "url": "https://www.groundbreakers.io/en/topics/trend-radar",
+   "extern": false
+  },
+  {
+   "text": "Trend Radar 2026",
+   "url": "https://www.groundbreakers.io/en/topics/trend-radar",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Alumni",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More about the European GROUNDBREAKERS Challenge >",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "European GROUNDBREAKERS Challenge",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "International Batch",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "all the information here",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "ReWorth Blocks",
+   "url": "https://www.groundbreakers.io/en/alumni/reworth-blocks",
+   "extern": false
+  },
+  {
+   "text": "CMiD",
+   "url": "https://www.groundbreakers.io/en/alumni/cmid",
+   "extern": false
+  },
+  {
+   "text": "GreyLoop",
+   "url": "https://www.groundbreakers.io/en/alumni/greyloop",
+   "extern": false
+  },
+  {
+   "text": "powerIO",
+   "url": "https://www.groundbreakers.io/en/alumni/powerio",
+   "extern": false
+  },
+  {
+   "text": "brixl",
+   "url": "https://www.groundbreakers.io/en/alumni/brixl",
+   "extern": false
+  },
+  {
+   "text": "Kalz",
+   "url": "https://www.groundbreakers.io/en/alumni/kalz",
+   "extern": false
+  },
+  {
+   "text": "podcast",
+   "url": "https://www.groundbreakers.io/en/podcast",
+   "extern": false
+  },
+  {
+   "text": "newsletter",
+   "url": "https://www.groundbreakers.io/en/newsletter",
+   "extern": false
+  },
+  {
+   "text": "More about the Summit >",
+   "url": "https://www.groundbreakers.io/en/summit",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "Startup Welcome Package Stuttgart Region",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland EcoTool calculates the carbon footprint and costs of a building directly from early design sketches, without a BIM model View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/ecotool",
+   "extern": false
+  },
+  {
+   "text": "FI / Finland Ekotekt robotically prints precast concrete elements with integrated hempcrete View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/ekotekt",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Foldcast replaces timber and metal formwork with digitally fabricated paper formwork View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/foldcast",
+   "extern": false
+  },
+  {
+   "text": "AT / Austria Hempstatic makes acoustic panels from hemp, without plastic or chemical flame retardants View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/hempstatic",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Impact Build prints load-bearing walls from gravel and excavation residues, without cement View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/impact-build",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland LAYERED sprays plaster, insulation and coatings with a mobile robot View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/layered",
+   "extern": false
+  },
+  {
+   "text": "FI / Finland Metroc shows construction companies new projects as early as the planning phase View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/metroc",
+   "extern": false
+  },
+  {
+   "text": "EE / Estonia Myceen makes insulation from mycelium and industrial residues View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/myceen",
+   "extern": false
+  },
+  {
+   "text": "CH / Switzerland Timber Carbon turns the CO₂ stored in timber construction into tradable carbon credits View Profile >",
+   "url": "https://www.groundbreakers.io/en/alumni/timber-carbon",
+   "extern": false
+  },
+  {
+   "text": "venture clienting",
+   "url": "https://www.groundbreakers.io/en/topics/venture-clienting",
+   "extern": false
+  },
+  {
+   "text": "More about the International Batch >",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "Subscribe to the Newsletter >",
+   "url": "https://www.groundbreakers.io/en/newsletter",
+   "extern": false
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "> Back to Magazine",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "European GROUNDBREAKERS Challenge",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/so-entsteht-ein-strawbrick",
+   "extern": false
+  },
+  {
+   "text": "To the European GROUNDBREAKERS Challenge >",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "Subscribe to the Newsletter >",
+   "url": "https://www.groundbreakers.io/en/newsletter",
+   "extern": false
+  },
+  {
+   "text": "www.jetztklimachen.de/innovation",
+   "url": "https://www.jetztklimachen.de/innovation",
+   "extern": true
+  },
+  {
+   "text": "More Articles >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "To the Accelerator >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "To the Ecosystem >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/oekosystem",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Tool >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-tool",
+   "extern": false
+  },
+  {
+   "text": "To Our Partners >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner",
+   "extern": false
+  },
+  {
+   "text": "To the Labs >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/labore-und-spaces",
+   "extern": false
+  },
+  {
+   "text": "Network in DetailWho powers GROUNDBREAKERSFrom the founders to partners and universities to investors – the full map of our ecosystem. To the GB Ecosystem →",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/oekosystem",
+   "extern": false
+  },
+  {
+   "text": "To the International Batch >",
+   "url": "https://www.groundbreakers.io/en/international-batch",
+   "extern": false
+  },
+  {
+   "text": "To the Challenge >",
+   "url": "https://www.groundbreakers.io/en/european-GROUNDBREAKERS-challenge",
+   "extern": false
+  },
+  {
+   "text": "The Team The people behind GROUNDBREAKERS Meet the whole team – from management to the contacts for Accelerator, International Batch, and more. To the Team →",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/team",
+   "extern": false
+  },
+  {
+   "text": "Get in Touch >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/partner-werden",
+   "extern": false
+  },
+  {
+   "text": "GROUNDBREAKERS Alumni >",
+   "url": "https://www.groundbreakers.io/en/alumni",
+   "extern": false
+  },
+  {
+   "text": "Our Corporate Partners >",
+   "url": "https://www.groundbreakers.io/en/unternehmen",
+   "extern": false
+  },
+  {
+   "text": "More About the Advisory Board >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/beirat",
+   "extern": false
+  },
+  {
+   "text": "To Our Events >",
+   "url": "https://www.groundbreakers.io/en/events",
+   "extern": false
+  },
+  {
+   "text": "To the GROUNDBREAKERS Tool >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-tool",
+   "extern": false
+  },
+  {
+   "text": "To the Trend Radar >",
+   "url": "https://www.groundbreakers.io/en/topics/trend-radar",
+   "extern": false
+  },
+  {
+   "text": "To Labs and Spaces >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns/labore-und-spaces",
+   "extern": false
+  },
+  {
+   "text": "For Startups >",
+   "url": "https://www.groundbreakers.io/en/GROUNDBREAKERS-accelerator",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Meeting >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=0c73dc66-c587-4158-8cad-c9f028162612",
+   "extern": true
+  },
+  {
+   "text": "Subscribe to Newsletter >",
+   "url": "https://www.groundbreakers.io/en/newsletter",
+   "extern": false
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.iao.fraunhofer.de/de/labors-ausstattung/immersive-participation-lab.html",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.iao.fraunhofer.de/de/labors-ausstattung/zentrum-fuer-virtuelles-engineering-zve.html",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.dgnb.de/de/akademie/ueber-die-dgnb-akademie/",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.mpa.uni-stuttgart.de/",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/bauingenieurwesen/einrichtungen/labor-fuer-baustoffpruefung",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/bauingenieurwesen/einrichtungen/labor-fuer-bauchemie",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/bauingenieurwesen/einrichtungen/digitallabor-bau",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/bauingenieurwesen/einrichtungen/oeffentliche-baustoffpruefstelle",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/bauingenieurwesen/einrichtungen/labor-fuer-strassenbaustoffe",
+   "extern": true
+  },
+  {
+   "text": "Learn more >",
+   "url": "https://www.hft-stuttgart.de/architektur-und-gestaltung/einrichtungen/materialstudio",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://www.groundbreakers.io/en/jobs/hiwi-kommunikation-events",
+   "extern": false
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://www.groundbreakers.io/en/jobs/praktikum-kommunikation-events",
+   "extern": false
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://sitegeist-robotics.com/career/",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://jobs.needle.so/arctisai",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://jobs.needle.so/arctisai",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://jobs.needle.so/arctisai",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://jobs.needle.so/arctisai",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16680708-founding-full-stack-engineer",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16704711-founding-ai-engineer",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16667226-design-engineer-f-m-x",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://sitegeist-robotics.com/career/",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://sitegeist-robotics.com/career/",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://sitegeist-robotics.com/career/",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://sitegeist-robotics.com/career/",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16826393-founding-customer-value-manager-m-w-d",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16826390-founding-customer-experience-engineer-m-w-d",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://join.com/companies/alagoai/16823247-founder-s-associate-praktikum",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://www.reworthblocks.de/karriere-praktikum",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://dull-indigo-417.notion.site/Bauhelfer-m-w-d-Hochdruckwasserstrahlen-406e7d144d1f8154a613d808fe56d821",
+   "extern": true
+  },
+  {
+   "text": "View job posting >",
+   "url": "https://dull-indigo-417.notion.site/406e7d144d1f81999a4fd493b6120d0f",
+   "extern": true
+  },
+  {
+   "text": "> Back to all jobs",
+   "url": "https://www.groundbreakers.io/en/jobs",
+   "extern": false
+  },
+  {
+   "text": "View all jobs",
+   "url": "https://www.groundbreakers.io/en/jobs",
+   "extern": false
+  },
+  {
+   "text": "> Back to all jobs",
+   "url": "https://www.groundbreakers.io/en/jobs",
+   "extern": false
+  },
+  {
+   "text": "View all jobs",
+   "url": "https://www.groundbreakers.io/en/jobs",
+   "extern": false
+  },
+  {
+   "text": "Download the Trend Radar >",
+   "url": "https://www.groundbreakers.io/assets/downloads/GROUNDBREAKERS-Trendradar-2026.pdf",
+   "extern": false
+  },
+  {
+   "text": "Talk to our team >",
+   "url": "https://www.groundbreakers.io/en/ueber-uns",
+   "extern": false
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/visioplan-schwoerer",
+   "extern": false
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/pelicad",
+   "extern": false
+  },
+  {
+   "text": "To the Magazine >",
+   "url": "https://www.groundbreakers.io/en/magazin",
+   "extern": false
+  },
+  {
+   "text": "View All Success Stories >",
+   "url": "https://www.groundbreakers.io/en/topics/success-stories",
+   "extern": false
+  },
+  {
+   "text": "More on WOLFF & MÜLLER × Pelicad >",
+   "url": "https://www.groundbreakers.io/en/magazin/pelicad",
+   "extern": false
+  },
+  {
+   "text": "All Services in Detail >",
+   "url": "https://www.groundbreakers.io/en/unternehmen/services",
+   "extern": false
+  },
+  {
+   "text": "Schedule a Meeting with Frieder >",
+   "url": "https://meetings.hubspot.com/frieder-lindner?uuid=0c73dc66-c587-4158-8cad-c9f028162612",
+   "extern": true
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/so-entsteht-ein-strawbrick",
+   "extern": false
+  },
+  {
+   "text": "Read Article >",
+   "url": "https://www.groundbreakers.io/en/magazin/strawbrick",
+   "extern": false
+  },
+  {
+   "text": "Info & Application >",
+   "url": "https://hackathonhub.eu/aeco-bau-2027",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "More on the Summit >",
+   "url": "https://www.groundbreakers.io/en/summit",
+   "extern": false
+  },
+  {
+   "text": "More on Bauen der Zukunft >",
+   "url": "https://www.bauenderzukunft.com/",
+   "extern": true
+  },
+  {
+   "text": "Get your ticket >",
+   "url": "https://www.eventbrite.de/e/groundbreakers-summit-2026-tickets-1973784146515",
+   "extern": true
+  },
+  {
+   "text": "International Batch",
+   "url": "https://www.groundbreakers.io/international-batch",
+   "extern": false
+  },
+  {
+   "text": "More information >",
+   "url": "https://www.groundbreakers.io/en/alumni/reworth-blocks",
+   "extern": false
+  },
+  {
+   "text": "More information >",
+   "url": "https://www.groundbreakers.io/en/alumni/co2materials",
+   "extern": false
+  },
+  {
+   "text": "More information >",
+   "url": "https://www.groundbreakers.io/en/alumni/powerio",
+   "extern": false
+  },
+  {
+   "text": "More information >",
+   "url": "https://www.groundbreakers.io/en/alumni/brixl",
+   "extern": false
+  },
+  {
+   "text": "More information >",
+   "url": "https://www.groundbreakers.io/en/alumni/greyloop",
+   "extern": false
+  },
+  {
+   "text": "Get your ticket >",
+   "url": "https://www.eventbrite.de/e/groundbreakers-summit-2026-tickets-1973784146515",
+   "extern": true
+  },
+  {
+   "text": "Get your ticket >",
+   "url": "https://www.eventbrite.de/e/groundbreakers-summit-2026-tickets-1973784146515",
+   "extern": true
+  },
+  {
+   "text": "> Back to homepage",
+   "url": "https://www.groundbreakers.io/en",
+   "extern": false
+  },
+  {
+   "text": "> Back to homepage",
+   "url": "https://www.groundbreakers.io/en",
+   "extern": false
+  },
+  {
+   "text": "https://business.safety.google/intl/de/privacy/",
+   "url": "https://business.safety.google/intl/de/privacy/",
+   "extern": true
+  },
+  {
+   "text": "https://policies.google.com/privacy?hl=de&gl=de",
+   "url": "https://policies.google.com/privacy?hl=de&gl=de",
+   "extern": true
+  },
+  {
+   "text": "https://policies.google.com/technologies/partner-sites",
+   "url": "https://policies.google.com/technologies/partner-sites",
+   "extern": true
+  },
+  {
+   "text": "https://support.google.com/My-Ad-Center-Help/answer/12155764?hl=de",
+   "url": "https://support.google.com/My-Ad-Center-Help/answer/12155764?hl=de",
+   "extern": true
+  },
+  {
+   "text": "https://support.google.com/analytics/answer/7532985?hl=de",
+   "url": "https://support.google.com/analytics/answer/7532985?hl=de",
+   "extern": true
+  },
+  {
+   "text": "https://noscript.net/",
+   "url": "https://noscript.net/",
+   "extern": true
+  },
+  {
+   "text": "https://business.safety.google/intl/de/privacy/",
+   "url": "https://business.safety.google/intl/de/privacy/",
+   "extern": true
+  },
+  {
+   "text": "https://www.it-recht-kanzlei.de",
+   "url": "https://www.it-recht-kanzlei.de/",
+   "extern": true
+  },
+  {
+   "text": "> Back to homepage",
+   "url": "https://www.groundbreakers.io/en",
+   "extern": false
+  },
+  {
+   "text": "www.pexels.com",
+   "url": "https://www.pexels.com",
+   "extern": true
+  },
+  {
+   "text": "unsplash.com",
+   "url": "https://unsplash.com",
+   "extern": true
+  },
+  {
+   "text": "collabblog.hft-stuttgart.de",
+   "url": "https://collabblog.hft-stuttgart.de/",
+   "extern": true
+  },
+  {
+   "text": "ermstal-manufaktur.de",
+   "url": "https://www.ermstal-manufaktur.de/",
+   "extern": true
+  },
+  {
+   "text": "privacy policy",
+   "url": "https://www.groundbreakers.io/en/datenschutz",
+   "extern": false
+  }
+ ],
+ "eintraege": [],
+ "firmen": [
+  {
+   "website": "https://www.ai-re.de/",
+   "name": "AI-RE",
+   "kurz": "AI-powered document management for German real estate. Search contracts, permits & plans instantly. GDPR compliant. Start your 4-week pilot.",
+   "impressum": "https://www.ai-re.de/impressum/",
+   "sitz": "München",
+   "plz": "80798",
+   "land": "DE"
+  },
+  {
+   "website": "https://arctisai.com",
+   "name": "Arctis AI",
+   "kurz": "Spezialisierte KI-Agenten übernehmen die zeitaufwendigsten Arbeitsschritte, von der Projektsuche und Ausschreibungsanalyse bis zur Vergabe an Nachunternehmer.",
+   "sitz": "Munich",
+   "land": "DE",
+   "gruendung": "2025",
+   "impressum": "https://arctisai.com/de/imprint"
+  },
+  {
+   "website": "https://www.bimeto.de",
+   "name": "bimeto - Blitzschnell vom digitalen Aufmaß zu präzisen BIM-Modellen & CAD-Plänen – mit bimeto!",
+   "kurz": "Unsere Software verwandelt unübersichtliche Gebäudedaten in präzise, verständliche Planungsgrundlagen – schnell, zuverlässig und ohne Umwege.",
+   "impressum": "https://www.bimeto.de/imprint"
+  },
+  {
+   "website": "https://brixl.tech",
+   "name": "brixl",
+   "kurz": "Mit brixl finden Sie relevante Bauausschreibungen aus allen Portalen, erkennen früh welche sich lohnen – und geben Angebote schnell und fehlerfrei ab.",
+   "sitz": "Köln",
+   "land": "DE",
+   "impressum": "https://brixl.tech/impressum"
+  },
+  {
+   "website": "https://www.cm-id.eu/en",
+   "name": "",
+   "kurz": "",
+   "impressum": "https://www.cm-id.eu/en/imprint",
+   "sitz": "Zurich",
+   "plz": "8004",
+   "land": "CH"
+  },
+  {
+   "website": "https://co2materials.com/",
+   "name": "CO2Materials",
+   "kurz": "We turn industrial CO₂ into sustainable construction sand. Innovative carbon capture solutions for a greener future.",
+   "impressum": "https://co2materials.com/imprint/",
+   "sitz": "Rülzheim",
+   "plz": "76761",
+   "land": "DE"
+  },
+  {
+   "website": "https://azekura.de",
+   "name": "Azekura",
+   "kurz": "Azekura analysiert Projektdokumente, erkennt Risiken früher und macht Projektwissen für Architektur- und Planungsteams nutzbar.",
+   "sitz": "Bietigheim-Bissingen",
+   "land": "DE",
+   "impressum": "https://azekura.de/impressum.html"
+  },
+  {
+   "website": "https://stromleser.de/",
+   "name": "energieleser",
+   "kurz": "stromleser und gasleser: Smarte Leseköpfe für Strom- und Gaszähler. Energieverbrauch in Echtzeit per App messen und effektiv Energie sparen.",
+   "impressum": "https://stromleser.de/policies/legal-notice",
+   "sitz": "Stuttgart",
+   "plz": "70180",
+   "land": "DE"
+  },
+  {
+   "website": "https://www.kalz.tech",
+   "name": "Kalz - CO2 storing in Concrete",
+   "kurz": "Discover innovative CO2-storing concrete solutions at Seq Kalz, turning industrial emissions into sustainable building materials that combat climate change.",
+   "impressum": "https://www.kalz.tech/privacy-legal-notice",
+   "sitz": "Berlin",
+   "plz": "13359",
+   "land": "DE"
+  },
+  {
+   "website": "https://onsite-solutions.eu",
+   "name": "OnSite Solutions",
+   "kurz": "Wir machen den digitalen Status quo Ihres Gebäudes messbar und zeigen mit BAIOSS den Weg zu mehr: Kennzahl, priorisierte Maßnahmen, Szenarien, Betrieb.",
+   "sitz": "Karlsruhe",
+   "land": "DE",
+   "impressum": "https://onsite-solutions.eu/impressum/"
+  },
+  {
+   "website": "https://www.planlabs.com/",
+   "fehler": "URLError"
+  },
+  {
+   "website": "https://www.powerio.com/de/",
+   "name": "Gebäudeautomation 4.0 mit powerIO®",
+   "kurz": "powerIO® kombiniert Leistung und Daten in nur einem System. Es ermöglicht einen komplett dezentralen Aufbau der Gebäudeinstallation und revolutioniert Ihre Arbeitsweise!",
+   "impressum": "https://www.powerio.com/de/impressum"
+  },
+  {
+   "website": "https://refinemysite.ai",
+   "name": "RefinemySite.ai - Plan with ease. Deliver with confidence",
+   "kurz": "RefinemySite.ai - Lean principles, made digital and easy to use."
+  },
+  {
+   "website": "https://www.reworthblocks.de",
+   "name": "ReWorth Blocks",
+   "kurz": "ReWorth Blocks: Porenbetonblock mit bis zu 50 % mineralischem Sekundärrohstoff. Preiskompetitiv, ressourceneffizient und einfach implementierbar, validiert mit Fraunhofer IBP.",
+   "sitz": "München",
+   "land": "DE",
+   "gruendung": "2025",
+   "impressum": "https://www.reworthblocks.de/impressum"
+  },
+  {
+   "website": "https://www.talpa-inspection.ch/",
+   "name": "Talpa — Condition Intelligence",
+   "kurz": ""
+  },
+  {
+   "website": "https://visioplan.io",
+   "name": "VisioPlan",
+   "kurz": "Vom Entwurf zur High-End-Visualisierung in wenigen Minuten. Fotorealistische Renderings, 3D-Viewer und Standort-Kontext für Architekten, Bauträger und Makler. Deutsches Unternehmen, Hosting in der EU, DSGVO-konform.",
+   "sitz": "Hamburg",
+   "land": "DE",
+   "impressum": "https://visioplan.io/legal/imprint"
+  },
+  {
+   "website": "https://www.vound.de/",
+   "name": "VOUND - KI für öffentliche Ausschreibungen",
+   "kurz": "KI-Software für Planungsbüros und Baufirmen. Gewinnen Sie mehr öffentliche Aufträge mit intelligenter Automatisierung.",
+   "impressum": "https://www.vound.de/impressum",
+   "sitz": "Berlin",
+   "plz": "10119",
+   "land": "DE"
+  },
+  {
+   "website": "https://greyloop.de/de/",
+   "name": "GreyLoop",
+   "kurz": "GreyLoop verbindet Rückbau und Neubau zu zirkulärer Wertschöpfung, von der Bestandserfassung über die Bauteilvermittlung bis zur Zertifizierung. Create Value, not Waste.",
+   "sitz": "Cottbus",
+   "land": "DE",
+   "impressum": "https://greyloop.de/de/impressum/"
+  },
+  {
+   "website": "https://layered.ch/",
+   "name": "LAYERƎD",
+   "kurz": "Switzerland's first autonomous plastering robot. Smart surface finishing for the future of construction. Novel software and hardware solutions."
+  },
+  {
+   "website": "https://aithon-robotics.ch",
+   "name": "AITHON Robotics",
+   "kurz": "",
+   "impressum": "https://aithon-robotics.ch/imprint/"
+  },
+  {
+   "website": "https://timbercarbon.ch/de",
+   "name": "Timber Carbon",
+   "kurz": "Wir verwandeln Gebäude in verifizierte CO₂-Speicher, verbinden Immobilien mit den CO₂-Märkten und dekarbonisieren den Gebäudesektor.",
+   "impressum": "https://timbercarbon.ch/de/imprint",
+   "sitz": "Zürich",
+   "plz": "8005",
+   "land": "CH"
+  },
+  {
+   "website": "https://myceen.com/",
+   "name": "MYCEEN",
+   "kurz": "Mycelium based building  materials and design."
+  },
+  {
+   "website": "https://foldcast.com/",
+   "name": "Foldcast - Paper formworks for concrete elements",
+   "kurz": "We provide technology for the construction industry that enables to make the building processes more efficient and sustainable."
+  },
+  {
+   "website": "https://xploragroup.ai/en/homepage-en/",
+   "name": "Xplora",
+   "kurz": "Revolutionizing Subsurface Analysis with Explainable AI and Sensor Fusion Discover how our smart technologies transform subsurface complexity into precise, actionable insights, enhancing safety and efficiency across every project. WHAT WE DO Xplora develops advanced artificial intelligence and senso"
+  },
+  {
+   "website": "https://carbonaide.com",
+   "name": "Carbonaide Oy",
+   "kurz": "Carbonaide makes carbon-negative concrete economically viable. With the Carbonaide CO₂ solution, concrete manufacturers can utilise carbon dioxide to improve their products and store carbon permanently."
+  },
+  {
+   "website": "https://hempstatic.at/",
+   "name": "Hempstatic - Sound Absorbers from Plants",
+   "kurz": "Hempstatic® Sound Absorbers from Plants enhanced voice clarity breathable material regenerative by design Our biocomposite materials consist of | hemp shives | lime binder | earth pigments View Absorbers Made in Austria Circular Design Natural Materials We produce chem-free, plastic-free and toxic-f",
+   "impressum": "https://hempstatic.at/imprint/"
+  },
+  {
+   "website": "https://www.wallrus.fr",
+   "name": "Wallrus",
+   "kurz": "",
+   "impressum": "https://www.wallrus.fr/mentions-legales"
+  },
+  {
+   "website": "https://www.ekotekt.com/",
+   "name": "EKOTEKT",
+   "kurz": "Ekotekt develops HempCon 3D: prefabricated building elements combining load-bearing reinforced-concrete ribs with bio-based hempcrete infill."
+  },
+  {
+   "website": "https://drillteksys.com/",
+   "name": "Drillteksys.com",
+   "kurz": ""
+  },
+  {
+   "website": "https://www.impactbuild.ch",
+   "name": "Impact Build - Decarbonizing construction using advanced robotic manufacturing",
+   "kurz": "Impact Build transforms excavated earth into low-carbon building elements using advanced robotic manufacturing, delivering circular construction that competes on both cost and performance."
+  },
+  {
+   "website": "https://earthtechmaterials.com/",
+   "name": "Earth Tech Materials",
+   "kurz": "Industrial materials manufacturer converting mining waste into high-performance building systems. Cimbras reusable formwork and EcoClinker cement alternatives. Monterrey, Mexico.",
+   "sitz": "Monterrey",
+   "land": "MX",
+   "gruendung": "2024"
+  },
+  {
+   "website": "https://revitalyze.io/",
+   "name": "Tenderhub",
+   "kurz": "Tenderhub prüft Ausschreibungen vollautomatisch, jede Fundstelle mit Seite. PlanReader ermittelt Mengen aus PDF-Plänen. Kostenlos testen.",
+   "sitz": "Ebbs",
+   "land": "AT",
+   "impressum": "https://revitalyze.io/imprint"
+  },
+  {
+   "website": "https://makeabim.com/",
+   "name": "Make a BIM",
+   "kurz": "Automatic BIM generation for your projects"
+  },
+  {
+   "website": "https://www.mayimflow.com/",
+   "name": "MayimFlow",
+   "kurz": "MayimFlow is predictive liquid-risk intelligence for AI data centers and infrastructure. It learns each cooling loop's normal rhythm and flags early warning signs, so teams can fix problems before they become outages.",
+   "sitz": "Palo Alto",
+   "land": "US",
+   "gruendung": "2025"
+  },
+  {
+   "website": "https://metroc.ai/en/",
+   "name": "Metroc",
+   "kurz": "Find the most interesting construction projects, follow construction industry insights and take care of your customer relationships."
+  },
+  {
+   "website": "https://ecotool.org/de",
+   "name": "Nachhaltig bauen? Das geht!",
+   "kurz": "Das smarte Ökobilanzierungs-Tool für Gebäude. Um die Umweltauswirkungen von Bauprojekten schon in der frühen Planungsphase zu kontrollieren und zu optimieren.",
+   "impressum": "https://ecotool.org/de/impressum",
+   "sitz": "Basel",
+   "plz": "4056",
+   "land": "CH"
+  },
+  {
+   "website": "https://www.dcarbonize.de/",
+   "name": "Energieberatung & Serielle Sanierung München | dcarbonize",
+   "kurz": "Zertifizierte Energieberatung in München mit individuellem Sanierungsfahrplan (iSFP). Bis zu 80 % Förderung der Beratung, Vor-Ort-Analyse und transparenter Fahrplan zur Sanierung. \nJetzt kostenloses Erstgespräch sichern.",
+   "sitz": "Gauting",
+   "land": "DE",
+   "impressum": "https://www.dcarbonize.de/impressum"
+  },
+  {
+   "website": "https://www.diafania.de/de/",
+   "name": "diafania",
+   "kurz": "diafania verwandelt unstrukturierte Dokumente in eine belastbare Informationsbasis – für Wohnungsbauunternehmen, Bestandshalter und Facility Services. DSGVO- und EU-AI-Act-konform.",
+   "impressum": "https://www.diafania.de/de/impressum/"
+  },
+  {
+   "website": "https://flinq.ai/",
+   "name": "flinq",
+   "kurz": "The domain-specific AI API for architecture, engineering and construction (AEC): document extraction, cross-modal embeddings and reranking. One model embeds heterogeneous construction data such as bills of quantities (GAEB), BIM models (IFC), construction-site images, product and cost data (Ökobauda",
+   "sitz": "Stuttgart",
+   "land": "DE",
+   "impressum": "https://flinq.ai/impressum/"
+  },
+  {
+   "website": "https://www.focused.construction/",
+   "name": "focused ai",
+   "kurz": "Mit der digitalen Projektassistenz von focused ai Prozesse automatisieren, Informationen schneller finden und  Bauprojekte überwachen.",
+   "sitz": "Ingelheim am Rhein",
+   "land": "DE",
+   "impressum": "https://www.focused.construction/impressum"
+  },
+  {
+   "website": "https://5-prozent.de",
+   "name": "Fünf Prozent",
+   "kurz": "FÜNF PROZENT hilft Kommunen und Eigentümer:innen, energetische Sanierungen einfach und effizient umzusetzen – mit digitalen Gebäudesteckbriefen und cleveren Bündelungsaktionen.",
+   "impressum": "https://5-prozent.de/impressum",
+   "sitz": "Stuttgart",
+   "plz": "70195",
+   "land": "DE"
+  },
+  {
+   "website": "https://heatpump23.de/",
+   "name": "HeatPump23: Die Etagen-Wärmepumpe für deine Wohnung",
+   "kurz": "Die Etagen-Wärmepumpe von HeatPump23 ist der 1:1 Ersatz für die Gasetagenheizung.",
+   "impressum": "https://heatpump23.de/impressum",
+   "sitz": "Heilbronn",
+   "plz": "74076",
+   "land": "DE"
+  },
+  {
+   "website": "https://lastbim.com/",
+   "name": "LastBIM – Weniger Fehler, klare Anforderungen, saubere Modelle",
+   "kurz": "Mit LastBIM behalten alle Projektbeteiligten den Überblick: klare Anforderungen, verlässliche BIM-Daten und gesicherte Modellqualität.",
+   "impressum": "https://lastbim.com/legal/imprint",
+   "sitz": "Essen",
+   "plz": "45130",
+   "land": "DE"
+  },
+  {
+   "website": "https://www.natstruct.de/",
+   "name": "NatStruct AG",
+   "kurz": "NatStruct bedient die steigende Nachfrage nach nachhaltigen Materialien in globalen Märkten mit Naturfasern aus landwirtschaftliche Reststoffen."
+  },
+  {
+   "website": "https://www.pelicad.com",
+   "name": "Pelicad",
+   "kurz": "Pelicad turns CAD, BIM and feasibility models into AI renderings in their real urban context. Fast architectural visualization without manual setup."
+  },
+  {
+   "website": "https://www.vyzn.tech/",
+   "name": "vyzn",
+   "kurz": "vyzn ist die Entscheidungsebene am Start eines Bauprojekts: datenbasierte Antworten zu Kosten, Emissionen, Energie, Behaglichkeit und Sicherheit in…",
+   "sitz": "Zürich",
+   "land": "CH",
+   "impressum": "https://www.vyzn.tech/impressum.html"
+  },
+  {
+   "website": "https://www.3d-bautec.com/",
+   "name": "3D-bautec.",
+   "kurz": "3D-Bautec. solutions UG(haftungsbeschränkt) ist ein Unternehmen für innovativen 3D-Druck im Bauwesen und Design. Es werden Bauteile, architektonische Elemente sowie individuelle Design- und Dekorobjekte wie Vasen und Lampen gefertigt. 3D-Bautec. verbindet moderne 3D-Drucktechnologie mit Architektur,",
+   "impressum": "https://www.3d-bautec.com/impressum"
+  },
+  {
+   "website": "https://www.melt-ing.com/",
+   "name": "MELT-Ing GmbH",
+   "kurz": "Bei Konstruktionen ohne Gebäudemasse schwanken die Temperaturen drastisch. Starke Überhitzung und schnellere Abkühlung sind die Folge.\nWir haben die Lösung."
+  },
+  {
+   "website": "https://monco.ai/en",
+   "name": "Monco.ai",
+   "kurz": "Reviewable, bid-ready electrical takeoffs in hours, not weeks. Built for estimators.",
+   "impressum": "https://monco.ai/en/impressum",
+   "sitz": "Munich",
+   "plz": "80336",
+   "land": "DE"
+  },
+  {
+   "website": "https://mycolutions.de/",
+   "name": "MycoLutions",
+   "kurz": "",
+   "impressum": "https://mycolutions.de/impressum/",
+   "sitz": "Hamburg",
+   "plz": "22767",
+   "land": "DE"
+  },
+  {
+   "website": "https://nanolope.de/",
+   "name": "Effiziente Energiespeicherung mit Nanolope",
+   "kurz": "Wir entwickeln thermische Energiespeicher für den Bestand, um ihn energieeffizienter und wirtschaftlicher zu machen. Jetzt entdecken!"
+  },
+  {
+   "website": "https://aiina-robotics.com/en/",
+   "fehler": "URLError"
+  },
+  {
+   "website": "https://effinigo.com/",
+   "name": "Effinigo",
+   "kurz": "Unsere Bausteine für eine energieeffiziente Beleuchtung Erhöhen Sie die Energieeffizienz Ihrer bestehenden Beleuchtungsanlage schnell, einfach und kosteneffizient mit unseren an Sie angepassten Lösungen. Unsere Bausteine schonen nicht nur das Klima, sondern auch Ihr Budget. Bedarfsgerechte Beleuchtu",
+   "impressum": "https://effinigo.com/impressum/",
+   "sitz": "Saarbrücken",
+   "plz": "66123",
+   "land": "DE"
+  },
+  {
+   "website": "https://hydrop-systems.com",
+   "name": "hydrop systems",
+   "kurz": "Wassersparen leicht gemacht! Du willst mehr darüber erfahren, wer wir sind und was wir machen? Dann schau dich gerne bei uns um!",
+   "sitz": "Stuttgart",
+   "land": "49",
+   "impressum": "https://hydrop-systems.com/privacy-policy/"
+  },
+  {
+   "website": "https://otter-energy-trading.com",
+   "name": "Otter Energy Trading",
+   "kurz": "Energiehandel für Unternehmen - Strom lokal, überregional oder an der Börse automatisch verkaufen - Bis zu x3 höhere Erlöse",
+   "impressum": "https://otter-energy-trading.com/rechtliches/impressum/",
+   "sitz": "München",
+   "plz": "80636",
+   "land": "DE"
+  },
+  {
+   "website": "https://abnoba-systems.com/",
+   "name": "Abnoba",
+   "kurz": "Wir optimieren Ihre Prozesse in der Recycling-Industrie mit Computer Vision. Für effizientere Abläufe, weniger Aufwand & mehr Sicherheit.",
+   "sitz": "Stuttgart",
+   "land": "DE",
+   "impressum": "https://abnoba-systems.com/impressum/"
+  },
+  {
+   "website": "https://www.optocycle.com/",
+   "name": "Optocycle – Nachhaltige Lösungen für die Bau- und Recyclingbranche",
+   "kurz": "Vom Bauschutt zum Rohstoff. Optocycle ist das intelligente, optische Erkennungssystem für mineralische Bauabfälle. Präzise Daten. Einfache Installation.",
+   "impressum": "https://www.optocycle.com/impressum",
+   "sitz": "Tübingen",
+   "plz": "72070",
+   "land": "DE"
+  },
+  {
+   "website": "https://www.rement.tech/",
+   "name": "Rement - Concrete Waste Re-Engineered",
+   "kurz": "We recycle waste concrete and CO2 into high quality, sustainable materials. Our technology enables recycling companies to achieve significantly higher value creation. The resulting materials allow the building materials industry to decarbonise and defossilise without compromising quality.",
+   "impressum": "https://www.rement.tech/imprint",
+   "sitz": "Karlsruhe",
+   "plz": "76131",
+   "land": "DE"
+  }
+ ]
+}

@@ -1,0 +1,2150 @@
+{
+ "hinweis": "Quellenregister: Kalender, Verzeichnisse und Listen, die der Abruf täglich ausliest. art = events (Termine) oder liste (Start-ups). folge = Muster für Detailseiten (optional). Neue Quellen einfach ergänzen; aktiv: false schaltet eine Quelle ab. Weitere Felder: \"rendern\": true lädt die Übersichtsseite in einem Headless-Browser (für Kalender, die erst per JavaScript entstehen; robots.txt gilt, Sperren und Bot-Prüfungen werden nicht umgangen); \"modus\": \"zeilen\" sammelt nur Datumszeilen; \"datumsformat\": \"us\" für Daten wie 11/24/2026; \"kontext\": Anzahl Zeilen vor einer Datumszeile; \"folge\": Regex für Detailseiten; \"weitere_urls\": zusätzliche Seiten derselben Quelle.",
+ "quellen": [
+  {
+   "id": "dgo-termine",
+   "name": "Digitale Gründerinitiative Oberpfalz – Termine",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.digitale-oberpfalz.de/news-events/termine"
+  },
+  {
+   "id": "techbase-events",
+   "name": "TechBase Regensburg – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.techbase.de/news-termine/events-termine",
+   "folge": "/events-termine/detail/"
+  },
+  {
+   "id": "startup-factory",
+   "name": "StartUP Factory",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://startup-factory.rocks/",
+   "rendern": true
+  },
+  {
+   "id": "ihk-regensburg",
+   "name": "IHK Regensburg für Oberpfalz/Kelheim – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Kammer",
+   "url": "https://www.ihk.de/regensburg/veranstaltungen",
+   "rendern": true
+  },
+  {
+   "id": "ihk-niederbayern",
+   "name": "IHK Niederbayern – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Kammer",
+   "url": "https://www.ihk-niederbayern.de/veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "hwkno",
+   "name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Kammer",
+   "url": "https://www.hwkno.de/veranstaltungen"
+  },
+  {
+   "id": "oth-regensburg",
+   "name": "OTH Regensburg – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.oth-regensburg.de/termine",
+   "folge": "/termine/detailansicht/",
+   "rendern": true
+  },
+  {
+   "id": "uni-regensburg",
+   "name": "Universität Regensburg – Veranstaltungskalender",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender"
+  },
+  {
+   "id": "thd-events",
+   "name": "TH Deggendorf – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.th-deg.de/de/unternehmen/veranstaltungen",
+   "folge": "/de/veranstaltung\\?id=\\d+",
+   "weitere_urls": [
+    "https://www.th-deg.de/de/forschung/veranstaltungen"
+   ],
+   "notiz": "URL 12/2026 auf Unternehmens-/Forschungsveranstaltungen umgestellt (bisher 0 Treffer)"
+  },
+  {
+   "id": "oth-aw",
+   "name": "OTH Amberg-Weiden – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.oth-aw.de/hochschule/aktuelles/veranstaltungen/veranstaltungsliste/",
+   "folge": "/veranstaltungsliste/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "uni-passau",
+   "name": "Universität Passau – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.uni-passau.de/veranstaltungen"
+  },
+  {
+   "id": "hs-landshut",
+   "name": "Hochschule Landshut – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Hochschule",
+   "url": "https://www.haw-landshut.de/veranstaltungen",
+   "folge": "tx_calendarize"
+  },
+  {
+   "id": "link-landshut",
+   "name": "LINK Landshut – Gründerzentrum",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://link-landshut.de/events/",
+   "rendern": true,
+   "notiz": "URL 12/2026 auf Eventseite umgestellt"
+  },
+  {
+   "id": "gzdn",
+   "name": "Gründerzentrum Digitalisierung Niederbayern – Events",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://gzdn.de/events/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "innkubator",
+   "name": "INN.KUBATOR Passau",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://innkubator.spaces.nexudus.com/events",
+   "folge": "/events/\\d+"
+  },
+  {
+   "id": "itc-deggendorf",
+   "name": "ITC Deggendorf – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.itc-deggendorf.de/veranstaltungen",
+   "rendern": true
+  },
+  {
+   "id": "sensorik-cluster",
+   "name": "Strategische Partnerschaft Sensorik – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Cluster",
+   "url": "https://www.sensorik-bayern.de/seminare",
+   "folge": "/seminare?/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "energieagentur-regensburg",
+   "name": "Energieagentur Regensburg – Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Verband",
+   "url": "https://www.energieagentur-regensburg.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://www.energieagentur-regensburg.de/news-veranstaltungen"
+   ]
+  },
+  {
+   "id": "regensburg-wirtschaft",
+   "name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://www.regensburg.de/veranstaltungen"
+  },
+  {
+   "id": "bayern-innovativ",
+   "name": "Bayern Innovativ – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Cluster",
+   "url": "https://www.bayern-innovativ.de/events-termine/",
+   "folge": "/events-termine/[a-z0-9-]{8,}"
+  },
+  {
+   "id": "baystartup",
+   "name": "BayStartUP – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründernetzwerk",
+   "url": "https://www.baystartup.de/termine",
+   "folge": "/termine/detailview/"
+  },
+  {
+   "id": "munich-startup",
+   "name": "Munich Startup – Eventkalender",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Plattform",
+   "url": "https://www.munich-startup.de/events/",
+   "folge": "/events?/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "unternehmertum",
+   "name": "UnternehmerTUM – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.unternehmertum.de/events"
+  },
+  {
+   "id": "zollhof",
+   "name": "ZOLLHOF Nürnberg – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://zollhof.de/events/",
+   "rendern": true
+  },
+  {
+   "id": "gruenderland-bayern",
+   "name": "Gründerland Bayern – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Plattform",
+   "url": "https://www.gruenderland.bayern/veranstaltungen/",
+   "folge": "/veranstaltungen/event/",
+   "rendern": true
+  },
+  {
+   "id": "werk1",
+   "name": "WERK1 München – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.werk1.com/events"
+  },
+  {
+   "id": "munich-urban-colab",
+   "name": "Munich Urban Colab – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.munich-urban-colab.de/events"
+  },
+  {
+   "id": "bauindustrie-bayern",
+   "name": "Bayerischer Bauindustrieverband – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Verband",
+   "url": "https://www.bauindustrie-bayern.de/verband/veranstaltungen",
+   "rendern": true
+  },
+  {
+   "id": "bayika",
+   "name": "Bayerische Ingenieurekammer-Bau – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Kammer",
+   "url": "https://www.bayika.de/de/veranstaltungen/",
+   "folge": "/veranstaltungen/[a-z0-9-]{6,}",
+   "weitere_urls": [
+    "https://www.bayika.de/de/beratung-und-service/veranstaltungen/"
+   ]
+  },
+  {
+   "id": "ihk-muenchen",
+   "name": "IHK München und Oberbayern – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Kammer",
+   "url": "https://www.ihk-muenchen.de/service-beratung/veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "ihk-nuernberg",
+   "name": "IHK Nürnberg für Mittelfranken – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Kammer",
+   "url": "https://www.ihk-nuernberg.de/ihk-themen/internationale-wirtschaft/veranstaltungen-international",
+   "rendern": true,
+   "weitere_urls": [
+    "https://www.ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung"
+   ]
+  },
+  {
+   "id": "ihk-schwaben",
+   "name": "IHK Schwaben – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Kammer",
+   "url": "https://www.ihk.de/schwaben/veranstaltungen"
+  },
+  {
+   "id": "hwk-muenchen",
+   "name": "Handwerkskammer für München und Oberbayern – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Kammer",
+   "url": "https://www.hwk-muenchen.de/veranstaltungen"
+  },
+  {
+   "id": "messe-muenchen",
+   "name": "Messe München – Messekalender",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Messe",
+   "url": "https://messe-muenchen.de/de/veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "nuernbergmesse",
+   "name": "NürnbergMesse – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Messe",
+   "url": "https://www.nuernbergmesse.de/de-de/veranstaltungen/veranstaltungskalender",
+   "rendern": true
+  },
+  {
+   "id": "messe-augsburg",
+   "name": "Messe Augsburg – Messen und Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Messe",
+   "url": "https://www.messeaugsburg.de/de/terminkalender",
+   "folge": "/de/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "tum-venture-labs",
+   "name": "TUM Venture Labs – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Hochschule",
+   "url": "https://www.tum-venture-labs.de/events/"
+  },
+  {
+   "id": "hm-sce",
+   "name": "Strascheg Center for Entrepreneurship (HM) – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Hochschule",
+   "url": "https://www.sce.de/angebote/start-up-programme/events-community.html",
+   "rendern": true
+  },
+  {
+   "id": "digital-hub-mobility",
+   "name": "Gründerzentrum Augsburg (Digitales Zentrum Schwaben) – Events",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.dzsw.de/veranstaltungen/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "groundbreakers",
+   "name": "GROUNDBREAKERS – Events",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Accelerator",
+   "url": "https://groundbreakers.io/events"
+  },
+  {
+   "id": "startup-region-stuttgart",
+   "name": "Start-up-Region Stuttgart – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://www.startup-region-stuttgart.de/termine"
+  },
+  {
+   "id": "startupbw",
+   "name": "Start-up BW – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender",
+   "folge": "/veranstaltung/",
+   "rendern": true
+  },
+  {
+   "id": "startupverband",
+   "name": "Startup-Verband – Events",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://startupverband.de/events/"
+  },
+  {
+   "id": "dgnb",
+   "name": "DGNB – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.dgnb.de/de/events-und-termine/aktuelle-veranstaltungen",
+   "folge": "/events-und-termine/[a-z0-9-]{8,}"
+  },
+  {
+   "id": "bsw-solar",
+   "name": "BSW-Solar – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.solarwirtschaft.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://www.solarwirtschaft.de/veranstaltungen/branchentermine/",
+    "https://www.solarwirtschaft.de/veranstaltungen/verbandstermine/"
+   ]
+  },
+  {
+   "id": "zvdh",
+   "name": "Zentralverband des Deutschen Dachdeckerhandwerks – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.dachdecker.de/termine",
+   "aktiv": false,
+   "notiz": "robots.txt untersagt den automatischen Abruf – per Websuche prüfen"
+  },
+  {
+   "id": "vdma",
+   "name": "VDMA – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.vdma.eu/kalender",
+   "folge": "/kalender/-/event/view/"
+  },
+  {
+   "id": "dena",
+   "name": "dena – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Agentur",
+   "url": "https://www.dena.de/infocenter/alle-veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "bitkom",
+   "name": "Bitkom – Events",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.bitkom.org/Events",
+   "weitere_urls": [
+    "https://www.bitkom.org/events"
+   ]
+  },
+  {
+   "id": "bauindustrie-de",
+   "name": "Hauptverband der Deutschen Bauindustrie – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.bauindustrie.de/termine"
+  },
+  {
+   "id": "zdb",
+   "name": "Zentralverband Deutsches Baugewerbe – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.zdb.de/presse/termine",
+   "folge": "/presse/termine/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "zdh",
+   "name": "Zentralverband des Deutschen Handwerks – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.zdh.de/presse/veranstaltungen/",
+   "folge": "/presse/veranstaltungen/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "buildingsmart",
+   "name": "buildingSMART Deutschland – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.buildingsmart.de/bim-knowhow/buildingsmart-veranstaltungen",
+   "folge": "/termine?/"
+  },
+  {
+   "id": "planen-bauen-40",
+   "name": "planen-bauen 4.0 – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://planen-bauen40.de/termine/",
+   "rendern": true
+  },
+  {
+   "id": "heinze-events",
+   "name": "Heinze – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.heinze.de/events/",
+   "folge": "/events?/[a-z0-9-]{6,}",
+   "aktiv": false,
+   "notiz": "2026-11-23: HTTP 403 seit 18.11. (Abruf gesperrt) – deaktiviert, per Websuche abdecken"
+  },
+  {
+   "id": "feuerverzinken",
+   "name": "Industrieverband Feuerverzinken – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.feuerverzinken.com/termine-und-veranstaltungen",
+   "weitere_urls": [
+    "https://www.feuerverzinken.com/praxiswissen/webinare"
+   ],
+   "rendern": true
+  },
+  {
+   "id": "zvo",
+   "name": "Zentralverband Oberflächentechnik – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.zvo.org/events/termine"
+  },
+  {
+   "id": "wvm",
+   "name": "Wirtschaftsverband Stahl- und Metallverarbeitung – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.wsm-net.de/aktuelles/termine-/-veranstaltungen"
+  },
+  {
+   "id": "bdew",
+   "name": "BDEW – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.bdew.de/service/veranstaltungen/"
+  },
+  {
+   "id": "bwp",
+   "name": "Bundesverband Wärmepumpe – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "geb-energieberater",
+   "name": "GIH Energieberater – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Verband",
+   "url": "https://www.gih.de/veranstaltungen/"
+  },
+  {
+   "id": "hannover-messe-deutsche-messe",
+   "name": "Deutsche Messe Hannover – Messekalender",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messe.de/de/messen/",
+   "rendern": true
+  },
+  {
+   "id": "messe-stuttgart",
+   "name": "Messe Stuttgart – Messekalender",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messe-stuttgart.de/messen-events/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "messe-frankfurt",
+   "name": "Messe Frankfurt – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messefrankfurt.com/frankfurt/de/messen-events.html",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "messe-duesseldorf",
+   "name": "Messe Düsseldorf – Messekalender",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messe-duesseldorf.de/de/messen_und_events/messen_national_und_international"
+  },
+  {
+   "id": "koelnmesse",
+   "name": "Koelnmesse – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.koelnmesse.de/aktuelle-termine/alle-messen/",
+   "folge": "/(messen|veranstaltungen)/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "messe-berlin",
+   "name": "Messe Berlin – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/"
+  },
+  {
+   "id": "messe-essen",
+   "name": "Messe Essen – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messe-essen.de/event-kalender",
+   "folge": "/(messen|events?)/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "schall-messen",
+   "name": "P. E. Schall – Messen (Blechexpo, Fakuma u. a.)",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://schall-messen.de/"
+  },
+  {
+   "id": "auma-bau",
+   "name": "AUMA Messedatenbank – Messen finden",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.auma.de/messen-finden/",
+   "folge": "messen-finden/details"
+  },
+  {
+   "id": "eventbrite-regensburg",
+   "name": "Eventbrite – Business-Events Regensburg",
+   "art": "events",
+   "region": "Ostbayern",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany--regensburg/business--events/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-muenchen-startup",
+   "name": "Eventbrite – Start-up-Events München",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany--m%C3%BCnchen/startup/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-nuernberg",
+   "name": "Eventbrite – Business-Events Nürnberg",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany--n%C3%BCrnberg/business--events/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-contech",
+   "name": "Eventbrite – ConTech Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany/contech/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-proptech",
+   "name": "Eventbrite – PropTech Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany/proptech/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-photovoltaik",
+   "name": "Eventbrite – Photovoltaik Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany/photovoltaik/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-handwerk",
+   "name": "Eventbrite – Handwerk Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.de/d/germany/handwerk/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eventbrite-wien-startup",
+   "name": "Eventbrite – Start-up-Events Wien",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.at/d/austria--wien/startup/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "wko-veranstaltungen",
+   "name": "WKO – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Kammer",
+   "url": "https://www.wko.at/veranstaltungen"
+  },
+  {
+   "id": "austrianstartups",
+   "name": "AustrianStartups – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Plattform",
+   "url": "https://austrianstartups.com/events",
+   "rendern": true,
+   "weitere_urls": [
+    "https://austrianstartups.com/page/startup-agenda"
+   ]
+  },
+  {
+   "id": "wirtschaftsagentur-wien",
+   "name": "Wirtschaftsagentur Wien – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://wirtschaftsagentur.at/veranstaltungen/",
+   "folge": "/veranstaltungen/[a-z0-9-]{6,}"
+  },
+  {
+   "id": "tech2b",
+   "name": "tech2b Linz – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Gründerzentrum",
+   "url": "https://www.tech2b.at/events/",
+   "folge": "/events?/[a-z0-9-]{6,}",
+   "rendern": true
+  },
+  {
+   "id": "startup-salzburg",
+   "name": "Startup Salzburg – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Gründerzentrum",
+   "url": "https://www.startup-salzburg.at/termine/",
+   "rendern": true
+  },
+  {
+   "id": "business-upper-austria",
+   "name": "Business Upper Austria – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Cluster",
+   "url": "https://www.biz-up.at/veranstaltungen/"
+  },
+  {
+   "id": "ecoplus-cluster",
+   "name": "ecoplus Cluster Niederösterreich – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Cluster",
+   "url": "https://www.ecoplus.at/veranstaltungen/",
+   "folge": "/newsroom/",
+   "rendern": true
+  },
+  {
+   "id": "pv-austria",
+   "name": "PV Austria – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Verband",
+   "url": "https://pvaustria.at/veranstaltungen/",
+   "aktiv": false,
+   "notiz": "2026-11-09: Server beendet die Verbindung bei jedem Abruf – deaktiviert, per Websuche abdecken."
+  },
+  {
+   "id": "messe-wels",
+   "name": "Messe Wels – Messekalender",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Messe",
+   "url": "https://messe-wels.at/ne13/?pn=1&ly=7&sn=5000&nav=messekalender"
+  },
+  {
+   "id": "startupticker",
+   "name": "Startupticker.ch – Events",
+   "art": "events",
+   "region": "Schweiz",
+   "typ": "Plattform",
+   "url": "https://www.startupticker.ch/en/events"
+  },
+  {
+   "id": "mch-messe-basel",
+   "name": "MCH Group – Messen Basel/Zürich",
+   "art": "events",
+   "region": "Schweiz",
+   "typ": "Messe",
+   "url": "https://www.mch-group.com/de/events",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "eu-startups-events",
+   "name": "EU-Startups – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Medien",
+   "url": "https://www.eu-startups.com/events/",
+   "notiz": "2026-11-16: HTTP 403 seit 10.11. (Abruf gesperrt) – deaktiviert, per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "contech-events-blackprint",
+   "name": "Built Environment Events (international)",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Plattform",
+   "url": "https://www.eventbrite.com/d/europe/construction-technology/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-groundbreakers",
+   "name": "GROUNDBREAKERS – Start-ups",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Accelerator",
+   "url": "https://groundbreakers.io/en",
+   "website_text": "^Website"
+  },
+  {
+   "id": "liste-gzdn",
+   "name": "GZDN – Start-ups",
+   "art": "liste",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://gzdn.de/startups/"
+  },
+  {
+   "id": "liste-techbase",
+   "name": "TechBase Regensburg – Start-ups",
+   "art": "liste",
+   "region": "Ostbayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.techbase.de/start-ups/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-zollhof",
+   "name": "ZOLLHOF – Start-ups",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://zollhof.de/startups/",
+   "rendern": true
+  },
+  {
+   "id": "liste-bayern-kapital",
+   "name": "Bayern Kapital – Portfolio",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Investor",
+   "url": "https://bayernkapital.de/portfolio/",
+   "folge": "/portfolio/portfolio-ueberblick/",
+   "profile": true,
+   "rendern": true
+  },
+  {
+   "id": "liste-htgf",
+   "name": "High-Tech Gründerfonds – Portfolio",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Investor",
+   "url": "https://www.htgf.de/portfolio/",
+   "folge": "/portfolio/htgffamily/",
+   "profile": true,
+   "rendern": true
+  },
+  {
+   "id": "liste-munich-urban-colab",
+   "name": "Munich Urban Colab – Start-ups",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Gründerzentrum",
+   "url": "https://www.munich-urban-colab.de/startups",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-axel",
+   "name": "AXEL Energie-Accelerator – Start-ups",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Accelerator",
+   "url": "https://axel-accelerator.de/startups/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-eu-startups-energy",
+   "name": "EU-Startups Verzeichnis – Energie",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Medien",
+   "url": "https://www.eu-startups.com/directory/wpbdp_category/energy-cleantech/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-eu-startups-proptech",
+   "name": "EU-Startups Verzeichnis – PropTech/ConTech",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Medien",
+   "url": "https://www.eu-startups.com/directory/wpbdp_category/real-estate/",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-startbase-bau",
+   "name": "Startbase – Start-ups Bau und Immobilien",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.startbase.de/startups/?branche=bau-immobilien"
+  },
+  {
+   "id": "liste-unternehmertum-xpreneurs",
+   "name": "UnternehmerTUM XPRENEURS – Start-ups",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Accelerator",
+   "url": "https://www.unternehmertum.de/startups",
+   "aktiv": false,
+   "notiz": "automatischer Abruf nicht möglich (Seite blockiert oder Adresse unbekannt) – per Websuche prüfen"
+  },
+  {
+   "id": "liste-tech2b",
+   "name": "tech2b – Start-ups",
+   "art": "liste",
+   "region": "Österreich",
+   "typ": "Gründerzentrum",
+   "url": "https://www.tech2b.at/startups/"
+  },
+  {
+   "id": "liste-climate-kic",
+   "name": "EIT InnoEnergy – Portfolio",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Investor",
+   "url": "https://www.innoenergy.com/discover-innovative-solutions/"
+  },
+  {
+   "id": "messen-de-energiewirtschaft",
+   "name": "messen.de – Messekalender Energiewirtschaft",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messen.de/de/1048/branche/energiewirtschaft",
+   "weitere_urls": [
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=2",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=3",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=4",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=5",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=6",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=7",
+    "https://www.messen.de/de/1048/branche/energiewirtschaft?page=8"
+   ],
+   "branchen": [
+    "Energie & Solar"
+   ]
+  },
+  {
+   "id": "messen-de-solarenergie",
+   "name": "messen.de – Messekalender Solarenergie",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messen.de/de/1249/branche/solarenergie",
+   "weitere_urls": [
+    "https://www.messen.de/de/1249/branche/solarenergie?page=2",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=3",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=4",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=5",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=6",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=7",
+    "https://www.messen.de/de/1249/branche/solarenergie?page=8"
+   ],
+   "branchen": [
+    "Energie & Solar"
+   ]
+  },
+  {
+   "id": "messen-de-erneuerbare-energien",
+   "name": "messen.de – Messekalender Erneuerbare Energien",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messen.de/de/1230/branche/erneuerbare-energien",
+   "weitere_urls": [
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=2",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=3",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=4",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=5",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=6",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=7",
+    "https://www.messen.de/de/1230/branche/erneuerbare-energien?page=8"
+   ],
+   "branchen": [
+    "Energie & Solar"
+   ]
+  },
+  {
+   "id": "messen-de-ausbau",
+   "name": "messen.de – Messekalender Ausbau",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messen.de/de/1424/branche/ausbau",
+   "weitere_urls": [
+    "https://www.messen.de/de/1424/branche/ausbau?page=2",
+    "https://www.messen.de/de/1424/branche/ausbau?page=3",
+    "https://www.messen.de/de/1424/branche/ausbau?page=4",
+    "https://www.messen.de/de/1424/branche/ausbau?page=5",
+    "https://www.messen.de/de/1424/branche/ausbau?page=6",
+    "https://www.messen.de/de/1424/branche/ausbau?page=7",
+    "https://www.messen.de/de/1424/branche/ausbau?page=8"
+   ],
+   "branchen": [
+    "Bau & Immobilien"
+   ]
+  },
+  {
+   "id": "messen-de-bau-und-heimwerkerbedarf",
+   "name": "messen.de – Messekalender Bau- und Heimwerkerbedarf",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Messe",
+   "url": "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf",
+   "weitere_urls": [
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=2",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=3",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=4",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=5",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=6",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=7",
+    "https://www.messen.de/de/1416/branche/bau-und-heimwerkerbedarf?page=8"
+   ],
+   "branchen": [
+    "Bau & Immobilien"
+   ]
+  },
+  {
+   "id": "gruenderkueche-termine",
+   "name": "Gründerküche – wöchentliche Termin-Highlights für Start-ups",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.gruenderkueche.de/news/events/",
+   "modus": "zeilen",
+   "folge": "/news/events/termin-highlights",
+   "weitere_urls": [
+    "https://www.gruenderkueche.de/startup-und-gruender-events/"
+   ]
+  },
+  {
+   "id": "fuer-gruender-events",
+   "name": "für-gründer.de – Gründer-Events des Monats",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.fuer-gruender.de/blog/",
+   "modus": "zeilen",
+   "folge": "/blog/(gruender-events|top-gruenderevents)"
+  },
+  {
+   "id": "pv-magazine-webinare",
+   "name": "pv magazine – Webinare",
+   "art": "events",
+   "region": "Online",
+   "typ": "Medien",
+   "url": "https://www.pv-magazine.de/events/webinare/",
+   "branchen": [
+    "Energie & Solar"
+   ],
+   "folge": "/webinare/[a-z0-9-]{8,}",
+   "weitere_urls": [
+    "https://www.pv-magazine.de/events/"
+   ]
+  },
+  {
+   "id": "gentner-events",
+   "name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://events.gentner.de/",
+   "folge": "/[a-z0-9-]{8,}"
+  },
+  {
+   "id": "brutkasten-events",
+   "name": "brutkasten – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Medien",
+   "url": "https://brutkasten.com/events",
+   "aktiv": false,
+   "notiz": "2026-11-09: HTTP 403 (Abruf gesperrt) – deaktiviert, wird per Websuche abgedeckt."
+  },
+  {
+   "id": "i2c-tuwien",
+   "name": "TU Wien Innovation Incubation Center – Events",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Hochschule",
+   "url": "https://i2c.tuwien.ac.at/events-calendar/?ical=1"
+  },
+  {
+   "id": "sfg-steiermark",
+   "name": "Steirische Wirtschaftsförderung SFG – Veranstaltungen",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://www.sfg.at/veranstaltungen/",
+   "rendern": true
+  },
+  {
+   "id": "bayern-international",
+   "name": "Bayern International – Termine und Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://www.bayern-international.de/termine-veranstaltungen",
+   "rendern": true
+  },
+  {
+   "id": "dev-events-at",
+   "name": "dev.events – Start-up-Meetups Österreich",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Plattform",
+   "url": "https://dev.events/meetups/EU/AT/startup"
+  },
+  {
+   "id": "dev-events-de",
+   "name": "dev.events – Start-up-Meetups Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://dev.events/meetups/EU/DE/startup"
+  },
+  {
+   "id": "handwerk-digital",
+   "name": "Mittelstand-Digital Zentrum Handwerk – Veranstaltungen",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Kompetenzzentrum",
+   "url": "https://handwerkdigital.de/veranstaltungen",
+   "aktiv": false,
+   "notiz": "2026-11-09: Seite liefert 404; Mittelstand-Digital-Netzwerk 2026 neu aufgestellt – deaktiviert, per Websuche abdecken."
+  },
+  {
+   "id": "intersolar-events",
+   "name": "The smarter E Europe – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Messe",
+   "url": "https://www.intersolar.de/",
+   "branchen": [
+    "Energie & Solar"
+   ],
+   "folge": "/(veranstaltungen|events?|konferenz|forum)/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "startbase-events",
+   "name": "Startbase – Start-up-Events Deutschland",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Plattform",
+   "url": "https://www.startbase.de/events/",
+   "folge": "/events/[a-z0-9-]{8,}"
+  },
+  {
+   "id": "wrs-termine",
+   "name": "Wirtschaftsförderung Region Stuttgart – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://wrs.region-stuttgart.de/termine/",
+   "folge": "/termine/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "it-region-stuttgart",
+   "name": "IT-Region Stuttgart – Termine",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Wirtschaftsförderung",
+   "url": "https://it.region-stuttgart.de/termine/",
+   "folge": "/termine/[a-z0-9-]{4,}"
+  },
+  {
+   "id": "liste-bau-futurelab",
+   "name": "BAU – Future Lab und Start-ups",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Messe",
+   "url": "https://bau-muenchen.com/en/trade-fair/program/futurelabandstartups/"
+  },
+  {
+   "id": "liste-smarter-e-award",
+   "name": "The smarter E Award – Finalisten",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Messe",
+   "url": "https://www.thesmartere-award.com/press-release/finalists-tse-award",
+   "rendern": true
+  },
+  {
+   "id": "liste-startbase-axel",
+   "name": "Startbase – AXEL Energie-Accelerator",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Accelerator",
+   "url": "https://www.startbase.de/organization/axel-der-energie-accelerator/"
+  },
+  {
+   "id": "liste-ingenieur-100-bau",
+   "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/"
+  },
+  {
+   "id": "liste-contech-report",
+   "name": "starting-up.de – ConTech-Start-up-Report 2026",
+   "art": "liste",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html"
+  },
+  {
+   "id": "liste-energy-launchpad",
+   "name": "Bayern Innovativ – Energy Launchpad Award 2026",
+   "art": "liste",
+   "region": "Bayern",
+   "typ": "Cluster",
+   "url": "https://www.bayern-innovativ.de/en/emagazine/detail/the-2026-energy-launchpad-award-supports-energy-innovations-from-the-dach-region/"
+  },
+  {
+   "id": "liste-contech-award-ch",
+   "name": "Startupticker – ConTech Award Finalisten (Schweiz)",
+   "art": "liste",
+   "region": "Schweiz",
+   "typ": "Medien",
+   "url": "https://startupticker.ch/en/news/ten-startups-proceed-to-the-finals-of-the-contech-award"
+  },
+  {
+   "id": "firmen-nachrecherche",
+   "name": "Nachrecherche: Unternehmensangaben einzelner Start-ups",
+   "art": "firmen",
+   "region": "Deutschland",
+   "typ": "Nachrecherche",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
+   "urls": [
+    "http://conxai.com/",
+    "https://crafthunt.app/",
+    "https://www.sparkefuels.com/",
+    "https://www.elviorobotics.com/",
+    "https://www.atlasmetrics.io/",
+    "https://www.getsunhat.com/de",
+    "https://fides.technology/de",
+    "https://www.briink.com/",
+    "https://voltfang.de/",
+    "https://www.phelas.com/de",
+    "https://www.entrixenergy.com/de",
+    "https://www.suena.energy/",
+    "https://reverion.com/",
+    "https://www.cylib.de/de",
+    "https://www.greenlyte.tech/",
+    "http://www.abstract.build",
+    "http://www.aestico.ch",
+    "http://www.de-solutions.info",
+    "http://www.ped4bim.com",
+    "http://www.capmo.de",
+    "http://www.fenx.ch",
+    "https://www.themobbot.com/",
+    "http://www.voliro.ch",
+    "https://www.kodex-ai.com/",
+    "https://kertos.io/",
+    "https://bimeto.de/",
+    "https://www.powerio.com/de",
+    "https://diafania.de/de",
+    "https://natstruct.de/",
+    "https://3d-bautec.com/",
+    "https://melt-ing.com/",
+    "https://nanolope.de/"
+   ],
+   "notiz": "Websites aus Listen und Berichten, deren Sitz und Kurzbeschreibung automatisch aus Website und Impressum gelesen werden."
+  },
+  {
+   "id": "firmen-bayern-listen",
+   "name": "Nachrecherche: Bayerische Start-ups aus Ranglisten und Startup-Portalen",
+   "art": "firmen",
+   "region": "Bayern",
+   "typ": "Nachrecherche",
+   "url": "https://www.failory.com/startups/bayern",
+   "urls": [
+    "https://feld.energy/",
+    "https://kiutra.com/",
+    "https://www.twaice.com/",
+    "https://voltstorage.com/",
+    "https://www.tado.com/de-de/",
+    "https://www.navvis.com/de",
+    "https://remberg.com/de",
+    "https://hyperdrives.de/",
+    "https://www.vernaio.com/",
+    "https://symphera.io/",
+    "https://efficient-energy.de/",
+    "https://germanbionic.com/",
+    "https://www.agile-robots.com/",
+    "https://www.fernride.com/",
+    "https://www.orcan-energy.com/",
+    "https://www.proximafusion.com/",
+    "https://marvelfusion.com/",
+    "https://www.hivemq.com/",
+    "https://kinexon.com/",
+    "https://www.simscale.com/",
+    "https://crafthunt.app/de",
+    "https://www.homenergy.de/",
+    "https://www.capmo.com/de",
+    "https://www.cylib.de/de/impressum",
+    "https://www.greenlyte.tech/imprint",
+    "https://www.briink.com/impressum",
+    "https://www.getsunhat.com/de/impressum",
+    "https://www.sparkefuels.com/privacy-legal-notice",
+    "https://www.conxai.com/imprint",
+    "https://www.fenx.ch/impressum",
+    "https://voliro.com/imprint",
+    "https://themobbot.com/"
+   ],
+   "notiz": "Websites aus der failory-Rangliste Bayern, Munich-Startup-Themenseiten und Berichten; Sitz und Kurzbeschreibung werden automatisch aus Website und Impressum gelesen."
+  },
+  {
+   "id": "messe-fiera-milano",
+   "name": "Fiera Milano – Messekalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.fieramilano.it/en/calendar.html",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "messe-bolognafiere",
+   "name": "BolognaFiere – Messekalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://bolognafiere.it/calendario/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-ieg-rimini",
+   "name": "Italian Exhibition Group (Rimini) – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.iegexpo.it/it/calendario-manifestazioni",
+   "notiz": "2026-12-07: HTTP 403 seit 04.12. (Abruf gesperrt) – deaktiviert, Ecomondo/KEY u. a. per Websuche abdecken",
+   "rendern": true,
+   "aktiv": false
+  },
+  {
+   "id": "messe-ifema",
+   "name": "IFEMA Madrid – Messekalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.ifema.es/en/calendar",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-fira-barcelona",
+   "name": "Fira Barcelona – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.firabarcelona.com/en/trade_show/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "messe-viparis",
+   "name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.viparis.com/en/news-events/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-eurexpo-lyon",
+   "name": "Eurexpo Lyon – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.gl-lyonevents.com/fr/agenda",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "messe-rai",
+   "name": "RAI Amsterdam – Agenda",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.rai.nl/agenda",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "folge": "/agenda/[a-z0-9-]+",
+   "rendern": true
+  },
+  {
+   "id": "messe-jaarbeurs",
+   "name": "Jaarbeurs Utrecht – Agenda",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.jaarbeurs.nl/agenda",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-brussels-expo",
+   "name": "Brussels Expo – Agenda",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.brussels-expo.com/en/agenda",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-bvv-brno",
+   "name": "BVV Brno – Messekalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.bvv.cz/en/calendar",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-pva-prag",
+   "name": "PVA Expo Praha – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://pvaexpo.cz/en/fair-calendar",
+   "notiz": "Kalender-URL liefert seit 29.11.2026 HTTP 404; Termine vorerst per Websuche abdecken.",
+   "folge": "/en/event/\\d+",
+   "aktiv": false
+  },
+  {
+   "id": "messe-mtp-poznan",
+   "name": "MTP Poznań – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.mtp.pl/en/calendar/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "messe-ptak-warsaw",
+   "name": "Ptak Warsaw Expo – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://warsawexpo.eu/en/fair-calendar/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "folge": "/en/fair-calendar/[a-z0-9-]+/"
+  },
+  {
+   "id": "messe-excel-london",
+   "name": "ExCeL London – What's on",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.excel.london/visitor/whats-on",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-nec",
+   "name": "NEC Birmingham – What's on",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.thenec.co.uk/whats-on/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-stockholmsmassan",
+   "name": "Stockholmsmässan – Kalender",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.stockholmsmassan.se/en/calendar/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "weitere_urls": [
+    "https://stockholmsmassan.se/kalender/?ical=1"
+   ]
+  },
+  {
+   "id": "messe-bella-center",
+   "name": "Bella Center Copenhagen – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.bellacentercopenhagen.dk/en/events",
+   "notiz": "Website vom Abruf aus nicht erreichbar (DNS); per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "messe-messukeskus",
+   "name": "Messukeskus Helsinki – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messegelände",
+   "url": "https://www.messukeskus.com/en/for-visitors/events/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-wien",
+   "name": "Messe Wien – Veranstaltungskalender",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Messegelände",
+   "url": "https://vieconcenter.at/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "messe-salzburg",
+   "name": "Messezentrum Salzburg – Kalender",
+   "art": "events",
+   "region": "Österreich",
+   "typ": "Messegelände",
+   "url": "https://www.messezentrum-salzburg.at/de/veranstaltungen",
+   "notiz": "kein maschinenlesbarer Kalender gefunden; per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "messe-bernexpo",
+   "name": "BERNEXPO – Veranstaltungen",
+   "art": "events",
+   "region": "Schweiz",
+   "typ": "Messegelände",
+   "url": "https://bernexpo.ch/de/kalender",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "messe-zuerich",
+   "name": "MCH Messe Basel/Zürich – Messen",
+   "art": "events",
+   "region": "Schweiz",
+   "typ": "Messegelände",
+   "url": "https://www.messe-basel.com/de/events?categories=messe",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "build-up-eu",
+   "name": "BUILD UP (EU-Portal Energieeffizienz von Gebäuden) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Portal",
+   "url": "https://build-up.ec.europa.eu/en/news-and-events/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "een-events",
+   "name": "Enterprise Europe Network – Events und Partnerbörsen",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Netzwerk",
+   "url": "https://een.ec.europa.eu/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "fiec-events",
+   "name": "FIEC (Europäischer Bauindustrieverband) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://www.fiec.eu/upcoming-events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "ectp-events",
+   "name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://ectp.info/events/?ical=1",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "egga-events",
+   "name": "EGGA (Europäischer Verband der Feuerverzinker) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://www.galvanizingeurope.org/events-publications/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "solarpower-europe-events",
+   "name": "SolarPower Europe – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://www.solarpowereurope.org/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "solarplaza-events",
+   "name": "Solarplaza – Konferenzen",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Veranstalter",
+   "url": "https://www.solarplaza.com/events/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "innoenergy-events",
+   "name": "EIT InnoEnergy – The Business Booster",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Programm",
+   "url": "https://tbb.innoenergy.com/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "climate-kic-events",
+   "name": "EIT Climate-KIC – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Programm",
+   "url": "https://www.climate-kic.org/get-involved/attend-an-event/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "eit-manufacturing-events",
+   "name": "EIT (alle Innovationsgemeinschaften) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Programm",
+   "url": "https://www.eit.europa.eu/news-events/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events"
+  },
+  {
+   "id": "hydrogen-europe-events",
+   "name": "Hydrogen Europe – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://hydrogeneurope.eu/events/",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "buildingsmart-events",
+   "name": "buildingSMART International – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Verband",
+   "url": "https://www.buildingsmart.org/events/",
+   "notiz": "Website sperrt automatische Abrufe (403); per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "sifted-events",
+   "name": "Sifted – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Medien",
+   "url": "https://sifted.eu/events",
+   "notiz": "keine Eventseite gefunden; per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "startup-europe-events",
+   "name": "Startup Europe (EU-Kommission) – Events",
+   "art": "events",
+   "region": "Europa",
+   "typ": "EU-Portal",
+   "url": "https://digital-strategy.ec.europa.eu/en/events",
+   "notiz": "Europa-Erweiterung: wichtige Messen, Kongresse und Start-up-Events",
+   "rendern": true
+  },
+  {
+   "id": "eventseye-building-construction",
+   "name": "eventseye – Fachmessen Europa: Bau",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-renewal-renovations",
+   "name": "eventseye – Fachmessen Europa: Sanierung",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_renewal-renovations.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_renewal-renovations_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_renewal-renovations_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_renewal-renovations_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_renewal-renovations_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-heating-air-conditioning",
+   "name": "eventseye – Fachmessen Europa: Heizung, Klima",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_heating-air-conditioning.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_heating-air-conditioning_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_heating-air-conditioning_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_heating-air-conditioning_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_heating-air-conditioning_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-industrial-building",
+   "name": "eventseye – Fachmessen Europa: Industriebau",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_industrial-building.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_industrial-building_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_industrial-building_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_industrial-building_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_industrial-building_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-software-tools-for-building",
+   "name": "eventseye – Fachmessen Europa: Bau-Software",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_software-tools-for-building.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_software-tools-for-building_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_software-tools-for-building_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_software-tools-for-building_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_software-tools-for-building_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-clean-energies-renewable-energies",
+   "name": "eventseye – Fachmessen Europa: Erneuerbare Energien",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_clean-energies-renewable-energies_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-energy-production-transportation",
+   "name": "eventseye – Fachmessen Europa: Energieerzeugung und -netze",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_energy-production-transportation.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_energy-production-transportation_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_energy-production-transportation_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_energy-production-transportation_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_energy-production-transportation_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-biofuels-hydrogen",
+   "name": "eventseye – Fachmessen Europa: Wasserstoff, Biokraftstoffe",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_biofuels-hydrogen_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-metal-working-industries",
+   "name": "eventseye – Fachmessen Europa: Metallbearbeitung",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_metal-working-industries_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-surface-treatment-technologies-coatings",
+   "name": "eventseye – Fachmessen Europa: Oberflächentechnik",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_surface-treatment-technologies-coatings.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_surface-treatment-technologies-coatings_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_surface-treatment-technologies-coatings_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_surface-treatment-technologies-coatings_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_surface-treatment-technologies-coatings_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-adhesion-paints-coating-technologies",
+   "name": "eventseye – Fachmessen Europa: Lacke, Beschichtung",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_adhesion-paints-coating-technologies.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_adhesion-paints-coating-technologies_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_adhesion-paints-coating-technologies_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_adhesion-paints-coating-technologies_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_adhesion-paints-coating-technologies_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-subcontracting-suppliers-partners",
+   "name": "eventseye – Fachmessen Europa: Zulieferung",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_subcontracting-suppliers-partners_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-machines-tools-tools",
+   "name": "eventseye – Fachmessen Europa: Werkzeugmaschinen",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-robotics",
+   "name": "eventseye – Fachmessen Europa: Robotik",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_robotics.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_robotics_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_robotics_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_robotics_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_robotics_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-welding",
+   "name": "eventseye – Fachmessen Europa: Schweißen",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_welding.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_welding_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_welding_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_welding_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_welding_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-waste-management-recycling",
+   "name": "eventseye – Fachmessen Europa: Recycling, Kreislauf",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_waste-management-recycling_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-advanced-materials",
+   "name": "eventseye – Fachmessen Europa: Werkstoffe",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_advanced-materials_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "eventseye-logistics-transportation-engineering-han",
+   "name": "eventseye – Fachmessen Europa: Logistik",
+   "art": "events",
+   "region": "Europa",
+   "typ": "Messeverzeichnis",
+   "url": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-handling-operations-storage.html",
+   "weitere_urls": [
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-handling-operations-storage_1.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-handling-operations-storage_2.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-handling-operations-storage_3.html",
+    "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-handling-operations-storage_4.html"
+   ],
+   "modus": "zeilen",
+   "datumsformat": "us",
+   "kontext": 4,
+   "notiz": "Europa-Erweiterung: Messeverzeichnis je Branche (Terminzeilen, Daten im US-Format); Treffer vor Aufnahme beim Veranstalter prüfen"
+  },
+  {
+   "id": "liste-innoenergy-portfolio",
+   "name": "EIT InnoEnergy – Portfolio",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Start-up-Liste",
+   "url": "https://innoenergy.com/portfolio/",
+   "notiz": "Europa-Erweiterung: Start-up-Portfolio",
+   "rendern": true
+  },
+  {
+   "id": "liste-climate-kic-portfolio",
+   "name": "EIT Climate-KIC – Portfolio",
+   "art": "liste",
+   "region": "Europa",
+   "typ": "Start-up-Liste",
+   "url": "https://www.climate-kic.org/programmes/our-portfolio/",
+   "notiz": "Europa-Erweiterung: Start-up-Portfolio"
+  },
+  {
+   "id": "firmen-europa",
+   "name": "Nachrecherche: europäische Start-ups aus Ranglisten (Cemex Ventures Top 50 Contech, Green Tech Startups Austria u. a.)",
+   "art": "firmen",
+   "region": "Europa",
+   "typ": "Nachrecherche",
+   "url": "https://www.cemexventures.com/top-50/",
+   "urls": [
+    "https://011h.com/",
+    "https://www.aitenders.com/",
+    "https://all3.com/",
+    "https://www.gentian.io/",
+    "https://www.hyperionrobotics.com/",
+    "https://www.materialevolution.com/",
+    "https://navlive.ai/",
+    "https://www.s1seven.com/",
+    "https://www.sonocrete.com/",
+    "https://tolveet.com/",
+    "https://www.wolly.io/",
+    "https://recycl8.com/",
+    "https://www.ekotekt.com/",
+    "https://www.birdsview.ai/",
+    "https://www.makeabim.com/",
+    "https://www.necotech.at/",
+    "https://www.provizual.com/",
+    "https://www.kapture.co.uk/",
+    "https://www.mineralminds.com/",
+    "https://www.baublocks.at/",
+    "https://www.fiber-elements.com/",
+    "https://hashlynk.com/",
+    "https://duramea.com/",
+    "https://www.pulpstack.com/",
+    "https://refinemysite.ai/",
+    "https://metroc.ai/en",
+    "https://talpa-inspection.ch/",
+    "https://layered.ch/",
+    "https://aithon-robotics.ch/",
+    "https://myceen.com/",
+    "https://foldcast.com/",
+    "https://xploragroup.ai/en/homepage-en",
+    "https://carbonaide.com/",
+    "https://hempstatic.at/",
+    "https://wallrus.fr/",
+    "https://impactbuild.ch/",
+    "https://pelicad.com/",
+    "https://aiina-robotics.com/en",
+    "https://planlabs.com/",
+    "https://www.mosaico.dev",
+    "https://www.gradyent.ai/"
+   ],
+   "notiz": "Europa-Erweiterung: Websites aus Ranglisten; Sitz wird aus dem Impressum gelesen, vor Aufnahme prüfen, ob Website und Start-up zusammenpassen"
+  },
+  {
+   "id": "baunetzwissen-veranstaltungen",
+   "name": "BauNetz Wissen – Veranstaltungen (Holz, Dach, Solar, Fassade)",
+   "art": "events",
+   "region": "Deutschland",
+   "typ": "Medien",
+   "url": "https://www.baunetzwissen.de/holz/tipps/veranstaltungen",
+   "weitere_urls": [
+    "https://www.baunetzwissen.de/dach/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/solar/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/fassade/tipps/veranstaltungen",
+    "https://www.baunetzwissen.de/nachhaltig-bauen/tipps/veranstaltungen"
+   ],
+   "folge": "/tipps/veranstaltungen/[a-z0-9-]+-\\d{6,}",
+   "notiz": "12/2026 angelegt, Abruf scheitert (HTTP-Fehler, vermutlich Sperre) – per Websuche abdecken",
+   "aktiv": false
+  },
+  {
+   "id": "carmen-ev",
+   "name": "C.A.R.M.E.N. e.V. – Veranstaltungen",
+   "art": "events",
+   "region": "Bayern",
+   "typ": "Energieagentur",
+   "url": "https://www.carmen-ev.de/veranstaltungen/",
+   "weitere_urls": [
+    "https://carmen-ev.de/tag/workshop"
+   ],
+   "notiz": "neu 12/2026: Pflichtquelle C.A.R.M.E.N. (Straubing); erster Abruf ohne Treffer – URL prüfen"
+  }
+ ]
+}

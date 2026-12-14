@@ -1,0 +1,1701 @@
+[
+ {
+  "id": "now-vision-preseed-2026",
+  "datum": "2026-12-02",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Now Vision",
+  "startup_id": "now-vision",
+  "sitz": "Pescara",
+  "land": "IT",
+  "thema": "KI-Baustellenmonitoring",
+  "betrag": "2 Mio. €",
+  "betrag_mio_eur": 2,
+  "lead": [
+   "Techshop Capital"
+  ],
+  "investoren": [
+   "Techshop Capital",
+   "CDP Venture Capital"
+  ],
+  "kurz": "Pre-Seed-Runde für KI-gestützten Soll-Ist-Abgleich auf Baustellen.",
+  "quelle": "https://startupvalley.news/de/now-vision-2-mio-euro-pre-seed-ki-baustellenmonitoring/",
+  "geprueft": "2026-12-14"
+ },
+ {
+  "id": "reonic-b-2026",
+  "datum": "2026-12-01",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "Reonic",
+  "startup_id": "reonic",
+  "sitz": "Augsburg",
+  "land": "DE",
+  "thema": "Software für Solar-, Wärmepumpen- und Speicherinstallateure",
+  "betrag": "40 Mio. €",
+  "betrag_mio_eur": 40,
+  "lead": [
+   "Lazard Elaia Capital"
+  ],
+  "investoren": [
+   "Lazard Elaia Capital",
+   "Acton Capital",
+   "Rabo Investments"
+  ],
+  "kurz": "Series B für KI-Agenten, die Installationsbetriebe von der Anfrage bis zur Dokumentation unterstützen.",
+  "quelle": "https://www.descubre.vc/en/news/reonic-raises-eur-40m-series-b-led-by-lazard-elaia-capital-2026-12-02",
+  "geprueft": "2026-12-14"
+ },
+ {
+  "id": "starforge-pre-seed-2026",
+  "datum": "2026-11-26",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Starforge",
+  "startup_id": "starforge",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Kernfusion",
+  "betrag": "6,6 Mio. €",
+  "betrag_mio_eur": 6.6,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Startfinanzierung für kompakte Fusionsreaktoren.",
+  "quelle": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "id": "ark-capture-solutions-seed-2026",
+  "datum": "2026-11-26",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "ARK Capture Solutions",
+  "startup_id": "ark-capture-solutions",
+  "sitz": "Louvain-la-Neuve",
+  "land": "BE",
+  "thema": "CO2-Abscheidung",
+  "betrag": "über 5,4 Mio. €",
+  "betrag_mio_eur": 5.4,
+  "lead": [
+   "Aperam Ventures"
+  ],
+  "investoren": [
+   "Aperam Ventures"
+  ],
+  "kurz": "Seed für elektrische CO2-Abscheidung aus Industrieabgasen.",
+  "quelle": "https://www.forbes.be/fr/ark-capture-solutions-de-louvain-la-neuve-a-la-conquete-de-50-des-emissions-mondiales/",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "id": "good-heat-2026",
+  "datum": "2026-11-24",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Good Heat",
+  "startup_id": "good-heat",
+  "sitz": "Amsterdam",
+  "land": "NL",
+  "thema": "Industrielle Wärmespeicher",
+  "betrag": "2 Mio. €",
+  "betrag_mio_eur": 2.0,
+  "lead": [
+   "SET Ventures"
+  ],
+  "investoren": [
+   "SET Ventures",
+   "Shell Ventures",
+   "Investible"
+  ],
+  "kurz": "Finanzierung für elektrische Wärmespeicher in der Industrie.",
+  "quelle": "https://tech.eu/2026/11/24/good-heat-secures-eur2m-to-expand-industrial-heat-battery-solutions-across-europe",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "vetaion-pre-seed-2026",
+  "datum": "2026-11-19",
+  "runde": "Pre-Seed",
+  "unternehmen": "Vetaion",
+  "startup_id": "vetaion",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Automatisierung im Schaltschrankbau",
+  "betrag": "5,7 Mio. €",
+  "betrag_mio_eur": 5.7,
+  "lead": [
+   "Visionaries Tomorrow",
+   "UVC Partners"
+  ],
+  "investoren": [
+   "Visionaries Tomorrow",
+   "UVC Partners",
+   "2100 VC",
+   "Viessmann Generations Group"
+  ],
+  "kurz": "Robotik und Software für den automatisierten Bau von Schaltschränken.",
+  "quelle": "https://www.munich-startup.de/en/news/vetaion-automates-control-cabinet-manufacturing-with-e5-7-million"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "bees-and-bears-fazilitaet-2026",
+  "datum": "2026-11-18",
+  "runde": "Forderungsankauf-Fazilität (Fremdkapital)",
+  "unternehmen": "Bees & Bears",
+  "startup_id": "bees-and-bears",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Finanzierung von Solar und Wärmepumpen",
+  "betrag": "bis zu 1,2 Mrd. € pro Jahr",
+  "betrag_mio_eur": null,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Fremdkapitalrahmen eines nicht genannten institutionellen Investors zum Ankauf von Kundenforderungen.",
+  "quelle": "https://dealroom.co/news/173986-bees-bears-lands-1-2b-facility-to-finance-solar-and-heat-pump-bills/"
+ },
+ {
+  "id": "dcubed-series-a-plus-2026",
+  "datum": "2026-11-18",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A+",
+  "unternehmen": "Dcubed",
+  "startup_id": "dcubed",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Raumfahrtkomponenten",
+  "betrag": "27,2 Mio. €",
+  "betrag_mio_eur": 27.2,
+  "lead": [
+   "Warsaw Equity Group"
+  ],
+  "investoren": [
+   "Warsaw Equity Group",
+   "EIC Fund",
+   "HTGF Opportunity Fund",
+   "BayBG",
+   "Expansion Ventures"
+  ],
+  "kurz": "Erweiterte Series A für standardisierte Satellitenmechanik und Solarpaneele.",
+  "quelle": "https://www.htgf.de/en/dcubed-raises-oversubscribed-27-2-million-round/",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "id": "carno-pre-seed-2026",
+  "datum": "2026-11-18",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Carno",
+  "startup_id": "carno",
+  "sitz": "London",
+  "land": "GB",
+  "thema": "Software für Wärmepumpen- und Solarinstallateure",
+  "betrag": "500.000 £",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Veridian Ventures"
+  ],
+  "investoren": [
+   "Veridian Ventures"
+  ],
+  "kurz": "Pre-Seed für eine Planungsplattform für Installationsbetriebe.",
+  "quelle": "https://www.startupmag.co.uk/funding/carno-2026-pre-seed-funding/",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "nomadic-seed-2026",
+  "datum": "2026-11-17",
+  "runde": "Seed",
+  "unternehmen": "Nomadic",
+  "startup_id": "nomadic",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Netzinfrastruktur",
+  "betrag": "6 Mio. US-$",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Foundamental"
+  ],
+  "investoren": [
+   "Foundamental",
+   "Verve Ventures",
+   "Cyan Ventures",
+   "Outlander VC"
+  ],
+  "kurz": "Selbstladende Inspektionsdrohnen für Stromnetze.",
+  "quelle": "https://tech.eu/2026/11/17/nomadic-bags-6m-to-deploy-self-charging-drones-that-spot-weak-points-in-power-grids/"
+ },
+ {
+  "id": "iconic-seed-2026",
+  "datum": "2026-11-17",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Iconic",
+  "startup_id": "iconic",
+  "sitz": "Amsterdam",
+  "land": "NL",
+  "thema": "KI-Prüfung von Großprojekten",
+  "betrag": "10 Mio. $",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Peak Capital"
+  ],
+  "investoren": [
+   "Peak Capital",
+   "Bridford Group",
+   "Common Magic",
+   "Graduate Ventures",
+   "NP-Hard",
+   "Tiny VC"
+  ],
+  "kurz": "Seed für KI-Dokumentenprüfung bei Infrastruktur- und Industrieprojekten.",
+  "quelle": "https://ioplus.nl/en/posts/iconic-raises-10m-to-bring-ai-to-megaprojects",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "intergrid-2026",
+  "datum": "2026-11-16",
+  "runde": "nicht angegeben",
+  "unternehmen": "Intergrid",
+  "startup_id": "intergrid",
+  "sitz": "Helsinki",
+  "land": "FI",
+  "thema": "Industrielles Energiemanagement",
+  "betrag": "23,5 Mio. €",
+  "betrag_mio_eur": 23.5,
+  "lead": [
+   "Kvanted",
+   "Tesi"
+  ],
+  "investoren": [
+   "Kvanted",
+   "Tesi",
+   "Business Finland",
+   "Finnvera"
+  ],
+  "kurz": "Autonome Steuerung industrieller Energieanlagen; inkl. Förder- und Darlehensmitteln.",
+  "quelle": "https://tech.eu/2026/11/16/intergrid-secures-eur235m-to-power-autonomous-industrial-energy-operations/"
+ },
+ {
+  "id": "stoa-pre-seed-2026",
+  "datum": "2026-11-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Stoa",
+  "startup_id": "stoa",
+  "sitz": "Helsinki",
+  "land": "FI",
+  "thema": "KI für Baustellen",
+  "betrag": "3,5 Mio. €",
+  "betrag_mio_eur": 3.5,
+  "lead": [
+   "Lifeline Ventures"
+  ],
+  "investoren": [
+   "Lifeline Ventures",
+   "Illusian",
+   "Wave Ventures"
+  ],
+  "kurz": "Pre-Seed für eine KI-Informationsplattform auf Baustellen.",
+  "quelle": "https://tech.eu/2026/11/16/backed-by-supercell-wolt-and-plangrid-founders-stoa-lands-eur35m-to-bring-ai-to-construction-sites/",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "id": "holosolis-series-a-2026",
+  "datum": "2026-11-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "HoloSolis",
+  "startup_id": "holosolis",
+  "sitz": "Paris",
+  "land": "FR",
+  "thema": "Solarmodulfertigung",
+  "betrag": "über 15 Mio. €",
+  "betrag_mio_eur": 15.0,
+  "lead": [],
+  "investoren": [
+   "Algebris",
+   "Trina Solar",
+   "StarCharge"
+  ],
+  "kurz": "Series A für eine geplante Solar-Gigafabrik in Frankreich.",
+  "quelle": "https://www.eu-startups.com/2026/11/paris-based-holosolis-raises-over-e15-million-to-advance-e1-billion-solar-gigafactory-in-france",
+  "geprueft": "2026-11-30"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "drystack-2026",
+  "datum": "2026-11-04",
+  "runde": "nicht angegeben",
+  "unternehmen": "Drystack",
+  "startup_id": "drystack",
+  "sitz": "Heerhugowaard",
+  "land": "NL",
+  "thema": "Zirkuläre Fassaden",
+  "betrag": "2 Mio. €",
+  "betrag_mio_eur": 2,
+  "lead": [],
+  "investoren": [
+   "ROM InWest",
+   "TBI Zebra"
+  ],
+  "kurz": "Mörtelfreie, wiederverwendbare Mauersysteme.",
+  "quelle": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-16th-nov-2026/"
+ },
+ {
+  "art": "Finanzierungsrunde",
+  "geprueft": "2026-11-23",
+  "id": "conlio-2026",
+  "datum": "2026-11-03",
+  "runde": "nicht angegeben",
+  "unternehmen": "Conlio",
+  "startup_id": "conlio",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "KI in der Transportlogistik",
+  "betrag": "6,4 Mio. €",
+  "betrag_mio_eur": 6.4,
+  "lead": [
+   "Piton Capital"
+  ],
+  "investoren": [
+   "Piton Capital"
+  ],
+  "kurz": "KI-Prüfung von Frachtdokumenten und Rechnungen.",
+  "quelle": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/conlio-erhaelt-millionen-fuer-ki-in-der-transportlogistik-3930576"
+ },
+ {
+  "id": "tendos-seed-2026",
+  "datum": "2026-10-29",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Tendos",
+  "startup_id": "tendos",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "12 Mio. €",
+  "betrag_mio_eur": 12,
+  "lead": [
+   "Insight Partners"
+  ],
+  "investoren": [
+   "Insight Partners",
+   "Stephan Tahy"
+  ],
+  "kurz": "KI-Agenten für Angebots- und Ausschreibungsprozesse von Baustoffherstellern.",
+  "quelle": "https://www.munich-startup.de/en/news/tendos-raises-e12-million-for-ai-in-building-material-sales",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "1komma5-2026",
+  "datum": "2026-10-13",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "1KOMMA5°",
+  "startup_id": "1komma5",
+  "sitz": "Hamburg",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "über 70 Mio. €",
+  "betrag_mio_eur": 70,
+  "lead": [
+   "b2venture"
+  ],
+  "investoren": [
+   "b2venture",
+   "Marunouchi Innovation Partners",
+   "CalSTRS",
+   "eCapital",
+   "G2 Venture Partners",
+   "Eurazeo"
+  ],
+  "kurz": "Neue Runde für die Energie-KI-Plattform des Anbieters von PV-Anlagen und Wärmepumpen.",
+  "quelle": "https://1komma5.com/en/press/press-releases/1komma5-secures-new-funding-for-its-energy-ai-at-a-35-percent-higher-valuation/",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "reebuild-seed-2026",
+  "datum": "2026-10-13",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "reebuild",
+  "startup_id": "reebuild",
+  "sitz": "Wien",
+  "land": "AT",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "3 Mio. €",
+  "betrag_mio_eur": 3,
+  "lead": [
+   "Fortino Ventures"
+  ],
+  "investoren": [
+   "Fortino Ventures",
+   "Rise PropTech",
+   "CuriosityVC"
+  ],
+  "kurz": "KI-Plattform, die Rechnungsprüfung sowie Kosten- und Materialmanagement für Bau- und Immobilienfirmen automatisiert.",
+  "quelle": "https://www.handelsblatt.com/adv/presseportal/reebuild-gmbh-reebuild-erhaelt-3-millionen-euro-seed-finanzierung-und-baut-sein-geschaeft-in-deutschland-aus/100261767.html",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "reclinker-a-2026",
+  "datum": "2026-10-08",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Reclinker",
+  "startup_id": null,
+  "sitz": "Cambridge",
+  "land": "GB",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "10 Mio. £",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Clean Growth Fund",
+   "AP Ventures"
+  ],
+  "investoren": [
+   "Clean Growth Fund",
+   "AP Ventures",
+   "Development Bank of Wales",
+   "Zero Carbon Capital",
+   "Cambridge Enterprise Ventures"
+  ],
+  "kurz": "Gewinnt im Elektrolichtbogenofen aus Abbruchmaterial CO₂-armen Zementklinker und Recyclingstahl.",
+  "quelle": "https://www.enterprise.cam.ac.uk/news/reclinker-secures-10-million-series-a-to-scale-low-carbon-cement-technology/",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "ista-homenergy-2026",
+  "datum": "2026-10-02",
+  "art": "Übernahme",
+  "runde": "Übernahme",
+  "unternehmen": "Homenergy",
+  "startup_id": null,
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "nicht veröffentlicht",
+  "betrag_mio_eur": null,
+  "lead": [
+   "ista"
+  ],
+  "investoren": [
+   "ista"
+  ],
+  "kurz": "Übernahme eines 2022 gegründeten Planers und Installateurs von PV-Anlagen, Wärmepumpen und Speichern.",
+  "quelle": "https://www.pv-magazine.de/2026/10/02/ista-uebernimmt-photovoltaik-und-waermepumpen-anbieter-homenergy/",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "bleu-robotics-2026",
+  "datum": "2026-10",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Bleu Robotics",
+  "startup_id": null,
+  "sitz": "Paris",
+  "land": "FR",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "5 Mio. €",
+  "betrag_mio_eur": 5,
+  "lead": [
+   "Contrarian Ventures",
+   "OVNI Capital"
+  ],
+  "investoren": [
+   "Contrarian Ventures",
+   "OVNI Capital",
+   "Kvanted",
+   "WEPA Ventures",
+   "Motier Ventures"
+  ],
+  "kurz": "KI-Software, mit der Industrieroboter Aufgaben aus wenigen Vorführungen lernen.",
+  "quelle": "https://startbase.de/news/startupnews-zum-wochenende-kw-44-2026",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "kuro-2026",
+  "datum": "2026-09-30",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Kuro",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "10 Mio. €",
+  "betrag_mio_eur": 10,
+  "lead": [
+   "UVC Partners"
+  ],
+  "investoren": [
+   "UVC Partners",
+   "Foundamental",
+   "Realyze Ventures",
+   "helloworld"
+  ],
+  "kurz": "KI-Plattform für Generalunternehmer: prüft Pläne, Leistungsverzeichnisse und Angebote, zuerst für die Kalkulation.",
+  "quelle": "https://www.startbase.com/news/10-millionen-euro-finanzierungsrunde-fuer-kuro",
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "cloover-kreditrahmen-2026-09",
+  "datum": "2026-09-01",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Cloover",
+  "startup_id": "cloover",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "100 Mio. US-$ zusätzlicher Finanzierungsrahmen (gesamt über 1,3 Mrd. US-$)",
+  "betrag_mio_eur": null,
+  "lead": [],
+  "investoren": [
+   "Europäischer Investitionsfonds"
+  ],
+  "kurz": "Zusätzlicher Finanzierungsrahmen für PV-Finanzierungen über Installateure; EIF-Garantie über 350 Mio. US-$.",
+  "quelle": "https://www.pv-magazine.de/2026/09/01/cloover-meldet-profitablen-betrieb-neue-kreditlinie-und-aufbau-eines-virtuellen-kraftwerks-fuer-lokale-solarteure/",
+  "geprueft": "2026-11-03"
+ },
+ {
+  "id": "htgf-v-2026",
+  "datum": "2026-09",
+  "art": "Fonds",
+  "runde": "Fundraising gestartet",
+  "unternehmen": "High-Tech Gründerfonds V",
+  "startup_id": null,
+  "sitz": "Bonn",
+  "land": "DE",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "nicht veröffentlicht",
+  "betrag_mio_eur": null,
+  "lead": [
+   "High-Tech Gründerfonds"
+  ],
+  "investoren": [
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Fünfter Seedfonds des HTGF mit Erstinvestments von 1–3 Mio. €, u. a. in Clean Energy und neue Materialien; First Close für Mitte 2027 geplant.",
+  "quelle": "https://www.munich-startup.de/news/htgf-neuer-seedfonds-v",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "phase0-2026",
+  "datum": "2026-08-30",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed-Erweiterung",
+  "unternehmen": "Phase0",
+  "sitz": "Deutschland",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "2,6 Mio. €",
+  "betrag_mio_eur": 2.6,
+  "investoren": [
+   "Atlantic Labs",
+   "LocalGlobe",
+   "Realyze Ventures"
+  ],
+  "kurz": "Software für die Bauwirtschaft; Erweiterung der Seed-Runde, dazu Business Angels.",
+  "quelle": "https://nordic9.com/news/phase0-closed-a-26-million-seed-extension-rou/",
+  "lead": [],
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "navvis-d-2026",
+  "datum": "2026-08-07",
+  "art": "Finanzierungsrunde",
+  "runde": "Series D",
+  "unternehmen": "NavVis",
+  "startup_id": null,
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "85 Mio. US-$",
+  "betrag_mio_eur": null,
+  "lead": [
+   "The Jordan Company"
+  ],
+  "investoren": [
+   "The Jordan Company",
+   "Yttrium",
+   "KOZO KEIKAKU ENGINEERING",
+   "Cipio Partners"
+  ],
+  "kurz": "Mobile Laserscanner und Cloud-Plattform für digitale Zwillinge von Gebäuden, Baustellen und Industrieanlagen.",
+  "quelle": "https://lidarmag.com/2026/08/07/navvis-raises-usd-85m-series-d-round-to-supply-the-data-foundation-for-physical-ai/",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "conmeet-2026",
+  "datum": "2026-08-05",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "conmeet",
+  "sitz": "Deutschland",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "6 Mio. €",
+  "betrag_mio_eur": 6,
+  "lead": [
+   "Reimann Investors",
+   "Smedvig Ventures"
+  ],
+  "investoren": [
+   "Reimann Investors",
+   "Smedvig Ventures",
+   "May Ventures"
+  ],
+  "kurz": "KI-Betriebssystem für mittelständische Bau- und Handwerksbetriebe: Projekte, Einkauf, Planung, Abrechnung.",
+  "quelle": "https://thesaasnews.com/news/conmeet-raises-6m-seed",
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "kalz-preseed-2026",
+  "datum": "2026-07-24",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Kalz",
+  "startup_id": "kalz",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "nicht veröffentlicht",
+  "betrag_mio_eur": null,
+  "lead": [
+   "IBB Ventures"
+  ],
+  "investoren": [
+   "IBB Ventures"
+  ],
+  "kurz": "Pre-Seed aus dem B#-Fonds von IBB Ventures für CO₂-mineralisierte Baustoffe.",
+  "quelle": "https://www.ibbventures.de/en/news/berlin-climate-tech-startup-kalz-scales-up-co2-storage-and-use-in-cement-backed-by-ibb-ventures",
+  "geprueft": "2026-11-03"
+ },
+ {
+  "id": "sodex-2026",
+  "datum": "2026-07-13",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Sodex Innovations",
+  "startup_id": null,
+  "sitz": "Vorarlberg",
+  "land": "AT",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "4 Mio. €",
+  "betrag_mio_eur": 4,
+  "lead": [
+   "Capmont Technology"
+  ],
+  "investoren": [
+   "Capmont Technology",
+   "Bloomhaus Ventures",
+   "SOSV",
+   "Superangels"
+  ],
+  "kurz": "KI-System, das Baustellen über Sensoren an Baumaschinen vermisst und den Baufortschritt dokumentiert.",
+  "quelle": "https://www.trendingtopics.eu/sodex-austrian-construction-startup-raises-e4-million/",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "nextpower-zimmermann-2026",
+  "datum": "2026-06-23",
+  "art": "Übernahme",
+  "runde": "Übernahme",
+  "unternehmen": "Zimmermann PV-Steel Group",
+  "sitz": "Deutschland",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "bis 330 Mio. €",
+  "betrag_mio_eur": 330,
+  "lead": [
+   "Nextpower"
+  ],
+  "investoren": [
+   "Nextpower"
+  ],
+  "kurz": "Der US-Tracker-Spezialist Nextpower übernimmt den deutschen Hersteller von PV-Montagesystemen; Abschluss im 2. Halbjahr seines Geschäftsjahres 2027 erwartet.",
+  "quelle": "https://www.solarserver.de/2026/06/23/photovoltaik-montagesysteme-nextpower-uebernimmt-zimmermann-pv-steel-group/",
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "foresight-2026",
+  "datum": "2026-06",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Foresight",
+  "sitz": "London",
+  "land": "GB",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "25 Mio. US-$",
+  "lead": [
+   "Macquarie Capital"
+  ],
+  "investoren": [
+   "Macquarie Capital"
+  ],
+  "kurz": "Series A eines Londoner ConTech-Start-ups.",
+  "quelle": "https://www.constructiondive.com/news/contech-funding-robotics-ai-artificial-intelligence-venture-capital/821903/",
+  "startup_id": null,
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "cocoon-carbon-2026",
+  "datum": "2026-06",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Cocoon Carbon",
+  "sitz": "London",
+  "land": "GB",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "15 Mio. US-$",
+  "lead": [
+   "2150",
+   "Brick & Mortar Ventures"
+  ],
+  "investoren": [
+   "2150",
+   "Brick & Mortar Ventures"
+  ],
+  "kurz": "Series A für CO₂-ärmere Baustoffe.",
+  "quelle": "https://www.constructiondive.com/news/contech-funding-robotics-ai-artificial-intelligence-venture-capital/821903/",
+  "startup_id": null,
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "loom-ventures-2026",
+  "datum": "2026-05-28",
+  "art": "Fonds",
+  "runde": "Neuer Fonds",
+  "unternehmen": "Loom Ventures (STRABAG)",
+  "sitz": "Wien",
+  "land": "AT",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "100 Mio. €",
+  "betrag_mio_eur": 100,
+  "lead": [
+   "STRABAG"
+  ],
+  "investoren": [
+   "STRABAG"
+  ],
+  "kurz": "Frühphasenfonds des Baukonzerns für InfraTech: Digital, Energie, Automatisierung und Robotik; Tickets 1–5 Mio. €.",
+  "quelle": "https://www.trendingtopics.eu/loom-ventures-austrian-construction-giant-strabag-to-invest-e100m-in-infratech-startups/",
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "dome-mounting-2026",
+  "datum": "2026-05-05",
+  "art": "Übernahme",
+  "runde": "Übernahme (Vermögenswerte)",
+  "unternehmen": "Mounting Systems",
+  "sitz": "Deutschland",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "nicht veröffentlicht",
+  "lead": [
+   "Dome Solar"
+  ],
+  "investoren": [
+   "Dome Solar"
+  ],
+  "kurz": "Dome Solar (Nantes) übernimmt Marke, Schutzrechte und Flachdachsysteme LightX und FD3 Premium.",
+  "quelle": "https://www.solarserver.de/2026/05/05/dome-solar-uebernimmt-pv-gestell-spezialist-mounting-systems/",
+  "startup_id": null,
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "vrey-seed-2026",
+  "datum": "2026-04-23",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "VREY",
+  "startup_id": "vrey",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Mieterstrom / Photovoltaik auf Mehrfamilienhäusern",
+  "betrag": "3,3 Mio. €",
+  "betrag_mio_eur": 3.3,
+  "lead": [
+   "Rubio Impact Ventures"
+  ],
+  "investoren": [
+   "Rubio Impact Ventures",
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Seed-Runde zum Ausbau von Solarstrom-Lösungen für Mehrfamilienhäuser.",
+  "quelle": "https://tech.eu/2026/04/23/berlin-based-vrey-raises-eur33m-to-unlock-shared-roof-solar/",
+  "geprueft": "2026-12-01"
+ },
+ {
+  "id": "conxai-2026",
+  "datum": "2026-04-14",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Conxai",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "5 Mio. €",
+  "betrag_mio_eur": 5,
+  "lead": [
+   "BayBG Venture Capital",
+   "Capricorn Partners"
+  ],
+  "investoren": [
+   "BayBG Venture Capital",
+   "Capricorn Partners",
+   "Earlybird",
+   "Pi Labs",
+   "Noa",
+   "Zacua Ventures",
+   "Argonautic Ventures"
+  ],
+  "kurz": "No-Code-KI-Plattform, die Arbeitsabläufe in Planung und Bau automatisiert; Kunden u. a. Hilti, PERI, Max Bögl.",
+  "quelle": "https://mtz.de/2026/04/14/neue-millionen-fuer-conxai-2/",
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "solarmonkey-eturnity-2026",
+  "datum": "2026-03-27",
+  "art": "Übernahme",
+  "runde": "Zusammenschluss",
+  "unternehmen": "Solar Monkey",
+  "startup_id": "solar-monkey",
+  "sitz": "Delft",
+  "land": "NL",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "nicht veröffentlicht",
+  "betrag_mio_eur": null,
+  "lead": [
+   "Eturnity"
+  ],
+  "investoren": [
+   "Eturnity",
+   "Klima",
+   "Junction",
+   "Eneco Ventures",
+   "Helen"
+  ],
+  "kurz": "Zusammenschluss der PV-Planungssoftware mit Eturnity (Schweiz) gegen neue Aktien, verbunden mit frischem Kapital; beide Marken laufen vorerst weiter.",
+  "quelle": "https://www.startupticker.ch/en/news/solar-monkey-and-eturnity-merge-and-attract-fresh-capital",
+  "geprueft": "2026-11-02"
+ },
+ {
+  "id": "photoncycle-series-a-2026",
+  "datum": "2026-03-04",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Photoncycle",
+  "startup_id": null,
+  "sitz": "Norwegen",
+  "land": "NO",
+  "thema": "Saisonale Energiespeicherung",
+  "betrag": "15 Mio. €",
+  "betrag_mio_eur": 15.0,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Series A für ein Speichersystem, das Solarstrom saisonal in festem Wasserstoff speichert.",
+  "quelle": "https://tech.eu/2026/03/04/photoncycle-raises-eur15m-to-scale-seasonal-energy-storage-in-europe/",
+  "geprueft": "2026-12-01"
+ },
+ {
+  "id": "nuuenergy-seed-2026",
+  "datum": "2026-02-17",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "nuuEnergy",
+  "startup_id": "nuuenergy",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Wärmepumpen-Installation",
+  "betrag": "4,3 Mio. €",
+  "betrag_mio_eur": 4.3,
+  "lead": [
+   "Amberra"
+  ],
+  "investoren": [
+   "Amberra",
+   "EnjoyVenture",
+   "HTGF",
+   "Vireo Ventures",
+   "better ventures",
+   "Bynd Venture Capital"
+  ],
+  "kurz": "Regionale Wärmepumpen-Installationszentren aus eigenen Handwerksbetrieben.",
+  "quelle": "https://www.starting-up.de/news/news-investments/43-mio-euro-seed-finanzierung-fuer-nuuenergy.html",
+  "geprueft": "2026-11-09"
+ },
+ {
+  "id": "andercore-series-b-2026",
+  "datum": "2026-02-11",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "Andercore",
+  "startup_id": "andercore",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "KI-gestützter Handel mit Industriegütern",
+  "betrag": "40 Mio. US-$",
+  "betrag_mio_eur": null,
+  "lead": [],
+  "investoren": [
+   "Atomico",
+   "Project A",
+   "Inven Capital"
+  ],
+  "kurz": "Series B aus Eigen- und Fremdkapital; Fremdkapital u. a. von Commerzbank und KfW.",
+  "quelle": "https://pulse2.com/andercore-40-million-series-b-closed-for-industrial-trade-platform",
+  "geprueft": "2026-12-07"
+ },
+ {
+  "id": "co-reactive-seed-2026",
+  "datum": "2026-01-28",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Co-reactive",
+  "startup_id": "co-reactive",
+  "sitz": "Düsseldorf",
+  "land": "DE",
+  "thema": "CO₂-arme Baustoffe",
+  "betrag": "6,5 Mio. €",
+  "betrag_mio_eur": 6.5,
+  "lead": [
+   "HTGF"
+  ],
+  "investoren": [
+   "HTGF",
+   "NRW.Bank",
+   "HBG Ventures",
+   "AFI Ventures",
+   "Evercurious VC"
+  ],
+  "kurz": "Zementersatz aus mineralisiertem CO₂.",
+  "quelle": "https://www.starting-up.de/news/news-investments/co-reactive-65-mio-eur-seed-finanzierung-fuer-co2-negative-baustofftechnologie.html",
+  "geprueft": "2026-11-09"
+ },
+ {
+  "id": "carbonaide-2026",
+  "datum": "2026-01-28",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Carbonaide",
+  "startup_id": null,
+  "sitz": "Finnland",
+  "land": "FI",
+  "thema": "CO2-Härtung von Beton",
+  "betrag": "3,7 Mio. €",
+  "betrag_mio_eur": 3.7,
+  "lead": [],
+  "investoren": [],
+  "kurz": "Kapital zur Vermarktung eines Verfahrens, das CO2 dauerhaft in Betonfertigteilen bindet.",
+  "quelle": "https://tech.eu/2026/01/28/carbonaide-raises-eur37m-to-commercialise-co2-curing-and-permanent-carbon-storage-in-concrete/",
+  "geprueft": "2026-12-01"
+ },
+ {
+  "id": "robco-c-2026",
+  "datum": "2026-01",
+  "art": "Finanzierungsrunde",
+  "runde": "Series C",
+  "unternehmen": "RobCo",
+  "startup_id": "robco",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "100 Mio. US-$",
+  "betrag_mio_eur": null,
+  "investoren": [
+   "Lightspeed Venture Partners",
+   "Lingotto",
+   "Sequoia Capital"
+  ],
+  "kurz": "Series C für den Ausbau autonomer Industrierobotik.",
+  "quelle": "https://www.startbase.de/news/robco-sammelt-100-millionen-us-dollar-fuer-den-ausbau-autonomer-industrierobotik-ein/",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "zentio-pre-seed-2025",
+  "datum": "2025-12-11",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Zentio",
+  "startup_id": "zentio",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "KI-Produktionsplanung",
+  "betrag": "1,4 Mio. €",
+  "betrag_mio_eur": 1.4,
+  "lead": [],
+  "investoren": [
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Startkapital für KI-gestützte Produktionsplanung in der Fertigung.",
+  "quelle": "https://tech.eu/2025/12/11/zentio-raises-eur14m-for-ai-native-production-planning/",
+  "geprueft": "2026-12-01"
+ },
+ {
+  "id": "digicust-2025",
+  "datum": "2025-12-03",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Series A",
+  "unternehmen": "Digicust",
+  "startup_id": "digicust",
+  "sitz": "Wien",
+  "land": "AT",
+  "thema": "Außenhandel und Zoll",
+  "betrag": "2,3 Mio. €",
+  "betrag_mio_eur": 2.3,
+  "investoren": [
+   "Jet Investment",
+   "Look.AI Fund",
+   "Austria Wirtschaftsservice (aws)"
+  ],
+  "kurz": "Pre-Series A für die KI-Zollplattform, inklusive Expansion nach Deutschland.",
+  "quelle": "https://digicust.com/da/blog/digicust-pre-series-a-financing-round-finalized/",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "enpal-finanzierung-2025-10",
+  "datum": "2025-10-21",
+  "art": "Finanzierungsrunde",
+  "runde": "Finanzierungsrunde",
+  "unternehmen": "Enpal",
+  "startup_id": "enpal",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "ca. 700 Mio. € (Finanzierungszusagen, überwiegend Kreditlinie)",
+  "betrag_mio_eur": null,
+  "lead": [
+   "M&G"
+  ],
+  "investoren": [
+   "M&G",
+   "Citi",
+   "Barclays",
+   "Crédit Agricole CIB",
+   "Bank of America"
+  ],
+  "kurz": "Finanzierungszusagen für Solaranlagen, Speicher und Wärmepumpen privater Haushalte.",
+  "quelle": "https://www.trendingtopics.eu/enpal-sichert-sich-700-millionen-euro-fuer-ausbau-erneuerbarer-energien-in-privathaushalten/",
+  "geprueft": "2026-11-03"
+ },
+ {
+  "id": "plancraft-b-2025",
+  "datum": "2025-08-13",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "Plancraft",
+  "startup_id": "plancraft",
+  "sitz": "Hamburg",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "38 Mio. €",
+  "betrag_mio_eur": 38,
+  "lead": [
+   "Headline"
+  ],
+  "investoren": [
+   "Headline",
+   "Creandum",
+   "High-Tech Gründerfonds",
+   "xdeck"
+  ],
+  "kurz": "Series B, vor allem für KI-gestützte Handwerkersoftware; insgesamt über 50 Mio. €.",
+  "quelle": "https://www.htgf.de/plancraft-series-b/",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "tanso-a-2025",
+  "datum": "2025-08-06",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Tanso",
+  "startup_id": "tanso",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "12 Mio. €",
+  "betrag_mio_eur": 12,
+  "lead": [
+   "henQ",
+   "Fortino Capital"
+  ],
+  "investoren": [
+   "henQ",
+   "Fortino Capital",
+   "Capnamic",
+   "UVC Partners"
+  ],
+  "kurz": "Series A für CO₂- und Umwelt-Compliance-Software der Industrie.",
+  "quelle": "https://munich-startup.de/news/tanso-series-a-finanzierung",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "otter-energy-trading-preseed-2025",
+  "datum": "2025-07-09",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-Seed",
+  "unternehmen": "Otter Energy Trading",
+  "startup_id": "otter-energy-trading",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "nicht veröffentlicht",
+  "betrag_mio_eur": null,
+  "lead": [
+   "GF Bryck Ventures"
+  ],
+  "investoren": [
+   "GF Bryck Ventures",
+   "Business Angels"
+  ],
+  "kurz": "Pre-Seed für die automatisierte Vermarktung von PV-Strom über den Ruhr Founder Fund.",
+  "quelle": "https://www.munich-startup.de/en/news/pre-seed-investment-for-otter-energy-trading",
+  "geprueft": "2026-11-03"
+ },
+ {
+  "id": "realyze-fonds-2025",
+  "datum": "2025-06-17",
+  "art": "Fonds",
+  "runde": "Erstes Closing",
+  "unternehmen": "Realyze Ventures",
+  "sitz": "Köln",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "rund 50 Mio. €",
+  "betrag_mio_eur": 50,
+  "investoren": [
+   "Goldbeck",
+   "ZECH",
+   "Art-Invest Real Estate",
+   "Cordes & Graefe",
+   "MOMENI"
+  ],
+  "kurz": "Fonds für Start-ups aus Immobilien, Bau und Handwerk; Bau- und Immobilienunternehmen als Geldgeber.",
+  "quelle": "https://bebeez.eu/2025/06/17/german-vc-platform-realyze-ventures-announces-successful-first-closing-with-assets-of-around-e50-million/",
+  "lead": [],
+  "startup_id": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "comstruct-runde-2025-02",
+  "datum": "2025-02-10",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Comstruct",
+  "startup_id": "comstruct",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "12,5 Mio. €",
+  "betrag_mio_eur": 12.5,
+  "lead": [
+   "GV",
+   "20VC"
+  ],
+  "investoren": [
+   "GV",
+   "20VC",
+   "Booom",
+   "Puzzle Ventures"
+  ],
+  "kurz": "Neue Runde für die digitale Baustoffbeschaffung, nach 1,2 Mio. € Pre-Seed 2023.",
+  "quelle": "https://bebeez.eu/2025/02/10/german-proptech-comstruct-secures-a-12-5-million-euros-round-from-gv-20vc-and-its-current-investors/",
+  "geprueft": "2026-11-03"
+ },
+ {
+  "id": "ecoplanet-a-2025",
+  "datum": "2025-01-21",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "ecoplanet",
+  "startup_id": "ecoplanet",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "16 Mio. €",
+  "betrag_mio_eur": 16,
+  "lead": [
+   "EQT Ventures"
+  ],
+  "investoren": [
+   "EQT Ventures",
+   "HV Capital"
+  ],
+  "kurz": "Series A für Energiemanagement- und Beschaffungssoftware für den Mittelstand.",
+  "quelle": "https://www.munich-startup.de/en/news/ecoplanet-secures-e16-million",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "1komma5-preipo-2024",
+  "datum": "2024-12-20",
+  "art": "Finanzierungsrunde",
+  "runde": "Pre-IPO",
+  "unternehmen": "1KOMMA5°",
+  "startup_id": "1komma5",
+  "sitz": "Hamburg",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "150 Mio. €",
+  "betrag_mio_eur": 150,
+  "investoren": [
+   "CalSTRS",
+   "G2 Venture Partners",
+   "Norrsken",
+   "Hamilton Lane",
+   "b2venture",
+   "Eurazeo",
+   "eCAPITAL"
+  ],
+  "kurz": "Vorbörsliche Runde für Energieplattform und Installationsnetz.",
+  "quelle": "https://www.pv-magazine.de/2024/12/20/1komma5-schliesst-150-millionen-euro-schwere-vorboersliche-finanzierungsrunde-ab/",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "carbmee-a-2024",
+  "datum": "2024-12-03",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "carbmee",
+  "startup_id": "carbmee",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "20 Mio. €",
+  "betrag_mio_eur": 20,
+  "lead": [
+   "CommerzVentures"
+  ],
+  "investoren": [
+   "CommerzVentures",
+   "Fly Ventures"
+  ],
+  "kurz": "Series A für CO₂-Management-Software mit Fokus auf Lieferketten-Emissionen.",
+  "quelle": "https://www.mynewsdesk.com/de/carbmee/pressreleases/enterprise-carbon-management-company-carbmee-secures-20-euro-million-series-a-funding-to-accelerate-innovation-and-international-expansion-3358006",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "emidat-seed-2024",
+  "datum": "2024-10-30",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Emidat",
+  "startup_id": "emidat",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "4 Mio. €",
+  "betrag_mio_eur": 4,
+  "lead": [
+   "General Catalyst"
+  ],
+  "investoren": [
+   "General Catalyst"
+  ],
+  "kurz": "Seed-Runde für die automatisierte Erstellung von Umweltproduktdeklarationen (EPD).",
+  "quelle": "https://parsers.vc/news/241030-emidat-s-4m-seed-funding--a-green",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "building-radar-2024",
+  "datum": "2024-10-10",
+  "art": "Finanzierungsrunde",
+  "runde": "Wachstumsrunde",
+  "unternehmen": "Building Radar",
+  "startup_id": "building-radar",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "6,6 Mio. €",
+  "betrag_mio_eur": 6.6,
+  "lead": [
+   "Socii Capital"
+  ],
+  "investoren": [
+   "Socii Capital"
+  ],
+  "kurz": "Weitere Runde für KI-gestützte Vertriebsautomatisierung rund um Bauprojekte.",
+  "quelle": "https://www.munich-startup.de/en/news/building-radar-secures-e6-6-million",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "reonic-a-2024",
+  "datum": "2024-09-05",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Reonic",
+  "startup_id": "reonic",
+  "sitz": "Augsburg",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "13 Mio. €",
+  "betrag_mio_eur": 13,
+  "investoren": [
+   "Northzone",
+   "Point Nine",
+   "Puzzle Ventures"
+  ],
+  "kurz": "Series A für Software, mit der Installationsbetriebe PV, Speicher und Wärmepumpen planen und verkaufen.",
+  "quelle": "https://www.osborneclarke.com/news/osborne-clarke-advises-reonic-series-financing-round-eur-13-million",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "prewave-b-2024",
+  "datum": "2024-06-25",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "Prewave",
+  "startup_id": "prewave",
+  "sitz": "Wien",
+  "land": "AT",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "63 Mio. €",
+  "betrag_mio_eur": 63,
+  "lead": [
+   "Hedosophia"
+  ],
+  "investoren": [
+   "Hedosophia",
+   "Creandum",
+   "Ventech",
+   "Kompas",
+   "Speedinvest",
+   "Working Capital Fund"
+  ],
+  "kurz": "Series B für KI-gestütztes Lieferketten-Risikomonitoring.",
+  "quelle": "https://bebeez.eu/2024/06/25/vienna-based-prewave-raises-e63-series-b-to-deliver-supply-chain-superintelligence-for-compliance",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "crafthunt-seed-2024",
+  "datum": "2024-06-04",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "BauGPT (damals Crafthunt)",
+  "startup_id": "baugpt",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "3 Mio. €",
+  "betrag_mio_eur": 3,
+  "lead": [
+   "UVC Partners"
+  ],
+  "investoren": [
+   "UVC Partners"
+  ],
+  "kurz": "Seed-Runde der KI-gestützten Karriereplattform für die Bauwirtschaft.",
+  "quelle": "https://neon.law/news/neon-advises-uvc-partners-on-a-e-3-million-seed-financing-round-for-crafthunt",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "plancraft-a-2024",
+  "datum": "2024-06",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Plancraft",
+  "startup_id": "plancraft",
+  "sitz": "Hamburg",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "12 Mio. €",
+  "betrag_mio_eur": 12,
+  "investoren": [
+   "Creandum",
+   "High-Tech Gründerfonds"
+  ],
+  "kurz": "Series A für Handwerkersoftware; Creandum steigt ein.",
+  "quelle": "https://www.htgf.de/htgf-plancraft-series-a/",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "robco-b-2024",
+  "datum": "2024-02-26",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "RobCo",
+  "startup_id": "robco",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Fertigung, Qualität und Energie",
+  "betrag": "39 Mio. €",
+  "betrag_mio_eur": 39,
+  "lead": [
+   "Lightspeed Venture Partners"
+  ],
+  "investoren": [
+   "Lightspeed Venture Partners",
+   "Sequoia Capital",
+   "Kindred Capital",
+   "Promus Ventures"
+  ],
+  "kurz": "Series B für modulare Robotik-Automatisierung im Mittelstand.",
+  "quelle": "https://www.munich-startup.de/en/news/series-b-robco-secures-e39-million",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "oneclicklca-2023",
+  "datum": "2023-11-28",
+  "art": "Finanzierungsrunde",
+  "runde": "Wachstumsinvestition",
+  "unternehmen": "One Click LCA",
+  "startup_id": "one-click-lca",
+  "sitz": "Finnland",
+  "land": "FI",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "40 Mio. €",
+  "betrag_mio_eur": 40,
+  "investoren": [
+   "PSG Equity",
+   "InfraVia Capital Partners"
+  ],
+  "kurz": "Wachstumsinvestition für Ökobilanz- und EPD-Software, auch für Zukäufe.",
+  "quelle": "https://tech.eu/2023/11/28/one-click-lca-secures-40-m-investment-to-decarbonise-the-world-s-construction",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "concular-seed-2023",
+  "datum": "2023-09-27",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "Concular",
+  "startup_id": "concular",
+  "sitz": "Stuttgart",
+  "land": "DE",
+  "thema": "Nachhaltigkeit und Material",
+  "betrag": "2,5 Mio. €",
+  "betrag_mio_eur": 2.5,
+  "investoren": [
+   "Landmarken",
+   "KVL Bauconsult",
+   "Hagedorn",
+   "STRABAG",
+   "GeRo Real Estate"
+  ],
+  "kurz": "Seed-Runde mit Bau- und Immobilienunternehmen als Investoren, dazu Business Angels.",
+  "quelle": "https://www.starting-up.de/news/news-investments/concular-proptech-start-up-schliesst-25-mio-euro-seed-runde-ab.html",
+  "lead": [],
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "traide-2023",
+  "datum": "2023-08-29",
+  "art": "Finanzierungsrunde",
+  "runde": "Seed",
+  "unternehmen": "traide AI",
+  "startup_id": "traide",
+  "sitz": "Berlin",
+  "land": "DE",
+  "thema": "Außenhandel und Zoll",
+  "betrag": "siebenstellig",
+  "lead": [
+   "High-Tech Gründerfonds"
+  ],
+  "investoren": [
+   "High-Tech Gründerfonds",
+   "Smart Infrastructure Ventures",
+   "Prequel Ventures"
+  ],
+  "kurz": "Runde für KI-gestützte Zolltarifierung und Zollanmeldungen.",
+  "quelle": "https://www.startbase.de/news/traide-sichert-sich-siebenstellige-finanzierung-zur-optimierung-von-zollprozessen/",
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "roofit-2023",
+  "datum": "2023-03",
+  "art": "Finanzierungsrunde",
+  "runde": "Wachstumsrunde",
+  "unternehmen": "Roofit.Solar",
+  "startup_id": "roofit-solar",
+  "sitz": "Estland",
+  "land": "EE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "6,45 Mio. €",
+  "betrag_mio_eur": 6.45,
+  "lead": [
+   "BayWa r.e. Energy Ventures",
+   "EdgeCap Partners"
+  ],
+  "investoren": [
+   "BayWa r.e. Energy Ventures",
+   "EdgeCap Partners"
+  ],
+  "kurz": "Runde der Bestandsinvestoren für integrierte Metall-Solardächer.",
+  "quelle": "https://www.baywa-re.com/en/news/details/roofitsolar-raises-eur645m-to-boost-integrated-solar-roofs",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "wavin-metropolder-2022",
+  "datum": "2022-10-03",
+  "art": "Übernahme",
+  "runde": "Übernahme",
+  "unternehmen": "MetroPolder",
+  "sitz": "Niederlande",
+  "land": "NL",
+  "thema": "Smarte Dach- und Entwässerungssysteme",
+  "betrag": "nicht veröffentlicht",
+  "lead": [
+   "Wavin"
+  ],
+  "investoren": [
+   "Wavin"
+  ],
+  "kurz": "Der Wasserinfrastruktur-Spezialist Wavin kauft das Start-up für sensorgesteuerte blau-grüne Retentionsdächer.",
+  "quelle": "https://www.stormwater.com/green-infrastructure/press-release/21282686/wavin-acquires-blue-green-infrastructure-startup-metropolder",
+  "startup_id": null,
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "solarmonkey-2022",
+  "datum": "2022-08-24",
+  "art": "Finanzierungsrunde",
+  "runde": "Wachstumsrunde",
+  "unternehmen": "Solar Monkey",
+  "startup_id": "solar-monkey",
+  "sitz": "Delft",
+  "land": "NL",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "4 Mio. €",
+  "betrag_mio_eur": 4,
+  "lead": [
+   "Helen Ventures",
+   "Eneco"
+  ],
+  "investoren": [
+   "Helen Ventures",
+   "Eneco",
+   "4impact capital",
+   "InnovationQuarter"
+  ],
+  "kurz": "Runde für Planungs- und Angebotssoftware für Solarinstallateure.",
+  "quelle": "https://www.pv-magazine.com/press-releases/solar-monkey-raises-e4-million-to-accelerate-the-solar-energy-transition-in-europe",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "soprema-mw-2022",
+  "datum": "2022-08-09",
+  "art": "Übernahme",
+  "runde": "Mehrheitsbeteiligung",
+  "unternehmen": "MW Photovoltaik Engineering",
+  "sitz": "Deutschland",
+  "land": "DE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "nicht veröffentlicht",
+  "lead": [
+   "Soprema"
+  ],
+  "investoren": [
+   "Soprema"
+  ],
+  "kurz": "Der Abdichtungshersteller Soprema übernimmt die Mehrheit am PV-Planer für Dächer und Fassaden.",
+  "quelle": "https://www.dach-holzbau.de/news/soprema-steigt-ins-solargeschaeft-ein-3830128.html",
+  "startup_id": null,
+  "betrag_mio_eur": null,
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "planradar-b-2022",
+  "datum": "2022-01-21",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "PlanRadar",
+  "startup_id": "planradar",
+  "sitz": "Wien",
+  "land": "AT",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "69 Mio. US-$",
+  "betrag_mio_eur": 60.9,
+  "lead": [
+   "Insight Partners",
+   "Quadrille Capital"
+  ],
+  "investoren": [
+   "Insight Partners",
+   "Quadrille Capital",
+   "Cavalry Ventures",
+   "Headline",
+   "Berliner Volksbank Ventures",
+   "aws Gründungsfonds",
+   "PropTech1 Ventures",
+   "Russmedia",
+   "GR Capital"
+  ],
+  "kurz": "Series B der Baudokumentations-App.",
+  "quelle": "https://siliconcanals.com/planradar-secures-60-9m/",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "roofit-a-2021",
+  "datum": "2021-10",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Roofit.Solar",
+  "startup_id": "roofit-solar",
+  "sitz": "Estland",
+  "land": "EE",
+  "thema": "Dach-Solar-Integration",
+  "betrag": "6,4 Mio. €",
+  "betrag_mio_eur": 6.4,
+  "lead": [
+   "BayWa r.e. Energy Ventures"
+  ],
+  "investoren": [
+   "BayWa r.e. Energy Ventures"
+  ],
+  "kurz": "Series A, angeführt vom Energie-Investor des BayWa-Konzerns.",
+  "quelle": "https://solarquarter.com/2021/10/08/roofit-solar-raises-e6-4m-series-a-led-by-baywa-r-e-energy-ventures/amp/",
+  "geprueft": "2026-10-28"
+ },
+ {
+  "id": "building-radar-a-2019",
+  "datum": "2019-10-02",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "Building Radar",
+  "startup_id": "building-radar",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Digitale Planung und Vertrieb",
+  "betrag": "5 Mio. €",
+  "betrag_mio_eur": 5,
+  "lead": [
+   "PropTech1 Ventures",
+   "Coparion"
+  ],
+  "investoren": [
+   "PropTech1 Ventures",
+   "Coparion",
+   "Picus Capital",
+   "Astutia Ventures",
+   "Vito One",
+   "Ferdinand Oetker",
+   "Signa Innovations"
+  ],
+  "kurz": "Series A der Suchmaschine für Bauprojekte.",
+  "quelle": "https://www.munich-startup.de/en/53244/building-radar-raises-5-million/",
+  "geprueft": "2026-10-28"
+ }
+]

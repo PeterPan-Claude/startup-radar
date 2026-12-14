@@ -1,0 +1,1570 @@
+{
+ "abgerufen": "2026-12-13 18:27 UTC",
+ "quellen_gesamt": 162,
+ "quellen_ok": 158,
+ "kandidaten": 786,
+ "neu": 123,
+ "quellen": [
+  {
+   "id": "auma-bau",
+   "ok": true,
+   "anzahl": 21,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:25"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "austrianstartups",
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bauindustrie-bayern",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "bauindustrie-de",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:1"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bayern-innovativ",
+   "ok": true,
+   "anzahl": 49,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:70"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bayern-international",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "bayika",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "baystartup",
+   "ok": true,
+   "anzahl": 8,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:67"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bdew",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bitkom",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:1",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bsw-solar",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "build-up-eu",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "buildingsmart",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:1"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "business-upper-austria",
+   "ok": true,
+   "anzahl": 9,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:9"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "bwp",
+   "ok": true,
+   "anzahl": 11,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "carmen-ev",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "climate-kic-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "dena",
+   "ok": false,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-10",
+   "methoden": [],
+   "fehler": "RuntimeError: Browser: navigating to \"https://www.dena.de/infocenter/alle-veranstaltungen/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "dev-events-at",
+   "ok": true,
+   "anzahl": 11,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "dev-events-de",
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "dgnb",
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "dgo-termine",
+   "ok": true,
+   "anzahl": 9,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:9"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "ecoplus-cluster",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "ectp-events",
+   "ok": true,
+   "anzahl": 7,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "ical"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "een-events",
+   "ok": true,
+   "anzahl": 9,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:10"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "egga-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "eit-manufacturing-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "energieagentur-regensburg",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-adhesion-paints-coating-technologies",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-advanced-materials",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-biofuels-hydrogen",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-building-construction",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-clean-energies-renewable-energies",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-energy-production-transportation",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-heating-air-conditioning",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-industrial-building",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-logistics-transportation-engineering-han",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-machines-tools-tools",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-metal-working-industries",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-renewal-renovations",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-robotics",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-software-tools-for-building",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-subcontracting-suppliers-partners",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-surface-treatment-technologies-coatings",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-waste-management-recycling",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "eventseye-welding",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "feuerverzinken",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "fiec-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "firmen-bayern-listen",
+   "ok": true,
+   "anzahl": 25,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "firmenprofile"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "firmen-europa",
+   "ok": true,
+   "anzahl": 33,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "firmenprofile"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "firmen-nachrecherche",
+   "ok": true,
+   "anzahl": 28,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "firmenprofile"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "fuer-gruender-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "geb-energieberater",
+   "ok": true,
+   "anzahl": 10,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "gentner-events",
+   "ok": true,
+   "anzahl": 17,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:48"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "groundbreakers",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "gruenderkueche-termine",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "gruenderland-bayern",
+   "ok": true,
+   "anzahl": 10,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:10"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hannover-messe-deutsche-messe",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:64",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hm-sce",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "hs-landshut",
+   "ok": true,
+   "anzahl": 20,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:20"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hwk-muenchen",
+   "ok": true,
+   "anzahl": 3,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:3"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hwkno",
+   "ok": true,
+   "anzahl": 15,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:16"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "hydrogen-europe-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "i2c-tuwien",
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "ical"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "ihk-muenchen",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "ihk-niederbayern",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "ihk-nuernberg",
+   "ok": true,
+   "anzahl": 14,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld",
+    "detailseiten:6"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "ihk-regensburg",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "ihk-schwaben",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "innkubator",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "innoenergy-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "intersolar-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "it-region-stuttgart",
+   "ok": true,
+   "anzahl": 10,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:14"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "itc-deggendorf",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "koelnmesse",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "link-landshut",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "tribe-api-fehler:HTTPError"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-bau-futurelab",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-bayern-kapital",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-climate-kic",
+   "ok": false,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-10",
+   "methoden": [],
+   "fehler": "TimeoutError: The read operation timed out"
+  },
+  {
+   "id": "liste-climate-kic-portfolio",
+   "ok": true,
+   "anzahl": 12,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-contech-award-ch",
+   "ok": true,
+   "anzahl": 27,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-contech-report",
+   "ok": true,
+   "anzahl": 35,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-energy-launchpad",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-groundbreakers",
+   "ok": true,
+   "anzahl": 58,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-gzdn",
+   "ok": true,
+   "anzahl": 5,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-htgf",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-ingenieur-100-bau",
+   "ok": true,
+   "anzahl": 23,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-innoenergy-portfolio",
+   "ok": false,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-12",
+   "methoden": [],
+   "fehler": "RuntimeError: Browser: HTTP 504"
+  },
+  {
+   "id": "liste-smarter-e-award",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-startbase-axel",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-startbase-bau",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-tech2b",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "liste-zollhof",
+   "ok": true,
+   "anzahl": 3,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "liste"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-augsburg",
+   "ok": true,
+   "anzahl": 26,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:37"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-berlin",
+   "ok": true,
+   "anzahl": 64,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:67"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-bernexpo",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-bolognafiere",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-brussels-expo",
+   "ok": true,
+   "anzahl": 3,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:9"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-bvv-brno",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-duesseldorf",
+   "ok": true,
+   "anzahl": 26,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-essen",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-eurexpo-lyon",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "messe-excel-london",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-fiera-milano",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "messe-fira-barcelona",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "messe-ifema",
+   "ok": true,
+   "anzahl": 21,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-jaarbeurs",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-messukeskus",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-mtp-poznan",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "messe-muenchen",
+   "ok": true,
+   "anzahl": 3,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:3"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-nec",
+   "ok": true,
+   "anzahl": 191,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:63"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-ptak-warsaw",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:222"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-pva-prag",
+   "ok": false,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-11-29",
+   "methoden": [],
+   "fehler": "HTTP 404"
+  },
+  {
+   "id": "messe-rai",
+   "ok": true,
+   "anzahl": 7,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:10"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-stockholmsmassan",
+   "ok": true,
+   "anzahl": 51,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld",
+    "ical"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-viparis",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:10"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-wels",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messe-wien",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "messe-zuerich",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messen-de-ausbau",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messen-de-bau-und-heimwerkerbedarf",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messen-de-energiewirtschaft",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messen-de-erneuerbare-energien",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "messen-de-solarenergie",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "munich-startup",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "munich-urban-colab",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "nuernbergmesse",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "oth-aw",
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:2"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "oth-regensburg",
+   "ok": true,
+   "anzahl": 20,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:20"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "planen-bauen-40",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "pv-magazine-webinare",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "regensburg-wirtschaft",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:10"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "schall-messen",
+   "ok": true,
+   "anzahl": 9,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "json-ld"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "sensorik-cluster",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:1",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "sfg-steiermark",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "solarplaza-events",
+   "ok": true,
+   "anzahl": 12,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:16"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "solarpower-europe-events",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:7"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "startbase-events",
+   "ok": true,
+   "anzahl": 8,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:8"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "startup-europe-events",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "startup-factory",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "startup-region-stuttgart",
+   "ok": true,
+   "anzahl": 10,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:17"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "startup-salzburg",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "startupbw",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "startupticker",
+   "ok": true,
+   "anzahl": 50,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:50"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "startupverband",
+   "ok": true,
+   "anzahl": 1,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:56"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "tech2b",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "tribe-api-fehler:HTTPError",
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "techbase-events",
+   "ok": true,
+   "anzahl": 9,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:9"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "thd-events",
+   "ok": true,
+   "anzahl": 5,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:23"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "tum-venture-labs",
+   "ok": true,
+   "anzahl": 3,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:83"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "uni-passau",
+   "ok": true,
+   "anzahl": 5,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:6"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "uni-regensburg",
+   "ok": true,
+   "anzahl": 6,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:20"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "unternehmertum",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:14"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "vdma",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "werk1",
+   "ok": true,
+   "anzahl": 4,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "tribe-api",
+    "detailseiten:6"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "wirtschaftsagentur-wien",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "wko-veranstaltungen",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:6"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "wrs-termine",
+   "ok": true,
+   "anzahl": 10,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:17"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "wvm",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "datumszeilen"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "zdb",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "zdh",
+   "ok": true,
+   "anzahl": 5,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:12"
+   ],
+   "fehler": ""
+  },
+  {
+   "id": "zollhof",
+   "ok": true,
+   "anzahl": 0,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [],
+   "fehler": ""
+  },
+  {
+   "id": "zvo",
+   "ok": true,
+   "anzahl": 5,
+   "zuletzt_ok": "2026-12-13",
+   "methoden": [
+    "detailseiten:6"
+   ],
+   "fehler": ""
+  }
+ ]
+}

@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-14",
+ "abgerufen": "2026-12-15",
  "koepfe": [
   "Top Beiträge",
+  "Quantencomputing: Planqc sichert sich in England 14-Mio.-Pfund-Projekt und holt SAP stärker ins Boot",
+  "Erfinderinnenpreis: Warum Frauen im Patentwesen oft außen vor bleiben",
+  "Hirnimplantat ohne Batterie: Wie CorTec Gehirn und Computer vernetzt",
+  "Fachkräftemangel oder Führungsproblem? Warum gute Ingenieure kündigen",
   "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
-  "Als Frau im Maschinenbau: Wie Ute Urban ihren eigenen Karriereweg fand",
-  "Neue Solarzellen könnten Elektroautos täglich 20 km zusätzliche Reichweite liefern",
-  "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
-  "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
-  "Als Frau im Maschinenbau: Wie Ute Urban ihren eigenen Karriereweg fand",
-  "Neue Solarzellen könnten Elektroautos täglich 20 km zusätzliche Reichweite liefern",
-  "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
+  "Quantencomputing: Planqc sichert sich in England 14-Mio.-Pfund-Projekt und holt SAP stärker ins Boot",
+  "Erfinderinnenpreis: Warum Frauen im Patentwesen oft außen vor bleiben",
+  "Hirnimplantat ohne Batterie: Wie CorTec Gehirn und Computer vernetzt",
+  "Fachkräftemangel oder Führungsproblem? Warum gute Ingenieure kündigen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,13 +59,13 @@
    "extern": false
   },
   {
-   "text": "Stromnetze",
-   "url": "https://www.ingenieur.de/stromnetze/",
+   "text": "Elektronik",
+   "url": "https://www.ingenieur.de/elektronik/",
    "extern": false
   },
   {
-   "text": "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
-   "url": "https://www.ingenieur.de/effizientere-waermepumpen-koennten-deutschlands-netzausbau-um-bis-zu-60-mrd-verbilligen-7cfd66cd-fcb4-4ab3-a076-46827e2f5fb6/",
+   "text": "Quantencomputing: Planqc sichert sich in England 14-Mio.-Pfund-Projekt und holt SAP stärker ins Boot",
+   "url": "https://www.ingenieur.de/quantencomputing-planqc-holt-in-england-14-millionen-pfund-projekt-und-holt-sap-staerker-ins-boot-0147a6ed-8763-4860-b2be-c9fe18edccad/",
    "extern": false
   },
   {
@@ -74,38 +74,38 @@
    "extern": false
   },
   {
-   "text": "Als Frau im Maschinenbau: Wie Ute Urban ihren eigenen Karriereweg fand",
-   "url": "https://www.ingenieur.de/als-frau-im-maschinenbau-wie-ute-urban-ihren-eigenen-karriereweg-fand-0eb65953-1215-41b4-a455-288f257c10df/",
+   "text": "Erfinderinnenpreis: Warum Frauen im Patentwesen oft außen vor bleiben",
+   "url": "https://www.ingenieur.de/erfinderinnenpreis-warum-frauen-im-patentwesen-oft-aussen-vor-bleiben-9ca78e49-c276-4743-ba41-093a9aca3c2e/",
    "extern": false
   },
   {
-   "text": "Erneuerbare Energien",
-   "url": "https://www.ingenieur.de/erneuerbare-energien/",
+   "text": "Medizintechnik & Gesundheit",
+   "url": "https://www.ingenieur.de/medizintechnik-gesundheit/",
    "extern": false
   },
   {
-   "text": "Neue Solarzellen könnten Elektroautos täglich 20 km zusätzliche Reichweite liefern",
-   "url": "https://www.ingenieur.de/neue-solarzellen-koennten-elektroautos-taeglich-20-km-zusaetzliche-reichweite-liefern-2-52a31443-7176-453e-8420-d4c527c37a53/",
+   "text": "Hirnimplantat ohne Batterie: Wie CorTec Gehirn und Computer vernetzt",
+   "url": "https://www.ingenieur.de/hirnimplantat-ohne-batterie-wie-cortec-gehirn-und-computer-vernetzt-2-7a9b6483-a148-4231-b372-990cdda5da75/",
    "extern": false
   },
   {
-   "text": "Energie",
-   "url": "https://www.ingenieur.de/energie/",
+   "text": "Führung",
+   "url": "https://www.ingenieur.de/karriere/fuehrung/",
    "extern": false
   },
   {
-   "text": "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
-   "url": "https://www.ingenieur.de/bis-zu-500-mio-fur-wasserstoff-forschung-die-technik-ist-serienreif-doch-es-fehlen-die-kaufer-fcccd206-95f6-4ebd-ac5f-0c8a292469c2/",
+   "text": "Fachkräftemangel oder Führungsproblem? Warum gute Ingenieure kündigen",
+   "url": "https://www.ingenieur.de/fachkraftemangel-oder-fuhrungsproblem-warum-gute-ingenieure-kundigen-20370598-e720-4a5f-ac2f-b0c5412b406d/",
    "extern": false
   },
   {
-   "text": "Maschinenbau",
-   "url": "https://www.ingenieur.de/maschinenbau/",
+   "text": "Stromnetze",
+   "url": "https://www.ingenieur.de/stromnetze/",
    "extern": false
   },
   {
-   "text": "24 % mehr Aufträge: Wie der KI-Boom den deutschen Werkzeugmaschinenbau anschiebt",
-   "url": "https://www.ingenieur.de/24-mehr-auftrage-wie-der-ki-boom-den-deutschen-werkzeugmaschinenbau-anschiebt-520651dc-f38d-4bf2-8b3d-1da568fc467b/",
+   "text": "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
+   "url": "https://www.ingenieur.de/effizientere-waermepumpen-koennten-deutschlands-netzausbau-um-bis-zu-60-mrd-verbilligen-7cfd66cd-fcb4-4ab3-a076-46827e2f5fb6/",
    "extern": false
   },
   {
@@ -194,26 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauprojektleiter (m/w/d) bei Allbau Managementgesellschaft mbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauprojektleiter-m-w-d-064614389?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Abteilungsleiter Planung (m/w/d) Reihenhäuser bei weisenburger bau GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/abteilungsleiter-planung-m-w-d-reihenhaeuser-064621286?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Ingenieur (m/w/d) Betrieb, Schwerpunkt Betreuung der Autobahnmeistereien bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/ingenieur-m-w-d-betrieb-schwerpunkt-betreuung-der-autobahnmeistereien-064731797?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -294,6 +274,26 @@
    "extern": true
   },
   {
+   "text": "mehr zu Bereichsleiter*in Elektrotechnik im Gebäudebetrieb bei Deutsche Rentenversicherung Bund (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bereichsleiter-in-elektrotechnik-im-gebaeudebetrieb-064296819?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Entwicklungsingenieur Embedded Software / Automotive (m/w/d) bei Rheinmetall Landsysteme GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-embedded-software-automotive-m-w-d-064759538?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Site Construction Manager – Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -314,13 +314,13 @@
    "extern": false
   },
   {
-   "text": "Stromnetze",
-   "url": "https://www.ingenieur.de/stromnetze/",
+   "text": "Elektronik",
+   "url": "https://www.ingenieur.de/elektronik/",
    "extern": false
   },
   {
-   "text": "Effizientere Wärmepumpen könnten Deutschlands Netzausbau um bis zu 60 Mrd. € verbilligen",
-   "url": "https://www.ingenieur.de/effizientere-waermepumpen-koennten-deutschlands-netzausbau-um-bis-zu-60-mrd-verbilligen-7cfd66cd-fcb4-4ab3-a076-46827e2f5fb6/",
+   "text": "Quantencomputing: Planqc sichert sich in England 14-Mio.-Pfund-Projekt und holt SAP stärker ins Boot",
+   "url": "https://www.ingenieur.de/quantencomputing-planqc-holt-in-england-14-millionen-pfund-projekt-und-holt-sap-staerker-ins-boot-0147a6ed-8763-4860-b2be-c9fe18edccad/",
    "extern": false
   },
   {
@@ -329,28 +329,28 @@
    "extern": false
   },
   {
-   "text": "Als Frau im Maschinenbau: Wie Ute Urban ihren eigenen Karriereweg fand",
-   "url": "https://www.ingenieur.de/als-frau-im-maschinenbau-wie-ute-urban-ihren-eigenen-karriereweg-fand-0eb65953-1215-41b4-a455-288f257c10df/",
+   "text": "Erfinderinnenpreis: Warum Frauen im Patentwesen oft außen vor bleiben",
+   "url": "https://www.ingenieur.de/erfinderinnenpreis-warum-frauen-im-patentwesen-oft-aussen-vor-bleiben-9ca78e49-c276-4743-ba41-093a9aca3c2e/",
    "extern": false
   },
   {
-   "text": "Erneuerbare Energien",
-   "url": "https://www.ingenieur.de/erneuerbare-energien/",
+   "text": "Medizintechnik & Gesundheit",
+   "url": "https://www.ingenieur.de/medizintechnik-gesundheit/",
    "extern": false
   },
   {
-   "text": "Neue Solarzellen könnten Elektroautos täglich 20 km zusätzliche Reichweite liefern",
-   "url": "https://www.ingenieur.de/neue-solarzellen-koennten-elektroautos-taeglich-20-km-zusaetzliche-reichweite-liefern-2-52a31443-7176-453e-8420-d4c527c37a53/",
+   "text": "Hirnimplantat ohne Batterie: Wie CorTec Gehirn und Computer vernetzt",
+   "url": "https://www.ingenieur.de/hirnimplantat-ohne-batterie-wie-cortec-gehirn-und-computer-vernetzt-2-7a9b6483-a148-4231-b372-990cdda5da75/",
    "extern": false
   },
   {
-   "text": "Energie",
-   "url": "https://www.ingenieur.de/energie/",
+   "text": "Führung",
+   "url": "https://www.ingenieur.de/karriere/fuehrung/",
    "extern": false
   },
   {
-   "text": "Bis zu 500 Mio. € für Wasserstoff-Forschung: Die Technik ist serienreif, doch es fehlen die Kunden",
-   "url": "https://www.ingenieur.de/bis-zu-500-mio-fur-wasserstoff-forschung-die-technik-ist-serienreif-doch-es-fehlen-die-kaufer-fcccd206-95f6-4ebd-ac5f-0c8a292469c2/",
+   "text": "Fachkräftemangel oder Führungsproblem? Warum gute Ingenieure kündigen",
+   "url": "https://www.ingenieur.de/fachkraftemangel-oder-fuhrungsproblem-warum-gute-ingenieure-kundigen-20370598-e720-4a5f-ac2f-b0c5412b406d/",
    "extern": false
   },
   {
@@ -399,18 +399,28 @@
    "extern": false
   },
   {
-   "text": "Unilever",
-   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
+   "text": "ACONEXT Stuttgart GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/aconext-stuttgart-gmbh/",
    "extern": false
   },
   {
-   "text": "COSCOM Computer GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/coscom-computer-gmbh/",
+   "text": "Ferrero",
+   "url": "https://www.ingenieur.de/firmenprofile/ferrero/",
    "extern": false
   },
   {
-   "text": "Baker Hughes",
-   "url": "https://www.ingenieur.de/firmenprofile/baker-hughes/",
+   "text": "IGS Ingenieure GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/igs-ingenieure-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Physik Instrumente (PI) GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/physik-instrumente-pi-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Phoenix Contact GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/phoenix-contact-gmbh-co-kg/",
    "extern": false
   },
   {
@@ -419,43 +429,33 @@
    "extern": false
   },
   {
-   "text": "Fresenius Medical Care Deutschland GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/fresenius-medical-care-deutschland-gmbh/",
+   "text": "FAULHABER Antriebssysteme",
+   "url": "https://www.ingenieur.de/firmenprofile/faulhaber-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Diehl Stiftung & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/diehl-stiftung-co-kg/",
+   "text": "SKF Deutschland",
+   "url": "https://www.ingenieur.de/firmenprofile/skf-deutschland/",
    "extern": false
   },
   {
-   "text": "Sweco GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/sweco-gmbh/",
+   "text": "Neugart GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/neugart-gmbh/",
    "extern": false
   },
   {
-   "text": "ZCC Cutting Tools Europe GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/zcc-cutting-tools-europe-gmbh/",
+   "text": "Dassault Systèmes Deutschland GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/dassault-systemes-deutschland-gmbh/",
    "extern": false
   },
   {
-   "text": "telent GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/telent-gmbh/",
+   "text": "Comsol Multiphysics GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
    "extern": false
   },
   {
-   "text": "WOLFF & MÜLLER Holding GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/wolff-mueller-holding-gmbh-co-kg/",
-   "extern": false
-  },
-  {
-   "text": "Region Mainfranken GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Siemens Industry Software for Energy",
-   "url": "https://www.ingenieur.de/firmenprofile/siemens-industry-software-for-energy/",
+   "text": "Freudenberg Sealing Technologies GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/freudenberg-sealing-technologies-gmbh-co-kg/",
    "extern": false
   }
  ],

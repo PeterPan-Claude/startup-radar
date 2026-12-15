@@ -1,53 +1,5 @@
 [
  {
-  "titel": "Hlger Paetz: \"So schön war's noch selten\" Der satirisch-politische Jahresrückblick",
-  "start": "2026-12-13",
-  "ende": "2026-12-13",
-  "ort": "STATT-THEATER Kleinkunstbühne, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/617703",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-13|regensburg.de/veranstaltungen/detail/617703",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Pop-Up-Weihnachtsmarkt „Winterglimmer“",
-  "start": "2026-12-13",
-  "ende": "2026-12-13",
-  "ort": "Leerer Beutel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622307",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-13|regensburg.de/veranstaltungen/detail/622307",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "ROBERTA Auftaktevent Tirol",
   "start": "2026-12-16",
   "ende": "2026-12-16",
@@ -93,6 +45,30 @@
    "austrianstartups"
   ],
   "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Weihnachtstheater: \"Adalbert, der 8. Zwerg\" für Klein und Groß!",
+  "start": "2026-12-19",
+  "ende": "2026-12-19",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-19|uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -171,6 +147,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-passau",
+  "quelle_name": "Universität Passau – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2026-12-22|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+  "quellen": [
+   "uni-passau"
+  ],
+  "zuerst_gesehen": "2026-12-15",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Lucrezia-Markt 2026",
   "start": "2026-12-23",
   "ende": "2026-12-23",
@@ -195,74 +197,27 @@
   "entscheidung": ""
  },
  {
-  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
-  "start": "2027-01-04",
-  "ende": "2027-01-04",
-  "ort": "AKUSO Regensburg, Regensburg",
+  "titel": "Find a Cofounder, Help or Join a Tech Startup",
+  "start": "2027-01-08",
+  "ende": "2027-01-08",
+  "ort": "",
   "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
+  "online": true,
+  "url": "https://dev.events/conferences/find-a-cofounder-help-or-join-a-tech-startup-317827917",
   "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
-  "quellen": [
-   "regensburg-wirtschaft"
+  "kurz": "Startup meetup Online",
+  "methode": "json-ld",
+  "quelle_id": "dev-events-at",
+  "quelle_name": "dev.events – Start-up-Meetups Österreich",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
   ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Jasmin Schmidt: One door opens",
-  "start": "2027-01-05",
-  "ende": "2027-01-05",
-  "ort": "Schaulager Erdel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
+  "schluessel": "2027-01-08|dev.events/conferences/find-a-cofounder-help-or-join-a-tech-startup-317827917",
   "quellen": [
-   "regensburg-wirtschaft"
+   "dev-events-at"
   ],
-  "zuerst_gesehen": "2026-11-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Ökumenischer Krippenweg",
-  "start": "2027-01-06",
-  "ende": "2027-01-06",
-  "ort": "Altstadt, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/599486",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599486",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-14",
+  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -343,6 +298,31 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "Online",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
+  "veranstalter": "",
+  "kurz": "Eine interne Veranstaltung für GIH Mitglieder. Wir stellen Dir Details zum GIH NRW Wärmepumpen Pre-Check vor. Diese Infoveranstaltung führt dich in die […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik"
+  ],
+  "schluessel": "2027-01-12|gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -445,6 +425,55 @@
    "startup-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-12",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Preisverleihung Landespreis für junge Unternehmen 2026",
+  "start": "2027-01-21",
+  "ende": "1970-01-01",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2/",
+  "veranstalter": "",
+  "kurz": "Am 21. Januar 2027 werden in Stuttgart die Gewinnerinnen und Gewinner des Landespreises für junge Unternehmen 2026 ausgezeichnet. Der Wettbewerb würdigt herausragende unternehmerische Leistungen und zählt zu den renommie",
+  "methode": "json-ld",
+  "quelle_id": "startup-region-stuttgart",
+  "quelle_name": "Start-up-Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-21|startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2",
+  "quellen": [
+   "startup-region-stuttgart"
+  ],
+  "zuerst_gesehen": "2026-12-15",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Fundraising & Investor Relations",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "EPFL Innovation Park",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-25|startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -791,6 +820,32 @@
    "eit-manufacturing-events"
   ],
   "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Offene Sprechstunde Forschungsdatenmanagement",
+  "start": "2027-03-17",
+  "ende": "2027-03-17",
+  "ort": "?",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+  "veranstalter": "",
+  "kurz": "Die offene Sprechstunde bietet die Möglichkeit, erste Fragen rund um das Forschungsdatenmanagement zu klären und sich über die Unterstützungsangebote der Hochschule zu informieren. Gemeinsam kann besprochen werden, welch",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-03-17|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": ""
  },

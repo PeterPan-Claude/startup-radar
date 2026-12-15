@@ -55964,7 +55964,7 @@
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-30-november-bis-6-dezember-2026/": {
-  "geholt": "2026-11-30",
+  "geholt": "2026-12-15",
   "zeilen": []
  },
  "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796048576-c1a90b480": {
@@ -57768,7 +57768,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-14",
+  "geholt": "2026-12-15",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -66935,6 +66935,196 @@
     "entscheidung": ""
    }
   ],
+  "v": 2
+ },
+ "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2027-03-17&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=offene-sprechstunde-forschungsdatenmanagement-20270317&cHash=60fa3143ff0bbbace0ef108f91a61b08": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Offene Sprechstunde Forschungsdatenmanagement",
+    "start": "2027-03-17",
+    "ende": "2027-03-17",
+    "ort": "?",
+    "land": "",
+    "online": false,
+    "url": "https://www.haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+    "veranstalter": "",
+    "kurz": "Die offene Sprechstunde bietet die Möglichkeit, erste Fragen rund um das Forschungsdatenmanagement zu klären und sich über die Unterstützungsangebote der Hochschule zu informieren. Gemeinsam kann besprochen werden, welch",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "hs-landshut",
+    "quelle_name": "Hochschule Landshut – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-03-17|haw-landshut.de/veranstaltungen/termin/offene-sprechstunde-forschungsdatenmanagement-20270317",
+    "quellen": [
+     "hs-landshut"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Weihnachtstheater: \"Adalbert, der 8. Zwerg\" für Klein und Groß!",
+    "start": "2026-12-19",
+    "ende": "2026-12-19",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [],
+    "schluessel": "2026-12-19|uni-passau.de/veranstaltungskalender/detail/event/weihnachtstheater-adalbert-der-8-zwerg-fuer-klein-und-gross",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/622850": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621921": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
+    "start": "2026-12-22",
+    "ende": "2026-12-22",
+    "ort": "",
+    "land": "",
+    "online": true,
+    "url": "https://www.uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "uni-passau",
+    "quelle_name": "Universität Passau – Veranstaltungen",
+    "region_hinweis": "Ostbayern",
+    "branchen_vorschlag": [
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2026-12-22|uni-passau.de/veranstaltungskalender/detail/event/ringvorlesung-legal-tech-ws-2026-27-ki-auf-beiden-seiten-des-richtertischs-der-zivilprozess-im-zeitalter-generierter-schriftsaetze-1",
+    "quellen": [
+     "uni-passau"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621500": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621143": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620804": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2/": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Preisverleihung Landespreis für junge Unternehmen 2026",
+    "start": "2027-01-21",
+    "ende": "1970-01-01",
+    "ort": "",
+    "land": "",
+    "online": false,
+    "url": "https://www.startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2/",
+    "veranstalter": "",
+    "kurz": "Am 21. Januar 2027 werden in Stuttgart die Gewinnerinnen und Gewinner des Landespreises für junge Unternehmen 2026 ausgezeichnet. Der Wettbewerb würdigt herausragende unternehmerische Leistungen und zählt zu den renommie",
+    "methode": "json-ld",
+    "quelle_id": "startup-region-stuttgart",
+    "quelle_name": "Start-up-Region Stuttgart – Termine",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-21|startup-region-stuttgart.de/termine/preisverleihung-landespreis-fuer-junge-unternehmen-2026-2",
+    "quellen": [
+     "startup-region-stuttgart"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29": {
+  "geholt": "2026-12-15",
+  "events": [
+   {
+    "titel": "Fundraising & Investor Relations",
+    "start": "2027-01-25",
+    "ende": "2027-01-25",
+    "ort": "EPFL Innovation Park",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-25|startupticker.ch/index.php/en/events/fundraising-investor-relations-%284%29",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-15",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.rai.nl/agenda/loboda2027": {
+  "geholt": "2026-12-15",
+  "events": [],
+  "v": 2
+ },
+ "https://www.rai.nl/agenda/sukhisvili-2027": {
+  "geholt": "2026-12-15",
+  "events": [],
   "v": 2
  }
 }

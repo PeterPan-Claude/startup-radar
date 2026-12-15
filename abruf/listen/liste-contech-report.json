@@ -2,16 +2,13 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-14",
+ "abgerufen": "2026-12-15",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
-  "Geld ist nichts für die Bank",
-  "Drei klassische Fehler begünstigen den Wildwuchs",
-  "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
-  "Fazit"
+  "Geld ist nichts für die Bank"
  ],
  "links": [
   {
@@ -271,11 +268,6 @@
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/musikvideos-ohne-filmteam-wie-nicolai-klemke-mit-neural-frames-musiker-weltweit-fuer-sich-gewinnt.html",
-   "extern": false
-  },
-  {
-   "text": "Weiterlesen",
    "url": "https://www.starting-up.de/geschaeftsideen/trends/richtigstellung.html",
    "extern": false
   },
@@ -300,63 +292,38 @@
    "extern": false
   },
   {
-   "text": "digitalen",
-   "url": "https://www.leovegas.de/de-de/",
-   "extern": true
-  },
-  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/daniel-ek-und-die-spotify-story.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/travis-kalanick-und-die-uber-story.html",
    "extern": false
   },
   {
-   "text": "BobDaHacker",
-   "url": "https://bobdahacker.com/blog/tldv-hack",
-   "extern": true
-  },
-  {
-   "text": "Neurawork",
-   "url": "https://www.google.com/search?q=https://neurawork.de/",
-   "extern": true
-  },
-  {
-   "text": "Gartner",
-   "url": "https://www.gartner.com/en/information-technology",
-   "extern": true
-  },
-  {
-   "text": "IBM Cost of a Data Breach Report",
-   "url": "https://www.ibm.com/reports/data-breach",
-   "extern": true
-  },
-  {
-   "text": "EU AI Act",
-   "url": "https://artificialintelligenceact.eu/de/das-gesetz/",
+   "text": "spiceboys",
+   "url": "https://www.spiceboys.shop/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/ki/shadow-ki-alarmstufe-rot-fuer-start-ups.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spiceboys-chai-latte-vibes-statt-kaesefuss.html",
    "extern": false
   },
   {
-   "text": "Order Right",
-   "url": "https://orderright.de/",
+   "text": "Wellturana",
+   "url": "https://www.wellturana.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-order-right-mit-ki-das-gastro-sterben-bekaempft.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wellturana-kuration-statt-code.html",
    "extern": false
   },
   {
-   "text": "Biodiversity Credits",
-   "url": "https://initiatives.weforum.org/financing-for-nature/biodiversitycreditsinitiative",
+   "text": "Karevo",
+   "url": "https://www.karevo.de/de",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/naturetech-start-ups-und-die-messbarkeits-illusion.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/karevo-der-125000-euro-befreiungsschlag-von-der-knochenarbeit.html",
    "extern": false
   },
   {
@@ -400,38 +367,28 @@
    "extern": false
   },
   {
-   "text": "TenderWalls",
-   "url": "https://tenderwalls.de/",
+   "text": "Pfandpirat",
+   "url": "https://pfandpirat.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/tenderwalls-bootstrapping-im-tapeten-dschungel.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
    "extern": false
   },
   {
-   "text": "ScanlyAI",
-   "url": "https://www.scanlyai.de/login",
-   "extern": true
-  },
-  {
-   "text": "SFP-IT",
-   "url": "https://www.sfp-it.de/",
+   "text": "CoTrainer",
+   "url": "https://www.cotrainer.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/cotrainer-vom-ascheplatz-in-die-cloud.html",
    "extern": false
   },
   {
-   "text": "Friday/Poppins",
-   "url": "https://www.fridaypoppins.de/",
-   "extern": true
-  },
-  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-friday/poppins-im-hr-aufraeumen-will.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/savin-zinsen-statt-strom-schock.html",
    "extern": false
   },
   {

@@ -1,55 +1,5 @@
 [
  {
-  "titel": "Veranstaltung: Wissen schafft Zukunft. Sozial- und geisteswissenschaftliche Perspektiven auf nachhaltigen Konsum",
-  "start": "2026-12-15",
-  "ende": "2026-12-15",
-  "ort": "H9",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-9",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2026-12-15|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_wissen-schafft-zukunft-sozial-und-geisteswissenschaftliche-perspektiven-auf-nachhaltigen-konsum-9",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "ROBERTA Auftaktevent Tirol",
-  "start": "2026-12-16",
-  "ende": "2026-12-16",
-  "ort": "Innsbruck",
-  "land": "",
-  "online": false,
-  "url": "https://www.biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "business-upper-austria",
-  "quelle_name": "Business Upper Austria – Veranstaltungen",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-16|biz-up.at/veranstaltung/roberta-auftaktevent-tirol-16-12-2026",
-  "quellen": [
-   "business-upper-austria"
-  ],
-  "zuerst_gesehen": "2026-12-04",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Veranstaltung: Terrains: Kritische Perspektiven und Methoden in Geographie, Anthropologie und Geschichte",
   "start": "2026-12-17",
   "ende": "2026-12-17",
@@ -171,6 +121,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "IP Workshop: Patenting in Life Science",
+  "start": "2026-12-22",
+  "ende": "2026-12-22",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-22|startupticker.ch/index.php/en/events/ip-workshop-patenting-in-life-science-%2816%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "PREMIERE VISION PARIS",
   "start": "2026-12-22",
   "ende": "2026-12-22",
@@ -265,7 +239,8 @@
   ],
   "schluessel": "2027-01-06|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-316768905",
   "quellen": [
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
@@ -290,7 +265,8 @@
   ],
   "schluessel": "2027-01-08|dev.events/conferences/find-a-cofounder-help-or-join-a-tech-startup-317827917",
   "quellen": [
-   "dev-events-at"
+   "dev-events-at",
+   "dev-events-de"
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
@@ -455,6 +431,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Veranstaltung: School Systems Worldwide",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "online via Zoom",
+  "land": "",
+  "online": true,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_school-systems-worldwide-6-1",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/12-01-2027_school-systems-worldwide-6-1",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Arbeitsplatz Krankenhaus (in Kooperation mit der DGAUM)",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -602,26 +602,75 @@
   "entscheidung": ""
  },
  {
-  "titel": "Online-Info-Termin für den Master Historische Bauforschung (MHB)",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "",
+  "titel": "BAU München: GIH-Messerundgang",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Messe München &#8211; Treffpunkt: GIH Stand Halle A 1, 515",
   "land": "",
-  "online": true,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang/",
   "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|oth-regensburg.de/termine/detailansicht/online-info-termin-fuer-den-master-historische-bauforschung-mhb",
-  "quellen": [
-   "oth-regensburg"
+  "kurz": "Der GIH lädt herzlich zu einem gemeinsamen Messerundgang ein. Treffpunkt ist der GIH-Stand in Halle A1, Stand 515. Von dort […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Bau & Immobilien"
   ],
-  "zuerst_gesehen": "2026-12-16",
+  "schluessel": "2027-01-14|gih.de/veranstaltung/bau-muenchen-gih-messerundgang",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Haus des Sports, Schäferkampsallee 1, 20357 Hamburg (Alexander-Otto-Saal, 1. OG)",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord/",
+  "veranstalter": "",
+  "kurz": "Achtung! Die Veranstaltung kann ausschließlich über das ZEBAU gebucht werden! Um den GIH-Rabatt zu bekommen, muss unbedingt bei der Buchung […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "GIH NRW Stammtisch (Regio-Treff) Aachen",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "Exil Aachen. Schlossstraße 2, 52066 Aachen",
+  "land": "",
+  "online": false,
+  "url": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
+  "veranstalter": "",
+  "kurz": "Stammtisch (Regio-Treff) in Aachen Thema: Netzwerken / fachlicher Austausch - Teilnahme kostenlos - Getränke und Speisen auf eigene Rechnung Veranstaltungsort: […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-14|gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -646,6 +695,30 @@
    "uni-regensburg"
   ],
   "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Veranstaltung: Offene Ateliers",
+  "start": "2027-01-17",
+  "ende": "2027-01-17",
+  "ort": "Institut für Bildende Kunst und Ästhetische Erziehung",
+  "land": "",
+  "online": false,
+  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_offene-ateliers",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "uni-regensburg",
+  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_offene-ateliers",
+  "quellen": [
+   "uni-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -825,6 +898,29 @@
   "entscheidung": ""
  },
  {
+  "titel": "Montagsseminar “Professionelles Locationscouting”",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "eventbrite.de/e/professionelles-…",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/montagsseminar-rechteklaerung-fuer-filmproduktionen-2/",
+  "veranstalter": "",
+  "kurz": "Das Seminar gibt praxisnahe Einblicke in die Kunst des professionellen Locationscoutings: Wie findet man außergewöhnliche Drehorte, und wie gelingt es, die oft gegensätzlichen Anforderungen von Regie, Kamera, Szenenbild ",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-25|wrs.region-stuttgart.de/termine/montagsseminar-rechteklaerung-fuer-filmproduktionen-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "KI Schulungs­programm für ESG Professionals",
   "start": "2027-01-26",
   "ende": "2027-01-26",
@@ -901,6 +997,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "Businessplan Basic",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/businessplan-basic-%28170%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|startupticker.ch/index.php/en/events/businessplan-basic-%28170%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Deadline EIC STEP Scale Up",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "Startup Camp India",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-eic-step-scale-up",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/deadline-eic-step-scale-up",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Doppel-Meetup: KI Summit Stuttgart x Sustainable Industry 4.0 and IoT Community",
   "start": "2027-01-28",
   "ende": "2027-01-28",
@@ -925,6 +1069,104 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Webinar: Hong Kong & Beyond – Growth Opportunities for Swiss Startups",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Deadline Swiss Economic Award",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "ort": "Startup Camp India",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-swiss-economic-award",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-29|startupticker.ch/en/events/deadline-swiss-economic-award",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "From Learning to Green Careers: Turning Climate Concern into Action",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.climate-kic.org/events/learning-planet-festival/",
+  "veranstalter": "Climate KIC",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "climate-kic-events",
+  "quelle_name": "EIT Climate-KIC – Events",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-29|climate-kic.org/events/learning-planet-festival",
+  "quellen": [
+   "climate-kic-events"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Deadline World Economic Forum Technology Pioneers",
+  "start": "2027-01-31",
+  "ende": "2027-01-31",
+  "ort": "Startup Camp India",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-world-economic-forum-tech-pioneers",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-world-economic-forum-tech-pioneers",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1079,6 +1321,54 @@
   "entscheidung": ""
  },
  {
+  "titel": "BGM Toolbox: Teil 3 - Resilienz als Schlüsselkompetenz in dynamischen Zeiten",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "ort": "Linz",
+  "land": "",
+  "online": false,
+  "url": "https://www.biz-up.at/veranstaltung/bgm-toolbox-teil-3-resilienz-als-schluesselkompetenz-in-dynamischen-zeiten-11-02-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-11|biz-up.at/veranstaltung/bgm-toolbox-teil-3-resilienz-als-schluesselkompetenz-in-dynamischen-zeiten-11-02-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Das 1x1 der Schutzrechte",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-11|biz-up.at/veranstaltung/das-1x1-der-schutzrechte-11-02-2027",
+  "quellen": [
+   "business-upper-austria"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Business Creation Engineering",
   "start": "2027-02-13",
   "ende": "2027-02-13",
@@ -1201,6 +1491,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Fördermittel kompakt: Forschungszulage I – Welche Projekte sind förderfähig?",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+  "veranstalter": "",
+  "kurz": "online, 10:00 — 11:15 Uhr ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-17|techbase.de/news-termine/events-termine/detail/17/2/2027/foerdermittel-kompakt-forschungszulage-i-welche-projekte-sind-foerderfaehig",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Offene Sprechstunde Forschungsdatenmanagement",
   "start": "2027-02-17",
   "ende": "2027-02-17",
@@ -1247,6 +1561,33 @@
    "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-14",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Solarplaza Masterclass | Energy Storage",
+  "start": "2027-02-17",
+  "ende": "2027-02-17",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.solarplaza.com/event/solarplaza-masterclass-energy-storage-online/",
+  "veranstalter": "",
+  "kurz": "\n  \n    Looking for industry insights and exclusive content from expert speakers? Join our\n    upcoming\n    event Solarplaza Masterclass Energy Storage! Get ahead of the curve and reconnect with the industry's top leader",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "solarplaza-events",
+  "quelle_name": "Solarplaza – Konferenzen",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-02-17|solarplaza.com/event/solarplaza-masterclass-energy-storage-online",
+  "quellen": [
+   "solarplaza-events"
+  ],
+  "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -1317,30 +1658,6 @@
   "schluessel": "2027-02-24|haw-landshut.de/veranstaltungen/termin/13-landshuter-leichtbau-colloquium",
   "quellen": [
    "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Fördermittel kompakt: Forschungszulage II - Prüfung durch das Finanzamt",
-  "start": "2027-02-25",
-  "ende": "2027-02-25",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/25/2/2027/foerdermittel-kompakt-forschungszulage-ii-pruefung-durch-das-finanzamt",
-  "veranstalter": "",
-  "kurz": "15:00 – 16:15 Uhr, online",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-25|digitale-oberpfalz.de/news-events/termine/detail/25/2/2027/foerdermittel-kompakt-forschungszulage-ii-pruefung-durch-das-finanzamt",
-  "quellen": [
-   "dgo-termine"
   ],
   "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
@@ -1475,6 +1792,337 @@
   "entscheidung": ""
  },
  {
+  "titel": "How to Get Your Startup Ready for Its Next Funding Round",
+  "start": "2027-03-18",
+  "ende": "2027-03-18",
+  "ort": "gate - Garchinger Technologie- und Gründerzentrum GmbH, Garching bei München",
+  "land": "",
+  "online": true,
+  "url": "https://www.gruenderland.bayern/veranstaltungen/event/how-to-get-your-startup-ready-for-i/",
+  "veranstalter": "",
+  "kurz": "Online gate-Academy with Jonas Lörwald, KPMG",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gruenderland-bayern",
+  "quelle_name": "Gründerland Bayern – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-18|gruenderland.bayern/veranstaltungen/event/how-to-get-your-startup-ready-for-i",
+  "quellen": [
+   "gruenderland-bayern"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "OutdoorXpo - Day 1",
+  "start": "2027-03-20",
+  "ende": "2027-03-20",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-20|thenec.co.uk/events/outdoorxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "OutdoorXpo - Day 2",
+  "start": "2027-03-21",
+  "ende": "2027-03-21",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/outdoorxpo-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-21|thenec.co.uk/events/outdoorxpo-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Von den Planzahlen zur Wirklichkeit",
+  "start": "2027-04-27",
+  "ende": "2027-04-27",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/27/4/2027/seminar-von-der-idee-zum-produkt-1-3",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-27|digitale-oberpfalz.de/news-events/termine/detail/27/4/2027/seminar-von-der-idee-zum-produkt-1-3",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "The Fire Safety Event Europe - Day 1",
+  "start": "2027-04-27",
+  "ende": "2027-04-27",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-fire-safety-event/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-27|thenec.co.uk/events/the-fire-safety-event",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "The Fire Safety Event Europe - Day 2",
+  "start": "2027-04-28",
+  "ende": "2027-04-28",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-fire-safety-event/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-28|thenec.co.uk/events/the-fire-safety-event",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "The Fire Safety Event Europe - Day 3",
+  "start": "2027-04-29",
+  "ende": "2027-04-29",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/the-fire-safety-event/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-29|thenec.co.uk/events/the-fire-safety-event",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Seminar: Von der Wirklichkeit in die Virtualität",
+  "start": "2027-05-04",
+  "ende": "2027-05-04",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/4/5/2027/seminar-von-der-idee-zum-produkt-1-4",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-05-04|digitale-oberpfalz.de/news-events/termine/detail/4/5/2027/seminar-von-der-idee-zum-produkt-1-4",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Spezialseminar: Betriebsübernahme und -nachfolge",
+  "start": "2027-05-11",
+  "ende": "2027-05-11",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/11/5/2027/seminar-von-der-idee-zum-produkt-1-5",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-05-11|digitale-oberpfalz.de/news-events/termine/detail/11/5/2027/seminar-von-der-idee-zum-produkt-1-5",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Spezialseminar: Gründen im Nebenerwerb",
+  "start": "2027-05-13",
+  "ende": "2027-05-13",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/13/5/2027/seminar-von-der-idee-zum-produkt-1-6",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-05-13|digitale-oberpfalz.de/news-events/termine/detail/13/5/2027/seminar-von-der-idee-zum-produkt-1-6",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-11-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 1",
+  "start": "2027-06-10",
+  "ende": "2027-06-10",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-10|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 2",
+  "start": "2027-06-11",
+  "ende": "2027-06-11",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-11|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 3",
+  "start": "2027-06-12",
+  "ende": "2027-06-12",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-12|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Ideal Home Show Birmingham - Day 4",
+  "start": "2027-06-13",
+  "ende": "2027-06-13",
+  "ort": "The NEC",
+  "land": "",
+  "online": false,
+  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "messe-nec",
+  "quelle_name": "NEC Birmingham – What's on",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-06-13|thenec.co.uk/events/ideal-home-show-birmingham-2027",
+  "quellen": [
+   "messe-nec"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "DROPZONEXPO",
   "start": "2027-07-04",
   "ende": "2027-07-04",
@@ -1497,6 +2145,52 @@
    "messe-berlin"
   ],
   "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "European Society of Human Reproduction and Embryology",
+  "kurz": "ESHRE 2027 is the world's leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "json-ld",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-17",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "ESHRE 43rd Annual Meeting 2027",
+  "start": "2027-07-04",
+  "ende": "2027-07-07",
+  "ort": "Stockholmsmässan",
+  "land": "",
+  "online": false,
+  "url": "https://stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027/",
+  "veranstalter": "",
+  "kurz": "ESHRE 2027 is the world’s leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
+  "methode": "ical",
+  "quelle_id": "messe-stockholmsmassan",
+  "quelle_name": "Stockholmsmässan – Kalender",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-07-04|stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027",
+  "quellen": [
+   "messe-stockholmsmassan"
+  ],
+  "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
   "entscheidung": ""
  },

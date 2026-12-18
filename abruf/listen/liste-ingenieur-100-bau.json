@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-17",
+ "abgerufen": "2026-12-18",
  "koepfe": [
   "Top Beiträge",
-  "Muse bei WhatsApp: Was der kleine Yeti kann und wie man ihn löscht",
-  "Bis zu 76 % weniger Förderung: Blockheizkraftwerke geraten unter Druck",
-  "98 % reines Gold aus Elektroschrott: Forscher erfinden Goldgräber-Trick neu",
-  "Wie die deutsche Energiewende zu einem gefährlichen Flickenteppich verkam",
-  "9 statt 60 l Diesel pro Stunde: So arbeiten fünf XXL-Kräne bei Frankfurt",
+  "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
+  "Galaxie mit der chemischen Signatur des Urknalls entdeckt",
+  "„Parke hinter dem roten SUV“: Bosch bringt KI-Sprachsteuerung ins Auto",
+  "Mit einem Trick aus dem 16. Jh. verbessern Karlsruher Forscher MRT-Messungen",
+  "Quantenschutz ab 2028: So wollen Entwickler die Verschlüsselung von Bitcoin retten",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Muse bei WhatsApp: Was der kleine Yeti kann und wie man ihn löscht",
-  "Bis zu 76 % weniger Förderung: Blockheizkraftwerke geraten unter Druck",
-  "98 % reines Gold aus Elektroschrott: Forscher erfinden Goldgräber-Trick neu",
-  "Wie die deutsche Energiewende zu einem gefährlichen Flickenteppich verkam",
+  "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
+  "Galaxie mit der chemischen Signatur des Urknalls entdeckt",
+  "„Parke hinter dem roten SUV“: Bosch bringt KI-Sprachsteuerung ins Auto",
+  "Mit einem Trick aus dem 16. Jh. verbessern Karlsruher Forscher MRT-Messungen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,53 +59,53 @@
    "extern": false
   },
   {
-   "text": "Digitale Medien und Plattformen",
-   "url": "https://www.ingenieur.de/digitale-medien-und-plattformen/",
-   "extern": false
-  },
-  {
-   "text": "Muse bei WhatsApp: Was der kleine Yeti kann und wie man ihn löscht",
-   "url": "https://www.ingenieur.de/muse-bei-whatsapp-was-der-kleine-yeti-kann-und-wie-man-ihn-loescht-34b9279f-b914-483e-ad9f-42f5bc77625e/",
-   "extern": false
-  },
-  {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
-   "extern": false
-  },
-  {
-   "text": "Bis zu 76 % weniger Förderung: Blockheizkraftwerke geraten unter Druck",
-   "url": "https://www.ingenieur.de/neue-blockheizkraftwerke-unter-50-kw-sollen-aus-der-foerderung-fallen-2216617c-fb96-4e6b-ba13-b0de6f7a252d/",
-   "extern": false
-  },
-  {
-   "text": "Werkstoffe",
-   "url": "https://www.ingenieur.de/werkstoffe/",
-   "extern": false
-  },
-  {
-   "text": "98 % reines Gold aus Elektroschrott: Forscher erfinden Goldgräber-Trick neu",
-   "url": "https://www.ingenieur.de/98-reines-gold-aus-elektroschrott-forscher-nutzen-uralten-goldgraber-trick-db23a52d-8440-4a6f-aae5-ab13537b2fdb/",
-   "extern": false
-  },
-  {
-   "text": "Erneuerbare Energien",
-   "url": "https://www.ingenieur.de/erneuerbare-energien/",
-   "extern": false
-  },
-  {
-   "text": "Wie die deutsche Energiewende zu einem gefährlichen Flickenteppich verkam",
-   "url": "https://www.ingenieur.de/wie-die-deutsche-energiewende-zu-einem-gefahrlichen-flickenteppich-verkam-cf344f38-e8f5-441f-94e5-300afad40787/",
-   "extern": false
-  },
-  {
    "text": "Bau",
    "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "9 statt 60 l Diesel pro Stunde: So arbeiten fünf XXL-Kräne bei Frankfurt",
-   "url": "https://www.ingenieur.de/9-statt-60-l-diesel-pro-stunde-so-arbeiten-fuenf-xxl-kraene-bei-frankfurt-5b748f2d-b8fc-424d-8185-1291c6e6b1d5/",
+   "text": "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
+   "url": "https://www.ingenieur.de/380-t-schwer-kein-dieselmotor-liebherr-riesenbagger-graebt-in-long-beach-2151ab79-f569-4312-9f07-ba14ab590717/",
+   "extern": false
+  },
+  {
+   "text": "Raumfahrt",
+   "url": "https://www.ingenieur.de/raumfahrt/",
+   "extern": false
+  },
+  {
+   "text": "Galaxie mit der chemischen Signatur des Urknalls entdeckt",
+   "url": "https://www.ingenieur.de/galaxie-mit-chemischer-signatur-des-urknalls-entdeckt-ad42ca9b-16b4-41d0-b06b-d6b834e60b7e/",
+   "extern": false
+  },
+  {
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
+   "extern": false
+  },
+  {
+   "text": "„Parke hinter dem roten SUV“: Bosch bringt KI-Sprachsteuerung ins Auto",
+   "url": "https://www.ingenieur.de/parke-hinter-dem-roten-suv-bosch-bringt-ki-sprachsteuerung-ins-auto-3a7123cb-ab56-4e95-b85c-7cb674a0ffc2/",
+   "extern": false
+  },
+  {
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
+   "extern": false
+  },
+  {
+   "text": "Mit einem Trick aus dem 16. Jh. verbessern Karlsruher Forscher MRT-Messungen",
+   "url": "https://www.ingenieur.de/mit-einem-trick-aus-dem-16-jahrhundert-forscher-verbessern-mrt-messungen-39ccd84f-4045-4c4b-80c4-6af55589d5ad/",
+   "extern": false
+  },
+  {
+   "text": "Finanzen & Geldanlage",
+   "url": "https://www.ingenieur.de/finanzen-geldanlage/",
+   "extern": false
+  },
+  {
+   "text": "Quantenschutz ab 2028: So wollen Entwickler die Verschlüsselung von Bitcoin retten",
+   "url": "https://www.ingenieur.de/quantenschutz-ab-2028-so-wollen-entwickler-die-verschluesselung-von-bitcoin-retten-bb82afb0-f1ad-41ae-99dc-03af2bdc3fba/",
    "extern": false
   },
   {
@@ -194,41 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Bereichsleiter*in Elektrotechnik im Gebäudebetrieb bei Deutsche Rentenversicherung Bund (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bereichsleiter-in-elektrotechnik-im-gebaeudebetrieb-064296819?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Entwicklungsingenieur Embedded Software / Automotive (m/w/d) bei Rheinmetall Landsysteme GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/entwicklungsingenieur-embedded-software-automotive-m-w-d-064759538?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Site Construction Manager – Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Diplom-Ingenieur (TH/FH) (m/w/d), Master/Bachelor (m/w/d), Dr.-Ing. (m/w/d) im Bereich « Industrial Solutions« Konstruktiver Ingenieurbau / Stahlbau bei",
-   "url": "https://jobs.ingenieur.de/job/diplom-ingenieur-th-fh-m-w-d-master-bachelor-m-w-d-dr-ing-m-w-d-im-bereich-industrial-solutions-konstruktiver-ingenieurbau-stahlbau-065037210?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur/Techniker (gn) für Kanal- und Entwässerungsplanung bei Stadtwerke Essen AG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-techniker-gn-fuer-kanal-und-entwaesserungsplanung-065122402?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Planung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-planung-064879256?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -269,13 +234,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
-   "text": "mehr zu Fachingenieur (w/m/d) Konstruktiver Ingenieurbau Bauwerkserhaltung bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/fachingenieur-w-m-d-konstruktiver-ingenieurbau-bauwerkserhaltung-065056712?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Projektleiter (m/w/d) Sicherheitstechnik – Düsseldorf bei Securiton GmbH Alarm- und Sicherheitssysteme (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-m-w-d-sicherheitstechnik-duesseldorf-065137887?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -291,6 +256,41 @@
   {
    "text": "mehr zu Verkehrsingenieur (w/m/d) Verkehrsbeeinflussungsanlagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/verkehrsingenieur-w-m-d-verkehrsbeeinflussungsanlagen-065157497?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Teamleitung (w/m/d) Produktionssteuerung und Beschaffung bei WITTENSTEIN alpha GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/teamleitung-w-m-d-produktionssteuerung-und-beschaffung-065161279?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur (m/w/d) Betrieb, Schwerpunkt Betreuung der Autobahnmeistereien bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-m-w-d-betrieb-schwerpunkt-betreuung-der-autobahnmeistereien-064731797?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Bauingenieurin (w/m/d) für die Projektleitung Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieurin-w-m-d-fuer-die-projektleitung-konstruktiver-ingenieurbau-064825188?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Mitarbeiter Wohnungswirtschaft Technik (m/w/d) bei Wohnungsbaugenossenschaft Zukunft eG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/mitarbeiter-wohnungswirtschaft-technik-m-w-d-064908636?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -314,43 +314,43 @@
    "extern": false
   },
   {
-   "text": "Digitale Medien und Plattformen",
-   "url": "https://www.ingenieur.de/digitale-medien-und-plattformen/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "Muse bei WhatsApp: Was der kleine Yeti kann und wie man ihn löscht",
-   "url": "https://www.ingenieur.de/muse-bei-whatsapp-was-der-kleine-yeti-kann-und-wie-man-ihn-loescht-34b9279f-b914-483e-ad9f-42f5bc77625e/",
+   "text": "380 t schwer, kein Dieselmotor: Liebherr-Riesenbagger gräbt in Long Beach",
+   "url": "https://www.ingenieur.de/380-t-schwer-kein-dieselmotor-liebherr-riesenbagger-graebt-in-long-beach-2151ab79-f569-4312-9f07-ba14ab590717/",
    "extern": false
   },
   {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
+   "text": "Raumfahrt",
+   "url": "https://www.ingenieur.de/raumfahrt/",
    "extern": false
   },
   {
-   "text": "Bis zu 76 % weniger Förderung: Blockheizkraftwerke geraten unter Druck",
-   "url": "https://www.ingenieur.de/neue-blockheizkraftwerke-unter-50-kw-sollen-aus-der-foerderung-fallen-2216617c-fb96-4e6b-ba13-b0de6f7a252d/",
+   "text": "Galaxie mit der chemischen Signatur des Urknalls entdeckt",
+   "url": "https://www.ingenieur.de/galaxie-mit-chemischer-signatur-des-urknalls-entdeckt-ad42ca9b-16b4-41d0-b06b-d6b834e60b7e/",
    "extern": false
   },
   {
-   "text": "Werkstoffe",
-   "url": "https://www.ingenieur.de/werkstoffe/",
+   "text": "Automotive",
+   "url": "https://www.ingenieur.de/automotive/",
    "extern": false
   },
   {
-   "text": "98 % reines Gold aus Elektroschrott: Forscher erfinden Goldgräber-Trick neu",
-   "url": "https://www.ingenieur.de/98-reines-gold-aus-elektroschrott-forscher-nutzen-uralten-goldgraber-trick-db23a52d-8440-4a6f-aae5-ab13537b2fdb/",
+   "text": "„Parke hinter dem roten SUV“: Bosch bringt KI-Sprachsteuerung ins Auto",
+   "url": "https://www.ingenieur.de/parke-hinter-dem-roten-suv-bosch-bringt-ki-sprachsteuerung-ins-auto-3a7123cb-ab56-4e95-b85c-7cb674a0ffc2/",
    "extern": false
   },
   {
-   "text": "Erneuerbare Energien",
-   "url": "https://www.ingenieur.de/erneuerbare-energien/",
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
    "extern": false
   },
   {
-   "text": "Wie die deutsche Energiewende zu einem gefährlichen Flickenteppich verkam",
-   "url": "https://www.ingenieur.de/wie-die-deutsche-energiewende-zu-einem-gefahrlichen-flickenteppich-verkam-cf344f38-e8f5-441f-94e5-300afad40787/",
+   "text": "Mit einem Trick aus dem 16. Jh. verbessern Karlsruher Forscher MRT-Messungen",
+   "url": "https://www.ingenieur.de/mit-einem-trick-aus-dem-16-jahrhundert-forscher-verbessern-mrt-messungen-39ccd84f-4045-4c4b-80c4-6af55589d5ad/",
    "extern": false
   },
   {
@@ -399,63 +399,63 @@
    "extern": false
   },
   {
-   "text": "Torqeedo GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/torqeedo-gmbh/",
+   "text": "Festo AG & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/festo-ag-co-kg/",
    "extern": false
   },
   {
-   "text": "Hengst SE",
-   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
+   "text": "Webasto Gruppe",
+   "url": "https://www.ingenieur.de/firmenprofile/webasto-gruppe/",
    "extern": false
   },
   {
-   "text": "Siemens Industry Software for Energy",
-   "url": "https://www.ingenieur.de/firmenprofile/siemens-industry-software-for-energy/",
+   "text": "KS Engineers Deutschland GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/ks-engineers-deutschland-gmbh/",
    "extern": false
   },
   {
-   "text": "FERCHAU GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/ferchau-gmbh/",
+   "text": "Baker Hughes",
+   "url": "https://www.ingenieur.de/firmenprofile/baker-hughes/",
    "extern": false
   },
   {
-   "text": "Region Mainfranken GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
+   "text": "Sweco GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/sweco-gmbh/",
    "extern": false
   },
   {
-   "text": "HHLA Sky GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/hhla-sky-gmbh/",
+   "text": "Mooser EMC Technik GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/mooser-emc-technik-gmbh/",
    "extern": false
   },
   {
-   "text": "Bundesagentur für Arbeit",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesagentur-fuer-arbeit/",
+   "text": "Fresenius Group",
+   "url": "https://www.ingenieur.de/firmenprofile/fresenius-group/",
    "extern": false
   },
   {
-   "text": "GEA Group",
-   "url": "https://www.ingenieur.de/firmenprofile/gea-group/",
+   "text": "ecb | energie.concept.bayern. GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/ecb-energie-concept-bayern-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Unilever",
-   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
+   "text": "IGS Ingenieure GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/igs-ingenieure-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "ATP architekten ingenieure",
-   "url": "https://www.ingenieur.de/firmenprofile/atp-architekten-ingenieure/",
+   "text": "SCHOTT AG",
+   "url": "https://www.ingenieur.de/firmenprofile/schott-ag/",
    "extern": false
   },
   {
-   "text": "Mitsubishi Electric Europe B.V. Industrial Automation",
-   "url": "https://www.ingenieur.de/firmenprofile/mitsubishi-electric-europe-b-v-industrial-automation/",
+   "text": "HOBART GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/hobart-gmbh/",
    "extern": false
   },
   {
-   "text": "Freudenberg Sealing Technologies GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/freudenberg-sealing-technologies-gmbh-co-kg/",
+   "text": "ALTANA AG",
+   "url": "https://www.ingenieur.de/firmenprofile/altana-ag/",
    "extern": false
   }
  ],

@@ -1,250 +1,5 @@
 [
  {
-  "titel": "Christmas Party World 2026 - Day 21",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/christmas-party-world-2026/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|thenec.co.uk/events/christmas-party-world-2026",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Global Solar Events | Solarplaza Conferences Calendar",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "Events",
-  "land": "",
-  "online": true,
-  "url": "https://www.solarplaza.com/events/past/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "solarplaza-events",
-  "quelle_name": "Solarplaza – Konferenzen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2026-12-17|solarplaza.com/events/past",
-  "quellen": [
-   "solarplaza-events"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "H2 Match & Innovate with Wallonia | Hydrogen matchmaking at Hyvolution Paris 2027",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "Paris",
-  "land": "",
-  "online": true,
-  "url": "https://een.ec.europa.eu/events/h2-match-innovate-wallonia-hydrogen-matchmaking-hyvolution-paris-2027",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "een-events",
-  "quelle_name": "Enterprise Europe Network – Events und Partnerbörsen",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2026-12-17|een.ec.europa.eu/events/h2-match-innovate-wallonia-hydrogen-matchmaking-hyvolution-paris-2027",
-  "quellen": [
-   "een-events"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Het Amsterdamse Winterparadijs",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.rai.nl/agenda/amsterdamse-winterparadijs-2026",
-  "veranstalter": "",
-  "kurz": "Het Amsterdamse Winterparadijs keert terug naar de RAI Amsterdam. Van 17 dec t/m 2 jan beleef je het grootste winterevenement van Nederland: 55.000 m² vol winterse activiteiten, attracties, shows en ijspret voor jong en ",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|rai.nl/agenda/amsterdamse-winterparadijs-2026",
-  "quellen": [
-   "messe-rai"
-  ],
-  "zuerst_gesehen": "2026-11-09",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Mobility Experts Stammtisch - Afterwork",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "Munich Urban Colab Freddie-Mercury-Straße 5, 80797 München",
-  "land": "",
-  "online": false,
-  "url": "https://www.unternehmertum.de/events/mobility-experts-stammtisch-afterwork/",
-  "veranstalter": "UnternehmerTUM",
-  "kurz": "Wir freuen uns, Euch zum nächsten Mobility Experts Stammtisch: Afterwork - Christmas Edition im Munich Urban Colab einzuladen.",
-  "methode": "json-ld",
-  "quelle_id": "unternehmertum",
-  "quelle_name": "UnternehmerTUM – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|unternehmertum.de/events/mobility-experts-stammtisch-afterwork",
-  "quellen": [
-   "unternehmertum"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "mobility-experts-stammtisch-afterwork-2026",
-  "entscheidung": "aufgenommen: mobility-experts-stammtisch-afterwork-2026"
- },
- {
-  "titel": "Opportunity Hunters Talks",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "men Start-up",
-  "land": "",
-  "online": false,
-  "url": "https://www.unternehmertum.de/events/opportunity-hunters-talks-6/",
-  "veranstalter": "UnternehmerTUM",
-  "kurz": "Meet Flora Geske , CEO & Co-Founder, summ.ai . Hear how she really built a company, the wins, the wrong turns and what shaped her. Then go hunt your own…",
-  "methode": "json-ld",
-  "quelle_id": "unternehmertum",
-  "quelle_name": "UnternehmerTUM – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Bau & Immobilien",
-   "Software, KI & Daten",
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-17|unternehmertum.de/events/opportunity-hunters-talks-6",
-  "quellen": [
-   "unternehmertum"
-  ],
-  "zuerst_gesehen": "2026-11-20",
-  "erfasst_als": "opportunity-hunters-talks-2026-1217",
-  "entscheidung": "aufgenommen: opportunity-hunters-talks-2026-1217"
- },
- {
-  "titel": "Veranstaltung: Terrains: Kritische Perspektiven und Methoden in Geographie, Anthropologie und Geschichte",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "H8",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-01-2027_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-10",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/07-01-2027_terrains-kritische-perspektiven-und-methoden-in-geographie-anthropologie-und-geschichte-10",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Vergangene Termine",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "lfsburg AG,",
-  "land": "",
-  "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/vergangene-termine/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|bayern-innovativ.de/events-termine/vergangene-termine",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Winter Funland - Day 13",
-  "start": "2026-12-17",
-  "ende": "2026-12-17",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-17|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "#127 Expert Session | From Pitch to Term Sheet: Preparing Your VC Round",
-  "start": "2026-12-18",
-  "ende": "2026-12-18",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://austrianstartups.com/events/230604",
-  "veranstalter": "AustrianStartups",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "austrianstartups",
-  "quelle_name": "AustrianStartups – Events",
-  "region_hinweis": "Österreich",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2026-12-18|austrianstartups.com/events/230604",
-  "quellen": [
-   "austrianstartups"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Ausstellung: Licht, Schatten und viele Farben - Die Filmfestivals in Spanien im Spiegel ihrer Plakate",
   "start": "2026-12-18",
   "ende": "2026-12-18",
@@ -313,80 +68,6 @@
   "zuerst_gesehen": "2026-11-18",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "IP Workshop: Searching Patents in public databases",
-  "start": "2026-12-18",
-  "ende": "2026-12-18",
-  "ort": "Remote",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2818%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2026-12-18|startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2818%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
- },
- {
-  "titel": "NEXT LEVEL: MASTER",
-  "start": "2026-12-18",
-  "ende": "2026-12-18",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.haw-landshut.de/veranstaltungen/termin/next-level-master",
-  "veranstalter": "",
-  "kurz": "\r\nDer Bachelorabschluss rückt näher und Sie fragen sich, wie es danach weitergehen soll? Direkt ins Berufsleben einsteigen oder noch einen Master draufsetzen?\r\n",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "hs-landshut",
-  "quelle_name": "Hochschule Landshut – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-18|haw-landshut.de/veranstaltungen/termin/next-level-master",
-  "quellen": [
-   "hs-landshut"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Weihnachtszauber der Chemie",
-  "start": "2026-12-18",
-  "ende": "2026-12-18",
-  "ort": "Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.oth-regensburg.de/termine/detailansicht/weihnachtszauber-der-chemie",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "oth-regensburg",
-  "quelle_name": "OTH Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-18|oth-regensburg.de/termine/detailansicht/weihnachtszauber-der-chemie",
-  "quellen": [
-   "oth-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Winter Funland - Day 14",
@@ -483,6 +164,29 @@
   "zuerst_gesehen": "2026-12-13",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "LA GRANDE VENTE DE NOEL DE MECENAT CHIRURGIE CARDIAQUE",
+  "start": "2026-12-19",
+  "ende": "2026-12-19",
+  "ort": "Espace Champerret, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/la-grande-vente-de-noel-de-mecenat-chirurgie-cardiaque-2",
+  "veranstalter": "",
+  "kurz": "\"La Grande Vente de Noël\" is an iconic Christmas event of Mécénat Chirurgie Cardiaque which is a large-scale, pop-up charity market where new items, donated...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2026-12-19|viparis.com/en/news-events/events/la-grande-vente-de-noel-de-mecenat-chirurgie-cardiaque-2",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Malte Marten Trio with special guest Lubiana",
@@ -1776,8 +1480,8 @@
   "ende": "2027-01-10",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
-  "url": "https://www.startupticker.ch/index.php/en/events/deadline-venture-leaders-in-technology-silicon-valley",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deadline-venture-leaders-in-technology-silicon-valley",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -1788,13 +1492,13 @@
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
-  "schluessel": "2027-01-10|startupticker.ch/index.php/en/events/deadline-venture-leaders-in-technology-silicon-valley",
+  "schluessel": "2027-01-10|startupticker.ch/en/events/deadline-venture-leaders-in-technology-silicon-valley",
   "quellen": [
    "startupticker"
   ],
-  "zuerst_gesehen": "2026-12-03",
+  "zuerst_gesehen": "2026-12-19",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
+  "entscheidung": ""
  },
  {
   "titel": "Start?Zuschuss!",
@@ -2049,6 +1753,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: Innendämmung beim Fachwerk – energetische und bauphysikalische Herausforderungen",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "hngebäude: 1",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-innendaemmung-beim-fachwerk-energetische-und-bauphysikalische-herausforderungen",
+  "veranstalter": "Gentner Events",
+  "kurz": "Innendämmung im Fachwerk verlangt Fachwissen: Bauphysik, Schadensrisiken und zukunftsfähige Dämmsysteme stehen im Fokus dieser Webinar-Aufzeichnung.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Dach & Gebäudehülle"
+  ],
+  "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-innendaemmung-beim-fachwerk-energetische-und-bauphysikalische-herausforderungen",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Raumluftqualität unter Druck? – Auf der Suche nach dem passenden Lüftungskonzept",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -2229,31 +1959,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Geschäftsmodell Wärmewende: Was kommt nach dem Gas?",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "ONLINE",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "BWP Marketing &amp; Service GmbH",
-  "kurz": "Was kommt nach dem Gas? Neue Geschäftsmodelle für StadtwerkeWie können Stadtwerke und Energieversorger den Rückgang des Gasgeschäfts wirtschaftlich auffangen? Die Online-Veranstaltung zeigt anhand zweier Praxisbeispiele,",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-01-12|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-14",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
- },
- {
   "titel": "LfA-Finanzierungssprechtag in Regensburg",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -2353,6 +2058,30 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
+  "titel": "PROWINTER",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "_on",
+  "land": "",
+  "online": false,
+  "url": "https://www.auma.de/messen-finden/details/?tfd=bozen_international-trade-show-for-snow-sports-a_232492",
+  "veranstalter": "",
+  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "auma-bau",
+  "quelle_name": "AUMA Messedatenbank – Messen finden",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|auma.de/messen-finden/details",
+  "quellen": [
+   "auma-bau"
+  ],
+  "zuerst_gesehen": "2026-11-04",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
   "titel": "Qualitätssicherung in automotiven Projekten für Projektmanager",
   "start": "2027-01-12",
   "ende": "2027-01-12",
@@ -2379,28 +2108,31 @@
   "entscheidung": "aufgenommen: qualitaetssicherung-in-automotiven-projekten-fuer-projektman-2027"
  },
  {
-  "titel": "Retail's BIG Show",
+  "titel": "Richtiges Heizen und Lüften von Aufenthaltsräumen zur Vermeidung von Hygieneproblemen",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "_on",
+  "ort": "Online-Schulung",
   "land": "",
   "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=new-york_nrf-annual-convention-expo_231100",
+  "url": "https://www.gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen/",
   "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
+  "kurz": "Vermeidung von Hygieneproblemen unter Berücksichtigung der Bausubstanz Der Nutzen im Überblick Zentrale Lüftungsanlagen mit Wärmerückgewinnung werden von der Lüftungsindustrie als […] \\n",
+  "methode": "json-ld",
+  "quelle_id": "geb-energieberater",
+  "quelle_name": "GIH Energieberater – Veranstaltungen",
   "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-12|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Industrie & Fertigung",
+   "Metall & Oberflächen"
   ],
-  "zuerst_gesehen": "2026-11-04",
+  "schluessel": "2027-01-12|gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen",
+  "quellen": [
+   "geb-energieberater"
+  ],
+  "zuerst_gesehen": "2026-12-19",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "entscheidung": ""
  },
  {
   "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
@@ -2432,31 +2164,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -2479,6 +2186,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Selbstführung first: Dein wichtigster Mitarbeiter bist Du selbst",
@@ -2831,31 +2563,6 @@
   "ort": "IHK Stuttgart, Stuttgart",
   "land": "",
   "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
-  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "IHK Stuttgart, Stuttgart",
-  "land": "",
-  "online": false,
   "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
   "veranstalter": "IT Region Stuttgart",
   "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
@@ -2874,6 +2581,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "IHK Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
+  "veranstalter": "",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -3041,30 +2773,6 @@
    "Material & Kreislauf"
   ],
   "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_kritische-perspektiven-auf-bildung-fuer-nachhaltige-entwicklung-theoretische-grundlagen-und-praxisanwendungen-3-1",
-  "quellen": [
-   "uni-regensburg"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "H22",
-  "land": "",
-  "online": false,
-  "url": "https://www.uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "uni-regensburg",
-  "quelle_name": "Universität Regensburg – Veranstaltungskalender",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-13|uni-regensburg.de/universitaet/aktuelles/kalender/veranstaltung/13-01-2027_verfassungsdebatten-antike-urspruenge-historische-wirkung-aktuelle-relevanz-7-1",
   "quellen": [
    "uni-regensburg"
   ],
@@ -3391,6 +3099,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+ },
+ {
+  "titel": "UnternehmerTUM Incubator Info Session | January 14",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "men Start-up",
+  "land": "",
+  "online": false,
+  "url": "https://www.unternehmertum.de/events/unternehmertum-incubator-info-session-january-14/",
+  "veranstalter": "UnternehmerTUM",
+  "kurz": "Free online Info Session on January 14, 12 pm to 1 pm: learn how the UnternehmerTUM Incubator works, ask your questions and get ready to apply by January 24.",
+  "methode": "json-ld",
+  "quelle_id": "unternehmertum",
+  "quelle_name": "UnternehmerTUM – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-14|unternehmertum.de/events/unternehmertum-incubator-info-session-january-14",
+  "quellen": [
+   "unternehmertum"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "<b>Neujahrsempfang- Anmeldung für Mitglieder</b>",
@@ -4085,31 +3818,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Dezentrale Wärmerückgewinnung beim Duschen  ungenutztes Effizienzpotenzial (kostenfrei)",
-  "start": "2027-01-18",
-  "ende": "2027-01-18",
-  "ort": "Online",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/dezentrale-waermerueckgewinnung-beim-duschen-%c2%96-ungenutztes-effizienzpotenzial-kostenfrei/",
-  "veranstalter": "",
-  "kurz": "In gut gedämmten Wohngebäuden ist das Abwasser das letzte verbliebene Wärmeleck. Speziell beim Duschen fällt viel warmes Abwasser an, dessen […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Dach & Gebäudehülle"
-  ],
-  "schluessel": "2027-01-18|gih.de/veranstaltung/dezentrale-waermerueckgewinnung-beim-duschen-%c2%96-ungenutztes-effizienzpotenzial-kostenfrei",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Global Innovation Week 2027 Zurich",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -4411,31 +4119,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -4458,6 +4141,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Steuerfragen – Roundtable – STARTUP xpress CURRICULUM Advanced",
@@ -4488,31 +4196,6 @@
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "men of Tech im Ländle @ Thieme Verlag",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
-  "veranstalter": "",
-  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
-  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
- },
- {
-  "titel": "Women of Tech im Ländle @ Thieme Verlag",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "men of Tech im ...Women ...",
   "land": "",
   "online": false,
@@ -4534,6 +4217,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Women of Tech im Ländle @ Thieme Verlag",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "men of Tech im Ländle @ Thieme Verlag",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
+  "veranstalter": "",
+  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
  },
  {
   "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
@@ -4592,6 +4300,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: Einfachere und schnellere Entwicklung von Solarprojekten",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-einfachere-und-schnellere-entwicklung-von-solarprojekten",
+  "veranstalter": "Gentner Events",
+  "kurz": "Warum scheitern 80 % aller Solarprojekte – und wie lassen sie sich deutlich schneller realisieren? Dieses Webinar zeigt praxisnahe Lösungen, um Engpässe zu überwinden und Projektentwicklungen effizient zu beschleunigen.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-einfachere-und-schnellere-entwicklung-von-solarprojekten",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Herausforderungen & Lösungen für einen effizienten Speicherbetrieb in Gewerbe- und Industrie",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -4615,6 +4349,32 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-18",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Aufzeichnung: Hybrid- & Mikrowechselrichter – sparen Platz, bieten mehr Möglichkeiten",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "sind Mikrowechselrichter besonders geeignet – und wann lohnt sich die Kombination mit dem neuen Hybrid oder SigenStor?",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-hybrid-mikrowechselrichter-sparen-platz-bieten-mehr-moeglichkeiten",
+  "veranstalter": "Gentner Events",
+  "kurz": "Platzsparend, flexibel und hochvernetzt: Entdecken Sie im Webinar, wie die neuen Hybrid- und Mikrowechselrichter von Sigenergy ganz neue Einsatzmöglichkeiten und Kundensegmente erschließen.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-hybrid-mikrowechselrichter-sparen-platz-bieten-mehr-moeglichkeiten",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -4730,6 +4490,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: Wie bieten Solar-Fachbetriebe eine Anlagenfinanzierung ohne Risiko an?",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-wie-bieten-solar-fachbetriebe-eine-anlagenfinanzierung-ohne-risiko",
+  "veranstalter": "Gentner Events",
+  "kurz": "PV-Anlagen finanzieren ohne Risiko: Mietkauf einfach integrieren, Kunden gewinnen, Investitionshürden senken und Projekte effizient realisieren.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-wie-bieten-solar-fachbetriebe-eine-anlagenfinanzierung-ohne-risiko",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: Wie gelingt die optimale Nutzung von Flachdachflächen?",
   "start": "2027-01-20",
   "ende": "2027-01-20",
@@ -4782,6 +4568,34 @@
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+ },
+ {
+  "titel": "Aufzeichnung: Wie können O&M trotz Fachkräftemangel wachsen?",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-wie-koennen-om-trotz-fachkraeftemangel-wachsen",
+  "veranstalter": "Gentner Events",
+  "kurz": "Effizienter Betrieb trotz Fachkräftemangel: Erfahren Sie im Webinar, wie intelligente Software Wartung und Management von PV-Anlagen automatisiert und optimiert.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-20|events.gentner.de/de/aufzeichnung-wie-koennen-om-trotz-fachkraeftemangel-wachsen",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Aufzeichnungen: Großspeicher als Geschäftsmodell",
@@ -5029,6 +4843,32 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "LOVEDIS Jahresauftakt 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Lokschuppen Marburg, Marburg",
+  "land": "DE",
+  "online": false,
+  "url": "https://www.startbase.de/events/lovedis-jahresauftakt-2027-2027-01-lokschuppen-marburg/",
+  "veranstalter": "",
+  "kurz": "Der LOVEDIS Jahresauftakt 2027 bringt am 20. Januar 2027 Startups, Mittelstand, Industrie und Forschung im Lokschuppen in Marburg zusammen. Im Mittelpunkt der Veranstaltung stehen angewandte Innovation, Wirtschaftstransf",
+  "methode": "json-ld",
+  "quelle_id": "startbase-events",
+  "quelle_name": "Startbase – Start-up-Events Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation",
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-01-20|startbase.de/events/lovedis-jahresauftakt-2027-2027-01-lokschuppen-marburg",
+  "quellen": [
+   "startbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Launch Your Startup with AI Agents: From Idea to First Traction, Fast",
@@ -5452,6 +5292,34 @@
   "entscheidung": ""
  },
  {
+  "titel": "Aufzeichnung: IFH Webinar Reihe - Wärme- und Energiesysteme",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-ifh-webinar-reihe-waerme-und-energiesysteme",
+  "veranstalter": "Gentner Events",
+  "kurz": "Von Holzenergie bis Wärmepumpe: Entdecken Sie, wie moderne Systeme effizient, nachhaltig und zukunftssicher kombiniert werden können. Mit konkreten Praxisbeispielen zeigen wir, wie Sie bestehende Heizungsanlagen optimal ",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Energie & Solar",
+   "Gebäudetechnik",
+   "Material & Kreislauf"
+  ],
+  "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-ifh-webinar-reihe-waerme-und-energiesysteme",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Aufzeichnung: IFH/Intherm Baddesign",
   "start": "2027-01-21",
   "ende": "2027-01-21",
@@ -5474,6 +5342,60 @@
   "zuerst_gesehen": "2026-12-11",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Aufzeichnung, kein Termin"
+ },
+ {
+  "titel": "Aufzeichnung: SHK+E Essen Badgestaltung",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-shke-essen-badgestaltung",
+  "veranstalter": "Gentner Events",
+  "kurz": "Praxisnahe Impulse zur modernen Badgestaltung: Trends, Farben und erfolgreiche Teilbadsanierung im SHK-Handwerk.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Handwerk"
+  ],
+  "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-shke-essen-badgestaltung",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Aufzeichnung: SHK+E Essen Trinkwasserhygiene",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-shke-essen-trinkwasserhygiene",
+  "veranstalter": "Gentner Events",
+  "kurz": "Praxisnahes Wissen zu Trinkwasserhygiene, hydraulischem Abgleich und typischen Installationsfehlern im SHK-Handwerk.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gebäudetechnik",
+   "Handwerk"
+  ],
+  "schluessel": "2027-01-21|events.gentner.de/de/aufzeichnung-shke-essen-trinkwasserhygiene",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Businessplan Basic (EN)",
@@ -5810,6 +5732,31 @@
   "entscheidung": ""
  },
  {
+  "titel": "UnternehmerTUM Incubator Info Session | January 21",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "men Start-up",
+  "land": "",
+  "online": false,
+  "url": "https://www.unternehmertum.de/events/unternehmertum-incubator-info-session-january-21/",
+  "veranstalter": "UnternehmerTUM",
+  "kurz": "Free online Info Session on January 21, 12 pm to 1 pm: learn how the UnternehmerTUM Incubator works, ask your questions and get ready to apply by January 24.",
+  "methode": "json-ld",
+  "quelle_id": "unternehmertum",
+  "quelle_name": "UnternehmerTUM – Events",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-21|unternehmertum.de/events/unternehmertum-incubator-info-session-january-21",
+  "quellen": [
+   "unternehmertum"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Webinar: State of Mobile in Switzerland 2027",
   "start": "2027-01-21",
   "ende": "2027-01-21",
@@ -5907,6 +5854,32 @@
   ],
   "zuerst_gesehen": "2026-12-10",
   "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Digitale Gewalt im Feed: Wie uns Plattformen krank machen und was hilft",
+  "start": "2027-01-22",
+  "ende": "2027-01-22",
+  "ort": "Hochschule Landshut, Raum A0 06/07",
+  "land": "",
+  "online": false,
+  "url": "https://www.haw-landshut.de/veranstaltungen/termin/digitale-gewalt-im-feed-wie-uns-plattformen-krank-machen-und-was-hilft",
+  "veranstalter": "",
+  "kurz": "Diskussion und Lesung am 22. Januar mit Svea Eckert, Till Krause und Eva Wunderer",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "hs-landshut",
+  "quelle_name": "Hochschule Landshut – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-22|haw-landshut.de/veranstaltungen/termin/digitale-gewalt-im-feed-wie-uns-plattformen-krank-machen-und-was-hilft",
+  "quellen": [
+   "hs-landshut"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -6300,32 +6273,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Ort unklar, kein Branchenbezug"
- },
- {
-  "titel": "BWP-Expertenrunde: Wartung von Wärmepumpenanlagen (Grundlagen)",
-  "start": "2027-01-26",
-  "ende": "2027-01-26",
-  "ort": "ZOOM",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "Bundesverband Wärmepumpe (BWP) e.V.",
-  "kurz": "BWP-Expertenrunde: Wartung von Wärmepumpenanlagen | Zweiteilige Reihe für die ServicepraxisWas gehört zur fachgerechten Wartung einer Wärmepumpe? Welche Betriebsdaten helfen, eine Störung einzugrenzen? Und wann ist ein E",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-26|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
  },
  {
   "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
@@ -7710,6 +7657,30 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "Online-Infoabend zum berufsbegleitenden Master Informationstechnologie (M.Eng.)",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "oth-regensburg",
+  "quelle_name": "OTH Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-03|oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-master-informationstechnologie",
+  "quellen": [
+   "oth-regensburg"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
   "titel": "Tiger der TechBase – Winter 2027",
   "start": "2027-02-03",
   "ende": "2027-02-03",
@@ -8362,6 +8333,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Business Creation Life Sciences",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Basel",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/business-creation-life-sciences-%2812%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-life-sciences-%2812%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Businessplan Basic",
   "start": "2027-02-13",
   "ende": "2027-02-13",
@@ -8603,34 +8598,6 @@
   ],
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "for-therm-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "BWP auf der elektrotechnik 2027",
-  "start": "2027-02-15",
-  "ende": "2027-02-18",
-  "ort": "Messe Dortmund",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "",
-  "kurz": "Ob intelligente Gebäudetechnik, Photovoltaik, Energiespeicher, Ladeinfrastruktur oder industrielle Automation: Die elektrotechnik 2027 zeigt aktuelle Entwicklungen und Lösungen für zentrale Herausforderungen der Branche.",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar",
-   "Gebäudetechnik",
-   "Industrie & Fertigung",
-   "Bau & Immobilien"
-  ],
-  "schluessel": "2027-02-15|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-12-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
   "entscheidung": ""
  },
  {
@@ -9538,31 +9505,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "BWP auf der geoTHERM 2027",
-  "start": "2027-02-24",
-  "ende": "2027-02-26",
-  "ort": "Messe Offenburg-Ortenau GmbH",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "",
-  "kurz": "Die GeoTHERM bringt jährlich internationale Fachleute, Unternehmen und Entscheidungsträger aus der Geothermiebranche an einem Ort zusammen – in Offenburg, dem Zentrum für Zukunftsenergie in Europa.Erleben Sie am 25. + 26",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-02-24|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
- },
- {
   "titel": "Neujahrsempfang 2027",
   "start": "2027-02-24",
   "ende": "2027-02-24",
@@ -9638,9 +9580,9 @@
   "titel": "Physical AI - von intelligenter Automation bis zur Robotik von morgen",
   "start": "2027-02-24",
   "ende": "2027-02-24",
-  "ort": "rkshop",
+  "ort": "rkshops",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/physical-ai-von-intelligenter-automation-bis-zur-robotik-von-morgen-1/",
   "veranstalter": "",
   "kurz": "Physical AI für Ihre Produktion. Robotik und intelligente Maschinen im TTZ Nördlingen erleben und eigene Use Cases besprechen.",
@@ -9713,7 +9655,7 @@
   "titel": "Cluster Connect 2027",
   "start": "2027-02-25",
   "ende": "2027-02-25",
-  "ort": "München",
+  "ort": "MaibornWolff GmbH,",
   "land": "",
   "online": false,
   "url": "https://www.bayern-innovativ.de/events-termine/produktion/detail/cluster-connect/",
@@ -10341,6 +10283,79 @@
   "entscheidung": ""
  },
  {
+  "titel": "Green Angels Summit.NRW 2027",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "Deutsches Sport &amp; Olympia Museum, Köln",
+  "land": "DE",
+  "online": false,
+  "url": "https://www.startbase.de/events/green-angels-summit-nrw-2027-2027-03-deutsches-sport-olympia-museum/",
+  "veranstalter": "",
+  "kurz": "Der Green Angels Summit.NRW 2027 bringt am 3. März 2027 Business Angels, Investorinnen und Investoren sowie grüne Startups im Deutschen Sport & Olympia Museum in Köln zusammen. Im Mittelpunkt der Veranstaltung stehen nac",
+  "methode": "json-ld",
+  "quelle_id": "startbase-events",
+  "quelle_name": "Startbase – Start-up-Events Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-03-03|startbase.de/events/green-angels-summit-nrw-2027-2027-03-deutsches-sport-olympia-museum",
+  "quellen": [
+   "startbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "grindtec-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "dgo-termine",
+  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "32. Leipziger Fachseminar",
   "start": "2027-03-04",
   "ende": "2027-03-04",
@@ -10704,6 +10719,32 @@
   "titel": "IPEC 2027 - Advanced Automation & Human-Centric Robotics",
   "start": "2027-03-10",
   "ende": "2027-03-10",
+  "ort": "Institut für Nachhaltigkeit",
+  "land": "",
+  "online": true,
+  "url": "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics/",
+  "veranstalter": "",
+  "kurz": "Von autonomen Systemen bis zur humanoiden Robotik: Die IPEC 2027 beleuchtet am 10. März neue Technologien, industrielle Anwendungen und Geschäftsmöglichkeiten für KMU und Zulieferer. Im Mittelpunkt stehen Praxisbeispiele",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [
+   "Industrie & Fertigung"
+  ],
+  "schluessel": "2027-03-10|bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-09",
+  "erfasst_als": "h2-forum-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "IPEC 2027 - Advanced Automation & Human-Centric Robotics",
+  "start": "2027-03-10",
+  "ende": "2027-03-10",
   "ort": "null",
   "land": "",
   "online": false,
@@ -10747,32 +10788,6 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "h2-forum-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "IPEC 2027 - Advanced Automation & Human-Centric Robotics",
-  "start": "2027-03-10",
-  "ende": "2027-03-10",
-  "ort": "Institut für Nachhaltigkeit",
-  "land": "",
-  "online": true,
-  "url": "https://www.bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics/",
-  "veranstalter": "",
-  "kurz": "Von autonomen Systemen bis zur humanoiden Robotik: Die IPEC 2027 beleuchtet am 10. März neue Technologien, industrielle Anwendungen und Geschäftsmöglichkeiten für KMU und Zulieferer. Im Mittelpunkt stehen Praxisbeispiele",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "bayern-innovativ",
-  "quelle_name": "Bayern Innovativ – Veranstaltungen",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2027-03-10|bayern-innovativ.de/events-termine/innovation-und-kooperation-in-europa/detail/ipec-2027-advanced-automation-human-centric-robotics",
-  "quellen": [
-   "bayern-innovativ"
-  ],
-  "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "h2-forum-2027",
   "entscheidung": ""
  },
@@ -11486,32 +11501,6 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikumsmesse"
- },
- {
-  "titel": "ISH 2027",
-  "start": "2027-03-14",
-  "ende": "2027-03-19",
-  "ort": "Messe Frankfurt",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "ISH",
-  "kurz": "Die Weltleitmesse für Wasser, Wärme, Luft lädt vom 15. bis 19. März 2027 nach Frankfurt am Main ein.Die ISH steht für modernes Baddesign, nachhaltige Heizungs- und Klimatechnik sowie intelligentes Wohnen. Die Weltleitmes",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-03-14|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
  },
  {
   "titel": "Internationale Handwerksmesse (IHM)",
@@ -13837,6 +13826,30 @@
   "entscheidung": "aufgenommen: zvo-seminar-grundlagen-der-galvano-und-oberflaechentechnik-2027"
  },
  {
+  "titel": "5. Fachtagung Chip-Entwicklung - Resilience made in Europe",
+  "start": "2027-04-14",
+  "ende": "2027-04-14",
+  "ort": "Erlangen",
+  "land": "",
+  "online": false,
+  "url": "https://www.bayern-innovativ.de/events-termine/digitalisierung/detail/5-fachtagung-chip-entwicklung-resilience-made-in-europe/",
+  "veranstalter": "",
+  "kurz": "Das Bayerische Chip-Design-Center (BCDC) lädt herzlich ein zur 5. Fachtagung Chip-Entwicklung in Kooperation mit der Bavarian Chips Alliance.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "bayern-innovativ",
+  "quelle_name": "Bayern Innovativ – Veranstaltungen",
+  "region_hinweis": "Bayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-14|bayern-innovativ.de/events-termine/digitalisierung/detail/5-fachtagung-chip-entwicklung-resilience-made-in-europe",
+  "quellen": [
+   "bayern-innovativ"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Farm Shop & Deli Show 2027 - Day 3",
   "start": "2027-04-14",
   "ende": "2027-04-14",
@@ -14126,54 +14139,6 @@
   "entscheidung": "aufgenommen: online-seminar-zur-vdi-4645-pe-2027"
  },
  {
-  "titel": "Seminar: Vom Firmenaufbau zu den Planzahlen",
-  "start": "2027-04-20",
-  "ende": "2027-04-20",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/4/2027/seminar-von-der-idee-zum-produkt-1-2",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-20|techbase.de/news-termine/events-termine/detail/20/4/2027/seminar-von-der-idee-zum-produkt-1-2",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-05",
-  "erfasst_als": "seminar-vom-firmenaufbau-zu-den-planzahlen-2027",
-  "entscheidung": "aufgenommen: seminar-vom-firmenaufbau-zu-den-planzahlen-2027"
- },
- {
-  "titel": "Seminar: Vom Firmenaufbau zu den Planzahlen",
-  "start": "2027-04-20",
-  "ende": "2027-04-20",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/4/2027/seminar-von-der-idee-zum-produkt-1-2",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "dgo-termine",
-  "quelle_name": "Digitale Gründerinitiative Oberpfalz – Termine",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-20|digitale-oberpfalz.de/news-events/termine/detail/20/4/2027/seminar-von-der-idee-zum-produkt-1-2",
-  "quellen": [
-   "dgo-termine"
-  ],
-  "zuerst_gesehen": "2026-11-22",
-  "erfasst_als": "seminar-vom-firmenaufbau-zu-den-planzahlen-2027",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
   "titel": "Urban Steel Expo",
   "start": "2027-04-20",
   "ende": "2027-04-23",
@@ -14268,32 +14233,6 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "eu-energy-summit-2027-brussels-2027",
   "entscheidung": "aufgenommen: eu-energy-summit-2027-brussels-2027"
- },
- {
-  "titel": "Fachforum Handwerk, Beratung und Planung",
-  "start": "2027-04-21",
-  "ende": "2027-04-22",
-  "ort": "Hannover",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "Bundesverband Wärmepumpe (BWP) e.V.",
-  "kurz": "Nach dem erfolgreichen Auftakt in Frankfurt geht das Fachforum Handwerk, Beratung und Planung in die zweite Runde. Am 22. April 2027 bringt der Bundesverband Wärmepumpe gemeinsam mit dem GIH Bundesverband erneut Fachhand",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Handwerk"
-  ],
-  "schluessel": "2027-04-21|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": "aufgenommen: fachforum-handwerk-beratung-und-planung-2027"
  },
  {
   "titel": "Making Pharma, Moving Pharma & Making Nutra - Day 2",
@@ -14635,31 +14574,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Symposium Zukunft Wärme 2027",
-  "start": "2027-04-26",
-  "ende": "2027-04-29",
-  "ort": "Lokschuppen Marburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "Conexio-PSE GmbH",
-  "kurz": "BWP-Mitglieder profitieren bei Buchung bis zum 15.12.2027 von einem 10%-Rabattcode: 3093_BWP_10 Fast 50 Prozent des gesamten deutschen Endenergieverbrauchs entfallen auf Wärme. Die Wärmewende steht daher im Mittelpunkt e",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-04-26|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
- },
- {
   "titel": "National Cyber Security Show - Day 1",
   "start": "2027-04-27",
   "ende": "2027-04-27",
@@ -14683,29 +14597,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "The Facilities Event 2027 - Day 1",
-  "start": "2027-04-27",
-  "ende": "2027-04-27",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-facilities-event/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-27|thenec.co.uk/events/the-facilities-event",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": "changenow-2027",
-  "entscheidung": ""
  },
  {
   "titel": "The Fire Safety Event Europe - Day 1",
@@ -14769,29 +14660,6 @@
   "region_hinweis": "Europa",
   "branchen_vorschlag": [],
   "schluessel": "2027-04-27|thenec.co.uk/events/the-security-event-europe",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "The Workplace Event - Day 1",
-  "start": "2027-04-27",
-  "ende": "2027-04-27",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-workplace-event-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-27|thenec.co.uk/events/the-workplace-event-2027",
   "quellen": [
    "messe-nec"
   ],
@@ -14899,29 +14767,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "The Facilities Event 2027 - Day 2",
-  "start": "2027-04-28",
-  "ende": "2027-04-28",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-facilities-event/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-28|thenec.co.uk/events/the-facilities-event",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": "changenow-2027",
-  "entscheidung": ""
- },
- {
   "titel": "The Fire Safety Event Europe - Day 2",
   "start": "2027-04-28",
   "ende": "2027-04-28",
@@ -14983,29 +14828,6 @@
   "region_hinweis": "Europa",
   "branchen_vorschlag": [],
   "schluessel": "2027-04-28|thenec.co.uk/events/the-security-event-europe",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "The Workplace Event - Day 2",
-  "start": "2027-04-28",
-  "ende": "2027-04-28",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-workplace-event-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-28|thenec.co.uk/events/the-workplace-event-2027",
   "quellen": [
    "messe-nec"
   ],
@@ -15115,29 +14937,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "The Facilities Event 2027 - Day 3",
-  "start": "2027-04-29",
-  "ende": "2027-04-29",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-facilities-event/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-29|thenec.co.uk/events/the-facilities-event",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": "changenow-2027",
-  "entscheidung": ""
- },
- {
   "titel": "The Fire Safety Event Europe - Day 3",
   "start": "2027-04-29",
   "ende": "2027-04-29",
@@ -15207,29 +15006,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "The Workplace Event - Day 3",
-  "start": "2027-04-29",
-  "ende": "2027-04-29",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-workplace-event-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-04-29|thenec.co.uk/events/the-workplace-event-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "Matchmaking platform for Driving Urban Transitions (DUT) Call 2026",
   "start": "2027-04-30",
   "ende": "2027-04-30",
@@ -15278,31 +15054,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Berliner Energietage 2027",
-  "start": "2027-05-02",
-  "ende": "2027-05-05",
-  "ort": "ONLINE",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "",
-  "kurz": "Die Berliner Energietage sind die führende Fachkonferenz zur Energiewende im deutschsprachigen Raum. Jährlich kommen Expertinnen und Experten aus Politik, Wirtschaft, Wissenschaft und Praxis zusammen, um aktuelle Entwick",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-05-02|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": "schon erfasst: berliner-energietage-2027"
  },
  {
   "titel": "Arena Ung Företagsamhet 2027",
@@ -15652,75 +15403,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "FIT Show 2027 - Day 1",
-  "start": "2027-05-18",
-  "ende": "2027-05-18",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/fit-show/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-05-18|thenec.co.uk/events/fit-show",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "construmat-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "FIT Show 2027 - Day 2",
-  "start": "2027-05-19",
-  "ende": "2027-05-19",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/fit-show/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-05-19|thenec.co.uk/events/fit-show",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "construmat-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "FIT Show 2027 - Day 3",
-  "start": "2027-05-20",
-  "ende": "2027-05-20",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/fit-show/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-05-20|thenec.co.uk/events/fit-show",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "construmat-2027",
-  "entscheidung": ""
- },
- {
   "titel": "The Principal Dev – Masterclass for Tech Leads",
   "start": "2027-05-20",
   "ende": "2027-05-21",
@@ -15824,52 +15506,6 @@
   "entscheidung": "aufgenommen: solarplaza-summit-poland-2027"
  },
  {
-  "titel": "Utility Week Live 2027 - Day 1",
-  "start": "2027-05-25",
-  "ende": "2027-05-25",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/utility-week-live/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-05-25|thenec.co.uk/events/utility-week-live",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "eltec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Utility Week Live 2027 - Day 2",
-  "start": "2027-05-26",
-  "ende": "2027-05-26",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/utility-week-live/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-05-26|thenec.co.uk/events/utility-week-live",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "utility-week-live-2027",
-  "entscheidung": "aufgenommen: utility-week-live-2027"
- },
- {
   "titel": "CYBERSEC EUROPE - Brussels Expo",
   "start": "2027-05-27",
   "ende": "2027-05-27",
@@ -15894,31 +15530,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Berliner Energietage 2027",
-  "start": "2027-05-30",
-  "ende": "2027-06-02",
-  "ort": "Berlin",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "",
-  "kurz": "Die Berliner Energietage sind die führende Fachkonferenz zur Energiewende im deutschsprachigen Raum. Jährlich kommen Expertinnen und Experten aus Politik, Wirtschaft, Wissenschaft und Praxis zusammen, um aktuelle Entwick",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-05-30|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": "schon erfasst: berliner-energietage-2027"
  },
  {
   "titel": "Werkstattmesse",
@@ -16074,29 +15685,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "Automechanika Birmingham - Day 1",
-  "start": "2027-06-08",
-  "ende": "2027-06-08",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/automechanika-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-08|thenec.co.uk/events/automechanika-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "Intersolar Europe 2027",
   "start": "2027-06-08",
   "ende": "2027-06-08",
@@ -16123,29 +15711,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Automechanika Birmingham - Day 2",
-  "start": "2027-06-09",
-  "ende": "2027-06-09",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/automechanika-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-09|thenec.co.uk/events/automechanika-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "CIRCULAR REPUBLIC FESTIVAL 2027",
   "start": "2027-06-09",
   "ende": "2027-06-09",
@@ -16170,54 +15735,6 @@
   "zuerst_gesehen": "2026-11-20",
   "erfasst_als": "circular-republic-festival-2027",
   "entscheidung": "aufgenommen: circular-republic-festival-2027"
- },
- {
-  "titel": "Smart Manufacturing Week 2027 - Day 1",
-  "start": "2027-06-09",
-  "ende": "2027-06-09",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/smart-manufacturing-week/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2027-06-09|thenec.co.uk/events/smart-manufacturing-week",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "london-tech-week-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Automechanika Birmingham - Day 3",
-  "start": "2027-06-10",
-  "ende": "2027-06-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/automechanika-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-10|thenec.co.uk/events/automechanika-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
   "titel": "CMS Asia 2027",
@@ -16267,29 +15784,6 @@
   "entscheidung": "aufgenommen: forum-unternehmertum-2027"
  },
  {
-  "titel": "Ideal Home Show Birmingham - Day 1",
-  "start": "2027-06-10",
-  "ende": "2027-06-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-10|thenec.co.uk/events/ideal-home-show-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "M-net Firmenlauf 2027",
   "start": "2027-06-10",
   "ende": "2027-06-10",
@@ -16312,31 +15806,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Smart Manufacturing Week 2027 - Day 2",
-  "start": "2027-06-10",
-  "ende": "2027-06-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/smart-manufacturing-week/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2027-06-10|thenec.co.uk/events/smart-manufacturing-week",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "london-tech-week-2027",
-  "entscheidung": ""
  },
  {
   "titel": "The Founder Bootcamp",
@@ -16364,29 +15833,6 @@
   "entscheidung": "aufgenommen: the-founder-bootcamp-2027"
  },
  {
-  "titel": "Ideal Home Show Birmingham - Day 2",
-  "start": "2027-06-11",
-  "ende": "2027-06-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-11|thenec.co.uk/events/ideal-home-show-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "EULAR 2027",
   "start": "2027-06-12",
   "ende": "2027-06-12",
@@ -16408,52 +15854,6 @@
   ],
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "circular-republic-festival-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Ideal Home Show Birmingham - Day 3",
-  "start": "2027-06-12",
-  "ende": "2027-06-12",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-12|thenec.co.uk/events/ideal-home-show-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Ideal Home Show Birmingham - Day 4",
-  "start": "2027-06-13",
-  "ende": "2027-06-13",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/ideal-home-show-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-13|thenec.co.uk/events/ideal-home-show-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
   "entscheidung": ""
  },
  {
@@ -16531,55 +15931,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Businessplan Wettbewerb 2027 | Phase 3: Q&A-Session",
-  "start": "2027-06-15",
-  "ende": "2027-06-15",
-  "ort": "eu01web.zoom.us/meeting/register/IqQ9iwqJSsWxGoWnCjXNyQ",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-06-15|baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "achema-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "The Big Bang Fair 2027 - Day 1",
-  "start": "2027-06-15",
-  "ende": "2027-06-15",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-15|thenec.co.uk/events/the-big-bang-fair",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "achema-2027",
-  "entscheidung": ""
- },
- {
   "titel": "DIKITALE",
   "start": "2027-06-16",
   "ende": "2027-06-17",
@@ -16603,52 +15954,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "valve-world-expo-2026",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "The Big Bang Fair 2027 - Day 2",
-  "start": "2027-06-16",
-  "ende": "2027-06-16",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-16|thenec.co.uk/events/the-big-bang-fair",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "achema-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "The Big Bang Fair 2027 - Day 3",
-  "start": "2027-06-17",
-  "ende": "2027-06-17",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-big-bang-fair/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-17|thenec.co.uk/events/the-big-bang-fair",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "achema-2027",
-  "entscheidung": ""
  },
  {
   "titel": "Deutsche Gesellschaft für Senologie e.V.",
@@ -16750,100 +16055,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "InstallerSHOW 2027 - Day 1",
-  "start": "2027-06-22",
-  "ende": "2027-06-22",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/installershow-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-22|thenec.co.uk/events/installershow-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Painting & Decorating Show 2027 - Day 1",
-  "start": "2027-06-22",
-  "ende": "2027-06-22",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/painting-decorating-show-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Metall & Oberflächen"
-  ],
-  "schluessel": "2027-06-22|thenec.co.uk/events/painting-decorating-show-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "PlantWorx 2027 - Day 1",
-  "start": "2027-06-22",
-  "ende": "2027-06-22",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/plantworx-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-22|thenec.co.uk/events/plantworx-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Professional Woodworking Expo 2027 - Day 1",
-  "start": "2027-06-22",
-  "ende": "2027-06-22",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/professional-woodworking-expo-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-22|thenec.co.uk/events/professional-woodworking-expo-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-21",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
   "titel": "World of QUANTUM 2027",
   "start": "2027-06-22",
   "ende": "2027-06-22",
@@ -16894,100 +16105,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "InstallerSHOW 2027 - Day 2",
-  "start": "2027-06-23",
-  "ende": "2027-06-23",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/installershow-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-23|thenec.co.uk/events/installershow-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Painting & Decorating Show 2027 - Day 2",
-  "start": "2027-06-23",
-  "ende": "2027-06-23",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/painting-decorating-show-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Metall & Oberflächen"
-  ],
-  "schluessel": "2027-06-23|thenec.co.uk/events/painting-decorating-show-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "PlantWorx 2027 - Day 2",
-  "start": "2027-06-23",
-  "ende": "2027-06-23",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/plantworx-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-23|thenec.co.uk/events/plantworx-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Professional Woodworking Expo 2027 - Day 2",
-  "start": "2027-06-23",
-  "ende": "2027-06-23",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/professional-woodworking-expo-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-23|thenec.co.uk/events/professional-woodworking-expo-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-21",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
   "titel": "FIEC Conference & General Assembly 2027",
   "start": "2027-06-24",
   "ende": "2027-06-24",
@@ -17034,100 +16151,6 @@
    "messe-berlin"
   ],
   "zuerst_gesehen": "2026-11-14",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "InstallerSHOW 2027 - Day 3",
-  "start": "2027-06-24",
-  "ende": "2027-06-24",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/installershow-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-24|thenec.co.uk/events/installershow-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Painting & Decorating Show 2027 - Day 3",
-  "start": "2027-06-24",
-  "ende": "2027-06-24",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/painting-decorating-show-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [
-   "Metall & Oberflächen"
-  ],
-  "schluessel": "2027-06-24|thenec.co.uk/events/painting-decorating-show-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "PlantWorx 2027 - Day 3",
-  "start": "2027-06-24",
-  "ende": "2027-06-24",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/plantworx-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-24|thenec.co.uk/events/plantworx-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "metec-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Professional Woodworking Expo 2027 - Day 3",
-  "start": "2027-06-24",
-  "ende": "2027-06-24",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/professional-woodworking-expo-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-06-24|thenec.co.uk/events/professional-woodworking-expo-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-21",
   "erfasst_als": "metec-2027",
   "entscheidung": ""
  },
@@ -17205,32 +16228,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Deutscher Großwärmepumpen-Kongress 2027",
-  "start": "2027-06-28",
-  "ende": "2027-06-30",
-  "ort": "Turbinenhalle Düsseldorf",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "BWP Marketing &amp; Service GmbH",
-  "kurz": "Der Deutsche Großwärmepumpen-Kongress 2027 bringt am 30. Juni 2027 in Düsseldorf zentrale Akteure der Wärmewende zusammen. Im Fokus stehen praxisnahe Lösungen und strategische Ansätze für den erfolgreichen Einsatz von Gr",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Energie & Solar"
-  ],
-  "schluessel": "2027-06-28|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": "aufgenommen: deutscher-grosswaermepumpen-kongress-2027"
  },
  {
   "titel": "Samhällsbyggararenan 2026",
@@ -17536,167 +16533,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Invictus Games Birmingham 2027 - Day 1",
-  "start": "2027-07-10",
-  "ende": "2027-07-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-10|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 2",
-  "start": "2027-07-11",
-  "ende": "2027-07-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-11|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 3",
-  "start": "2027-07-12",
-  "ende": "2027-07-12",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-12|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 4",
-  "start": "2027-07-13",
-  "ende": "2027-07-13",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-13|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 5",
-  "start": "2027-07-14",
-  "ende": "2027-07-14",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-14|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 6",
-  "start": "2027-07-15",
-  "ende": "2027-07-15",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-15|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 7",
-  "start": "2027-07-16",
-  "ende": "2027-07-16",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-16|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "WeAreDevelopers",
   "start": "2027-07-16",
   "ende": "2027-07-16",
@@ -17719,29 +16555,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "wearedevelopers-world-congress-2027",
   "entscheidung": "aufgenommen: wearedevelopers-world-congress-2027"
- },
- {
-  "titel": "Invictus Games Birmingham 2027 - Day 8",
-  "start": "2027-07-17",
-  "ende": "2027-07-17",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/invictus-games-birmingham-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-17|thenec.co.uk/events/invictus-games-birmingham-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
   "titel": "Wie nutze ich KI, um schneller auf bessere Ideen zu kommen?",
@@ -18359,29 +17172,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "The Pharmacy Show - Day 1",
-  "start": "2027-10-10",
-  "ende": "2027-10-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-pharmacy-show/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-10-10|thenec.co.uk/events/the-pharmacy-show",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
   "titel": "31. Fakuma",
   "start": "2027-10-11",
   "ende": "2027-10-15",
@@ -18403,29 +17193,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "31-fakuma-2027",
   "entscheidung": "aufgenommen: 31-fakuma-2027"
- },
- {
-  "titel": "The Pharmacy Show - Day 2",
-  "start": "2027-10-11",
-  "ende": "2027-10-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/the-pharmacy-show/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-10-11|thenec.co.uk/events/the-pharmacy-show",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
   "titel": "Boot Camping Fahrrad 2027",
@@ -18593,32 +17360,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "European Heat Pump Summit 2027",
-  "start": "2027-10-25",
-  "ende": "2027-10-26",
-  "ort": "Messe Nürnberg",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "Messe Nürnberg",
-  "kurz": "Der European Heat Pump Summit ist der Treffpunkt für Experten der internationalen Wärmepumpenbranche, auf dem sich renommierte Referenten und internationale Entscheidungsträger aus Industrie, Gewerbe und Wissenschaft aus",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Industrie & Fertigung"
-  ],
-  "schluessel": "2027-10-25|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-11-05",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
  },
  {
   "titel": "11. Schweisstec",
@@ -19150,31 +17891,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "25. FORUM Wärmepumpe",
-  "start": "2027-11-22",
-  "ende": "2027-11-24",
-  "ort": "Steigenberger am Kanzleramt",
-  "land": "",
-  "online": false,
-  "url": "https://www.waermepumpe.de/verband/veranstaltungen/",
-  "veranstalter": "BWP Marketing &amp; Service GmbH",
-  "kurz": "Seit vielen Jahren bringt das FORUM Wärmepumpe Fachleute aus Politik, Wirtschaft, Wissenschaft und Praxis zusammen, um über die Zukunft der Wärmeversorgung zu diskutieren. In seiner 25. Ausgabe knüpft der Kongress an die",
-  "methode": "json-ld",
-  "quelle_id": "bwp",
-  "quelle_name": "Bundesverband Wärmepumpe – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik"
-  ],
-  "schluessel": "2027-11-22|waermepumpe.de/verband/veranstaltungen",
-  "quellen": [
-   "bwp"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": "bwp-schulung-einfuehrung-zur-nutzung-von-waermepumpen-in-lie-2026",
-  "entscheidung": ""
- },
- {
   "titel": "Gymnasiemässan 2027",
   "start": "2027-11-23",
   "ende": "2027-11-25",
@@ -19345,52 +18061,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Halal Expo UK - Day 1",
-  "start": "2027-12-10",
-  "ende": "2027-12-10",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/halal-expo-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-12-10|thenec.co.uk/events/halal-expo-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Halal Expo UK - Day 2",
-  "start": "2027-12-11",
-  "ende": "2027-12-11",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/halal-expo-2027/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-12-11|thenec.co.uk/events/halal-expo-2027",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
   "titel": "ROCK OUT FESTIVAL 2027",

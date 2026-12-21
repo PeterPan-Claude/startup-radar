@@ -1,9 +1,21 @@
 {
+ "011h": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "011h.svg",
+  "quelle": "https://011h.com/assets/img/favicon.svg"
+ },
  "1komma5": {
   "abgerufen": "2026-10-28",
   "art": "icon",
   "datei": "1komma5.png",
   "quelle": "https://1komma5.com/og/apple-icon.png"
+ },
+ "3d-bautec": {
+  "abgerufen": "2026-12-21",
+  "art": "logo",
+  "datei": "3d-bautec.png",
+  "quelle": "https://www.3d-bautec.com/img/logo.png"
  },
  "abnoba": {
   "abgerufen": "2026-11-04",
@@ -41,6 +53,12 @@
   "datei": "airteam.png",
   "quelle": "https://cdn.prod.website-files.com/67bf192ca3044b5d160197d9/67bf328bed15cd6f101625f3_Webclip.jpg"
  },
+ "aithon-robotics": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "aithon-robotics.png",
+  "quelle": "https://aithon-robotics.ch/wp-content/uploads/2025/10/cropped-Favicon_round-180x180.png"
+ },
  "arctis-ai": {
   "abgerufen": "2026-11-04",
   "art": "icon",
@@ -64,6 +82,12 @@
   "art": "logo",
   "datei": "baugpt.png",
   "quelle": "https://baugpt.com/_next/static/media/BauGPT_logo_dark.470373d3.webp"
+ },
+ "birdsview": {
+  "abgerufen": "2026-12-21",
+  "art": "logo",
+  "datei": "birdsview.png",
+  "quelle": "https://birdsview.ai/__l5e/assets-v1/3b0dde48-5e58-4002-a57d-c7357352cff0/logo-dark.png"
  },
  "brixl": {
   "abgerufen": "2026-11-04",
@@ -197,6 +221,24 @@
   "datei": "feld-energy.png",
   "quelle": "https://a.storyblok.com/f/292324/742x616/28efc341ea/dr-adrian-renner.webp/m/750x0"
  },
+ "fenx": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "fenx.png",
+  "quelle": "https://cdn.prod.website-files.com/659d1dd6255a560ca995870c/659d1dd6255a560ca995885f_favicon.png"
+ },
+ "fernride": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "fernride.png",
+  "quelle": "https://cdn.prod.website-files.com/5fa51840490fb91334d17311/6281fc2b7980b64d5699c0f1_webclip.jpg"
+ },
+ "fiber-elements": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "fiber-elements.png",
+  "quelle": "https://fiber-elements.com/apple-touch-icon.png"
+ },
  "flinq": {
   "abgerufen": "2026-11-04",
   "art": "icon",
@@ -281,6 +323,12 @@
   "datei": "hyperion-robotics.png",
   "quelle": "https://www.hyperionrobotics.com/wp-content/uploads/2025/02/cropped-logomark_website-180x180.png"
  },
+ "impact-build": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "impact-build.png",
+  "quelle": "https://cdn.prod.website-files.com/69a86f756af04eaa3d4b153d/69bbb82070df24a7dfb4bb68_IB_logo-256x256.jpg"
+ },
  "intergrid": {
   "abgerufen": "2026-11-23",
   "art": "icon",
@@ -317,6 +365,12 @@
   "datei": "maddox-ai.png",
   "quelle": "https://www.google.com/s2/favicons?domain=www.maddox.ai&sz=128"
  },
+ "make-a-bim": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "make-a-bim.svg",
+  "quelle": "https://www.makeabim.com/logo.svg"
+ },
  "marvel-fusion": {
   "abgerufen": "2026-11-04",
   "art": "icon",
@@ -328,6 +382,12 @@
   "art": "icon",
   "datei": "monco-ai.png",
   "quelle": "https://monco.ai/icon.png?icon.109el._8v.tuq.png?dpl=dpl_8cAQn2uqc6Ddgi7kfZYD8fPfTEn7"
+ },
+ "myceen": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "myceen.png",
+  "quelle": "https://myceen.com/apple-touch-icon.png"
  },
  "mycistern": {
   "abgerufen": "2026-10-28",
@@ -346,6 +406,18 @@
   "art": "logo",
   "datei": "nanolope.svg",
   "quelle": "https://static.tildacdn.net/tild3934-3066-4162-b435-363466623135/Nanolope-logo-colour.svg"
+ },
+ "natstruct": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "natstruct.png",
+  "quelle": "https://www.natstruct.de/wp-content/uploads/2025/01/cropped-NatStruct-Favicon-180x180.webp"
+ },
+ "navlive": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "navlive.png",
+  "quelle": "https://navlive.ai/wp-content/themes/navlive/images/favicon/apple-touch-icon.png"
  },
  "navvis": {
   "abgerufen": "2026-11-04",
@@ -550,6 +622,12 @@
   "art": "icon",
   "datei": "visioplan.svg",
   "quelle": "https://visioplan.io/favicon.svg"
+ },
+ "voliro": {
+  "abgerufen": "2026-12-21",
+  "art": "icon",
+  "datei": "voliro.png",
+  "quelle": "https://cdn.voliro.com/wp-content/themes/voliro_theme/assets/favicon/apple-touch-icon.png"
  },
  "voltfang": {
   "abgerufen": "2026-11-04",

@@ -7,6 +7,21 @@
  ],
  "orte": [
   [
+   "Congress Centrum Pforzheim",
+   48.8919,
+   8.7036
+  ],
+  [
+   "Eschenbach i.d.OPf.",
+   49.755,
+   11.8317
+  ],
+  [
+   "Halle Münsterland",
+   51.9497,
+   7.639
+  ],
+  [
    "Betzingen",
    48.4867,
    9.1756
@@ -875,6 +890,11 @@
    "Oberkirch",
    48.5313,
    8.0786
+  ],
+  [
+   "Ortenburg",
+   48.5464,
+   13.2264
   ]
  ],
  "regionen": [

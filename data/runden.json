@@ -1,5 +1,55 @@
 [
  {
+  "id": "solar-materials-series-b-2026",
+  "datum": "2026-12-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Series B",
+  "unternehmen": "SOLAR MATERIALS",
+  "startup_id": "solar-materials",
+  "sitz": "Magdeburg",
+  "land": "DE",
+  "thema": "Recycling von Solarmodulen",
+  "betrag": "25 Mio. €",
+  "betrag_mio_eur": 25,
+  "lead": [
+   "Crédit Mutuel Impact (Fonds Révolution Environnementale et Solidaire)",
+   "EIC Fund"
+  ],
+  "investoren": [
+   "Crédit Mutuel Impact (Fonds Révolution Environnementale et Solidaire)",
+   "EIC Fund",
+   "NOVA by Saint-Gobain",
+   "bmp Ventures (IBG-Fonds)",
+   "First Imagine!"
+  ],
+  "kurz": "Zweites Closing der Series B; Ausbau der Recyclingkapazität in Magdeburg und Vorbereitung eines zweiten europäischen Standorts.",
+  "quelle": "https://www.bmp.com/2026/12/17/solar-materials-series-b/",
+  "geprueft": "2026-12-21"
+ },
+ {
+  "id": "beo-series-a-2026",
+  "datum": "2026-12-16",
+  "art": "Finanzierungsrunde",
+  "runde": "Series A",
+  "unternehmen": "BEO (ehemals Co-Power)",
+  "startup_id": "beo",
+  "sitz": "München",
+  "land": "DE",
+  "thema": "Batteriespeicher für Industriebetriebe",
+  "betrag": "44 Mio. €",
+  "betrag_mio_eur": 44,
+  "lead": [
+   "QED Investors"
+  ],
+  "investoren": [
+   "QED Investors",
+   "Cherry Ventures"
+  ],
+  "kurz": "Series A für Batteriespeicher als Dienstleistung in Fabriken.",
+  "quelle": "https://www.cleanthinking.de/beo-batteriespeicher-industrie/",
+  "geprueft": "2026-12-21"
+ },
+ {
   "id": "now-vision-preseed-2026",
   "datum": "2026-12-02",
   "art": "Finanzierungsrunde",

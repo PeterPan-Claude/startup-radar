@@ -154,8 +154,14 @@
    "art": "events",
    "region": "Ostbayern",
    "typ": "Cluster",
-   "url": "https://www.sensorik-bayern.de/seminare",
-   "folge": "/seminare?/[a-z0-9-]{6,}"
+   "url": "https://www.sensorik-bayern.de/aktuelles",
+   "folge": "/seminare?/[a-z0-9-]{6,}",
+   "weitere_urls": [
+    "https://www.sensorik-bayern.de/seminare"
+   ],
+   "modus": "zeilen",
+   "kontext": 1,
+   "notiz": "Seit 12/2026 Terminliste auf /aktuelles (Seminarseite lieferte kaum Termine); Datumszeilen"
   },
   {
    "id": "energieagentur-regensburg",
@@ -382,7 +388,7 @@
    "typ": "Plattform",
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender",
    "folge": "/veranstaltung/",
-   "rendern": true
+   "notiz": "12/2026: Browser-Abruf lief in Zeitüberschreitung, Seite ist auch ohne JavaScript lesbar – rendern entfernt"
   },
   {
    "id": "startupverband",
@@ -2113,7 +2119,9 @@
     "https://aiina-robotics.com/en",
     "https://planlabs.com/",
     "https://www.mosaico.dev",
-    "https://www.gradyent.ai/"
+    "https://www.gradyent.ai/",
+    "https://drillteksys.com/",
+    "https://www.cm-id.eu/en"
    ],
    "notiz": "Europa-Erweiterung: Websites aus Ranglisten; Sitz wird aus dem Impressum gelesen, vor Aufnahme prüfen, ob Website und Start-up zusammenpassen"
   },

@@ -217,6 +217,20 @@
    "website": "https://www.gradyent.ai/de",
    "name": "Modernisieren Sie Ihr Wärmesystem mit unserem leistungsstarken Digitalen Zwilling",
    "kurz": "Mit uns können Sie Ihr Wärmesystem optimieren, dekarbonisieren und transformieren. Wir unterstützen Sie dabei, die Herausforderungen des Klimawandels zu bewältigen."
+  },
+  {
+   "website": "https://drillteksys.com/",
+   "name": "Drillteksys.com",
+   "kurz": ""
+  },
+  {
+   "website": "https://www.cm-id.eu/en",
+   "name": "",
+   "kurz": "",
+   "impressum": "https://www.cm-id.eu/en/imprint",
+   "sitz": "Zurich",
+   "plz": "8004",
+   "land": "CH"
   }
  ]
 }

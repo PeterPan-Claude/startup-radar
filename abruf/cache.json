@@ -3072,9 +3072,8 @@
   "v": 2
  },
  "https://www.sensorik-bayern.de/fileadmin/Bilder/Seminare/Seminarreihen/Flyer_Co-Creation_April_Mai_2026.pdf": {
-  "geholt": "2026-12-18",
-  "events": [],
-  "v": 2
+  "geholt": "2026-12-21",
+  "zeilen": []
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2026-11-04&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=bowling-billiard-mit-den-study-mates&cHash=334fe92199fd314b63cf72ed0ec4f635": {
   "geholt": "2026-11-04",
@@ -69891,5 +69890,25 @@
   "geholt": "2026-12-21",
   "events": [],
   "v": 2
+ },
+ "firma:https://drillteksys.com/": {
+  "geholt": "2026-12-21",
+  "profil": {
+   "website": "https://drillteksys.com/",
+   "name": "Drillteksys.com",
+   "kurz": ""
+  }
+ },
+ "firma:https://www.cm-id.eu/en": {
+  "geholt": "2026-12-21",
+  "profil": {
+   "website": "https://www.cm-id.eu/en",
+   "name": "",
+   "kurz": "",
+   "impressum": "https://www.cm-id.eu/en/imprint",
+   "sitz": "Zurich",
+   "plz": "8004",
+   "land": "CH"
+  }
  }
 }

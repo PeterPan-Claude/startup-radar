@@ -1,9 +1,9 @@
 {
- "abgerufen": "2026-12-21 04:43 UTC",
+ "abgerufen": "2026-12-21 05:54 UTC",
  "quellen_gesamt": 161,
- "quellen_ok": 147,
+ "quellen_ok": 148,
  "kandidaten": 725,
- "neu": 133,
+ "neu": 1,
  "quellen": [
   {
    "id": "auma-bau",
@@ -698,9 +698,9 @@
    "methoden": [
     "firmenprofile"
    ],
-   "anzahl": 33,
+   "anzahl": 35,
    "fehler": "",
-   "sekunden": 0.0,
+   "sekunden": 4.8,
    "zuletzt_ok": "2026-12-21"
   },
   {
@@ -1843,16 +1843,15 @@
    "id": "sensorik-cluster",
    "name": "Strategische Partnerschaft Sensorik – Veranstaltungen",
    "art": "events",
-   "url": "https://www.sensorik-bayern.de/seminare",
+   "url": "https://www.sensorik-bayern.de/aktuelles",
    "ok": true,
    "methoden": [
-    "detailseiten:1",
     "datumszeilen"
    ],
    "anzahl": 0,
    "fehler": "",
-   "zeilen": 1,
-   "sekunden": 2.2,
+   "zeilen": 21,
+   "sekunden": 6.0,
    "zuletzt_ok": "2026-12-21"
   },
   {
@@ -1964,12 +1963,12 @@
    "name": "Start-up BW – Veranstaltungen",
    "art": "events",
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender",
-   "ok": false,
+   "ok": true,
    "methoden": [],
    "anzahl": 0,
-   "fehler": "RuntimeError: Browser: navigating to \"https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender\", waiting until \"domcontentloaded\"",
-   "sekunden": 46.7,
-   "zuletzt_ok": "2026-12-19"
+   "fehler": "",
+   "sekunden": 2.4,
+   "zuletzt_ok": "2026-12-21"
   },
   {
    "id": "startupticker",

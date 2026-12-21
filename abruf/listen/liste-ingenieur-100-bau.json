@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-20",
+ "abgerufen": "2026-12-21",
  "koepfe": [
   "Top Beiträge",
+  "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
+  "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
   "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
   "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
   "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
-  "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
-  "Jeder Dritte will 2027 den Job wechseln, doch die Suche wird immer schwerer",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
+  "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
   "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
   "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
-  "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
-  "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -56,6 +56,26 @@
   {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
+   "extern": false
+  },
+  {
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
+   "extern": false
+  },
+  {
+   "text": "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
+   "url": "https://www.ingenieur.de/windkraft-das-sind-die-groessten-windradhersteller-der-welt-cafa0418-542f-4716-890a-5b4fa8148ffa/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
+   "url": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
    "extern": false
   },
   {
@@ -86,26 +106,6 @@
   {
    "text": "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
    "url": "https://www.ingenieur.de/autoindustrie-in-der-krise-ruestung-im-boom-kann-die-rechnung-aufgehen-353d4ebf-46ef-4100-83da-2cb27b2d13e5/",
-   "extern": false
-  },
-  {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
-   "extern": false
-  },
-  {
-   "text": "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
-   "url": "https://www.ingenieur.de/9040-km-geplant-6-in-betrieb-wo-deutschlands-wasserstoff-kernnetz-heute-steht-5fdcc89c-d9f8-4b3a-9ff5-364c9afba261/",
-   "extern": false
-  },
-  {
-   "text": "Arbeitsalltag",
-   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
-   "extern": false
-  },
-  {
-   "text": "Jeder Dritte will 2027 den Job wechseln, doch die Suche wird immer schwerer",
-   "url": "https://www.ingenieur.de/jeder-dritte-will-2027-den-job-wechseln-doch-firmen-stellen-kaum-mehr-ein-052e74e7-c14b-4eae-bf68-d23fb090702f/",
    "extern": false
   },
   {
@@ -314,6 +314,26 @@
    "extern": false
   },
   {
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
+   "extern": false
+  },
+  {
+   "text": "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
+   "url": "https://www.ingenieur.de/windkraft-das-sind-die-groessten-windradhersteller-der-welt-cafa0418-542f-4716-890a-5b4fa8148ffa/",
+   "extern": false
+  },
+  {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
+   "url": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
+   "extern": false
+  },
+  {
    "text": "Luft- & Raumfahrt",
    "url": "https://www.ingenieur.de/luft-raumfahrt/",
    "extern": false
@@ -331,26 +351,6 @@
   {
    "text": "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
    "url": "https://www.ingenieur.de/43000-t-pro-tragkabel-china-baut-haengebruecke-mit-16-fahrspuren-47e48118-b600-4828-983c-4192bb379d7f/",
-   "extern": false
-  },
-  {
-   "text": "Automotive",
-   "url": "https://www.ingenieur.de/automotive/",
-   "extern": false
-  },
-  {
-   "text": "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
-   "url": "https://www.ingenieur.de/autoindustrie-in-der-krise-ruestung-im-boom-kann-die-rechnung-aufgehen-353d4ebf-46ef-4100-83da-2cb27b2d13e5/",
-   "extern": false
-  },
-  {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
-   "extern": false
-  },
-  {
-   "text": "Deutschlands Wasserstoff-Kernnetz: 9040 km geplant, erst 6 % in Betrieb",
-   "url": "https://www.ingenieur.de/9040-km-geplant-6-in-betrieb-wo-deutschlands-wasserstoff-kernnetz-heute-steht-5fdcc89c-d9f8-4b3a-9ff5-364c9afba261/",
    "extern": false
   },
   {
@@ -399,8 +399,13 @@
    "extern": false
   },
   {
-   "text": "ISCUE GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
+   "text": "Drees & Sommer",
+   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
+   "extern": false
+  },
+  {
+   "text": "Mitsubishi Electric Europe B.V. Industrial Automation",
+   "url": "https://www.ingenieur.de/firmenprofile/mitsubishi-electric-europe-b-v-industrial-automation/",
    "extern": false
   },
   {
@@ -409,53 +414,48 @@
    "extern": false
   },
   {
-   "text": "Physik Instrumente (PI) GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/physik-instrumente-pi-gmbh-co-kg/",
+   "text": "NUKEM Technologies Engineering Services GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
    "extern": false
   },
   {
-   "text": "HTS TENTIQ GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/hts-tentiq-gmbh/",
+   "text": "Hengst SE",
+   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
    "extern": false
   },
   {
-   "text": "COSCOM Computer GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/coscom-computer-gmbh/",
+   "text": "Kistler Instrumente GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/kistler-instrumente-gmbh/",
    "extern": false
   },
   {
-   "text": "Autobahn GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/autobahn-gmbh/",
+   "text": "Comsol Multiphysics GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
    "extern": false
   },
   {
-   "text": "Deutsche Energie-Agentur GmbH (dena)",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
+   "text": "HHLA Sky GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/hhla-sky-gmbh/",
    "extern": false
   },
   {
-   "text": "ACONEXT Stuttgart GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/aconext-stuttgart-gmbh/",
+   "text": "ITK Engineering GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
    "extern": false
   },
   {
-   "text": "Festo AG & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/festo-ag-co-kg/",
+   "text": "Unilever",
+   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
    "extern": false
   },
   {
-   "text": "Gebäudemanagement Schleswig-Holstein AöR (GMSH)",
-   "url": "https://www.ingenieur.de/firmenprofile/gebaeudemanagement-schleswig-holstein-aoer-gmsh/",
+   "text": "Linde AG Engineering Division",
+   "url": "https://www.ingenieur.de/firmenprofile/linde-ag-engineering-division/",
    "extern": false
   },
   {
-   "text": "Micro-Epsilon Messtechnik GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/micro-epsilon-messtechnik-gmbh-co-kg/",
-   "extern": false
-  },
-  {
-   "text": "SKF Deutschland",
-   "url": "https://www.ingenieur.de/firmenprofile/skf-deutschland/",
+   "text": "HARIBO Deutschland",
+   "url": "https://www.ingenieur.de/firmenprofile/haribo-deutschland/",
    "extern": false
   }
  ],

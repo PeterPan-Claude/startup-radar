@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-21",
+ "abgerufen": "2026-12-22",
  "koepfe": [
   "Top Beiträge",
-  "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
-  "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
-  "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
-  "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
-  "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
+  "Elektroschlitten statt Rentiere: Warum Santa Claus ein Batterieproblem hätte",
+  "Statt Batteriefabrik: Was auf dem Northvolt-Gelände jetzt entstehen soll",
+  "Weihnachtsmann im falschen Job: Warum Können allein nicht reicht",
+  "Elektrische Reflexe: Wie Roboter schneller als die Natur reagieren",
+  "Bis zu 160 km/h: Zehn der schnellsten E-Scooter im Vergleich",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
-  "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
-  "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
-  "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
+  "Elektroschlitten statt Rentiere: Warum Santa Claus ein Batterieproblem hätte",
+  "Statt Batteriefabrik: Was auf dem Northvolt-Gelände jetzt entstehen soll",
+  "Weihnachtsmann im falschen Job: Warum Können allein nicht reicht",
+  "Elektrische Reflexe: Wie Roboter schneller als die Natur reagieren",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,53 +59,53 @@
    "extern": false
   },
   {
-   "text": "Energie",
-   "url": "https://www.ingenieur.de/energie/",
-   "extern": false
-  },
-  {
-   "text": "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
-   "url": "https://www.ingenieur.de/windkraft-das-sind-die-groessten-windradhersteller-der-welt-cafa0418-542f-4716-890a-5b4fa8148ffa/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
-   "url": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
-   "extern": false
-  },
-  {
    "text": "Luft- & Raumfahrt",
    "url": "https://www.ingenieur.de/luft-raumfahrt/",
    "extern": false
   },
   {
-   "text": "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
-   "url": "https://www.ingenieur.de/250-passagiere-in-einem-riesigen-fluegel-dieses-flugzeug-soll-bis-zu-50-kerosin-sparen-c60cb369-aaae-4d86-8fc8-e1808976eb63/",
+   "text": "Elektroschlitten statt Rentiere: Warum Santa Claus ein Batterieproblem hätte",
+   "url": "https://www.ingenieur.de/elektroschlitten-statt-rentiere-fuer-santa-claus-peta-fordert-aenderungen-von-norad-287898df-e6c5-4ed1-94c7-46a57e48f981/",
    "extern": false
   },
   {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
-   "url": "https://www.ingenieur.de/43000-t-pro-tragkabel-china-baut-haengebruecke-mit-16-fahrspuren-47e48118-b600-4828-983c-4192bb379d7f/",
+   "text": "Statt Batteriefabrik: Was auf dem Northvolt-Gelände jetzt entstehen soll",
+   "url": "https://www.ingenieur.de/statt-batteriefabrik-was-auf-dem-northvolt-gelaende-jetzt-entstehen-soll-a9648db0-b15c-473c-b661-1575c0efecd9/",
    "extern": false
   },
   {
-   "text": "Automotive",
-   "url": "https://www.ingenieur.de/automotive/",
+   "text": "Arbeitsalltag",
+   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
    "extern": false
   },
   {
-   "text": "Autoindustrie in der Krise, Rüstung im Boom: Kann die Rechnung aufgehen?",
-   "url": "https://www.ingenieur.de/autoindustrie-in-der-krise-ruestung-im-boom-kann-die-rechnung-aufgehen-353d4ebf-46ef-4100-83da-2cb27b2d13e5/",
+   "text": "Weihnachtsmann im falschen Job: Warum Können allein nicht reicht",
+   "url": "https://www.ingenieur.de/santa-im-falschen-job-warum-skills-allein-nicht-reichen-42fab717-6946-41de-8923-f9a05228a915/",
+   "extern": false
+  },
+  {
+   "text": "Automatisierung & Robotik",
+   "url": "https://www.ingenieur.de/automatisierung-robotik/",
+   "extern": false
+  },
+  {
+   "text": "Elektrische Reflexe: Wie Roboter schneller als die Natur reagieren",
+   "url": "https://www.ingenieur.de/schneller-als-ein-fingerschnips-roboterbein-reagiert-bis-zu-1-000-mal-schneller-als-die-natur-96d5c674-e8d7-489f-a69b-6dc052ce592b/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Bis zu 160 km/h: Zehn der schnellsten E-Scooter im Vergleich",
+   "url": "https://www.ingenieur.de/bis-zu-160-km-h-zehn-der-schnellsten-e-scooter-im-vergleich-b22bbf3a-82b5-4ffa-bf16-9df809afcfe6/",
    "extern": false
   },
   {
@@ -194,28 +194,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Verstärkung für technische Projekte im Bereich Engineering und IT (m/w/d) bei RHEINMETALL AG (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verstaerkung-fuer-technische-projekte-im-bereich-engineering-und-it-m-w-d-064616049?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Ingenieur (m/w/d) Betrieb, Schwerpunkt Betreuung der Autobahnmeistereien bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieur-m-w-d-betrieb-schwerpunkt-betreuung-der-autobahnmeistereien-064731797?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Bauingenieurin (w/m/d) für die Projektleitung Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/bauingenieurin-w-m-d-fuer-die-projektleitung-konstruktiver-ingenieurbau-064825188?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
    "text": "mehr zu Electrical, Instrumentation and Automation Project Engineer (m/w/d) bei Cargill Deutschland GmbH (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/electrical-instrumentation-and-automation-project-engineer-m-w-d-064908616?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Bauingenieurin (w/m/d) für die Projektleitung Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/bauingenieurin-w-m-d-fuer-die-projektleitung-konstruktiver-ingenieurbau-064825188?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -249,13 +234,13 @@
    "extern": true
   },
   {
-   "text": "mehr zu Ingenieurin (m/w/d) für Raumlufttechnik bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/ingenieurin-m-w-d-fuer-raumlufttechnik-064759467?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Projektleiterin (w/m/d) Tunnelbauprojekte bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiterin-w-m-d-tunnelbauprojekte-064825186?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
-   "text": "mehr zu Projektleiterin (w/m/d) Tunnelbauprojekte bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleiterin-w-m-d-tunnelbauprojekte-064825186?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "text": "mehr zu Ingenieurin (m/w/d) für Raumlufttechnik bei Gebäudemanagement Schleswig-Holstein (GMSH) (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieurin-m-w-d-fuer-raumlufttechnik-064759467?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -294,6 +279,21 @@
    "extern": true
   },
   {
+   "text": "mehr zu Site Construction Manager – Offshore Platform (m/f/d) bei TenneT (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/site-construction-manager-offshore-platform-m-f-d-064855323?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleitung / Bauleitung im kommunalen Tiefbau (m/w/x) bei Sweco GmbH (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleitung-bauleitung-im-kommunalen-tiefbau-m-w-x-064859672?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
    "text": "Digitalisierung Bau",
    "url": "https://www.ingenieur.de/digitalisierung-bau/",
    "extern": false
@@ -314,43 +314,43 @@
    "extern": false
   },
   {
-   "text": "Energie",
-   "url": "https://www.ingenieur.de/energie/",
-   "extern": false
-  },
-  {
-   "text": "Die größten Windradhersteller der Welt: China belegt die ersten sechs Plätze",
-   "url": "https://www.ingenieur.de/windkraft-das-sind-die-groessten-windradhersteller-der-welt-cafa0418-542f-4716-890a-5b4fa8148ffa/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Weltpremiere gelungen: Fehmarnbelt-Tunnel bekommt einen Keller, warum das nötig ist",
-   "url": "https://www.ingenieur.de/weltpremiere-gelungen-fehmarnbelt-tunnel-bekommt-einen-keller-warum-das-noetig-ist-c8cde1f8-aa34-48d7-bf40-b1835606a627/",
-   "extern": false
-  },
-  {
    "text": "Luft- & Raumfahrt",
    "url": "https://www.ingenieur.de/luft-raumfahrt/",
    "extern": false
   },
   {
-   "text": "Ein fliegender Flügel für 250 Passagiere: JetZero macht Ernst",
-   "url": "https://www.ingenieur.de/250-passagiere-in-einem-riesigen-fluegel-dieses-flugzeug-soll-bis-zu-50-kerosin-sparen-c60cb369-aaae-4d86-8fc8-e1808976eb63/",
+   "text": "Elektroschlitten statt Rentiere: Warum Santa Claus ein Batterieproblem hätte",
+   "url": "https://www.ingenieur.de/elektroschlitten-statt-rentiere-fuer-santa-claus-peta-fordert-aenderungen-von-norad-287898df-e6c5-4ed1-94c7-46a57e48f981/",
    "extern": false
   },
   {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
+   "text": "Energie",
+   "url": "https://www.ingenieur.de/energie/",
    "extern": false
   },
   {
-   "text": "43.000 t pro Tragkabel: China baut Hängebrücke mit 16 Fahrspuren",
-   "url": "https://www.ingenieur.de/43000-t-pro-tragkabel-china-baut-haengebruecke-mit-16-fahrspuren-47e48118-b600-4828-983c-4192bb379d7f/",
+   "text": "Statt Batteriefabrik: Was auf dem Northvolt-Gelände jetzt entstehen soll",
+   "url": "https://www.ingenieur.de/statt-batteriefabrik-was-auf-dem-northvolt-gelaende-jetzt-entstehen-soll-a9648db0-b15c-473c-b661-1575c0efecd9/",
+   "extern": false
+  },
+  {
+   "text": "Arbeitsalltag",
+   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
+   "extern": false
+  },
+  {
+   "text": "Weihnachtsmann im falschen Job: Warum Können allein nicht reicht",
+   "url": "https://www.ingenieur.de/santa-im-falschen-job-warum-skills-allein-nicht-reichen-42fab717-6946-41de-8923-f9a05228a915/",
+   "extern": false
+  },
+  {
+   "text": "Automatisierung & Robotik",
+   "url": "https://www.ingenieur.de/automatisierung-robotik/",
+   "extern": false
+  },
+  {
+   "text": "Elektrische Reflexe: Wie Roboter schneller als die Natur reagieren",
+   "url": "https://www.ingenieur.de/schneller-als-ein-fingerschnips-roboterbein-reagiert-bis-zu-1-000-mal-schneller-als-die-natur-96d5c674-e8d7-489f-a69b-6dc052ce592b/",
    "extern": false
   },
   {
@@ -399,63 +399,63 @@
    "extern": false
   },
   {
-   "text": "Drees & Sommer",
-   "url": "https://www.ingenieur.de/firmenprofile/drees-sommer/",
+   "text": "Jacobs GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/jacobs-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Flex Automotive GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "maxon motor gmbh",
+   "url": "https://www.ingenieur.de/firmenprofile/maxon-motor-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Deutsche Energie-Agentur GmbH (dena)",
+   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
+   "extern": false
+  },
+  {
+   "text": "FAULHABER Antriebssysteme",
+   "url": "https://www.ingenieur.de/firmenprofile/faulhaber-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Jungheinrich AG",
+   "url": "https://www.ingenieur.de/firmenprofile/jungheinrich-ag/",
+   "extern": false
+  },
+  {
+   "text": "WIEGEL Verwaltung GmbH & Co KG",
+   "url": "https://www.ingenieur.de/firmenprofile/wiegel-verwaltung-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "ALTEN GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/alten-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Covestro Deutschland AG",
+   "url": "https://www.ingenieur.de/firmenprofile/covestro-deutschland-ag/",
+   "extern": false
+  },
+  {
+   "text": "Fresenius Group",
+   "url": "https://www.ingenieur.de/firmenprofile/fresenius-group/",
+   "extern": false
+  },
+  {
+   "text": "Region Mainfranken GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
    "extern": false
   },
   {
    "text": "Mitsubishi Electric Europe B.V. Industrial Automation",
    "url": "https://www.ingenieur.de/firmenprofile/mitsubishi-electric-europe-b-v-industrial-automation/",
-   "extern": false
-  },
-  {
-   "text": "Baker Hughes",
-   "url": "https://www.ingenieur.de/firmenprofile/baker-hughes/",
-   "extern": false
-  },
-  {
-   "text": "NUKEM Technologies Engineering Services GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Hengst SE",
-   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
-   "extern": false
-  },
-  {
-   "text": "Kistler Instrumente GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/kistler-instrumente-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Comsol Multiphysics GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "HHLA Sky GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/hhla-sky-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "ITK Engineering GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "Unilever",
-   "url": "https://www.ingenieur.de/firmenprofile/unilever/",
-   "extern": false
-  },
-  {
-   "text": "Linde AG Engineering Division",
-   "url": "https://www.ingenieur.de/firmenprofile/linde-ag-engineering-division/",
-   "extern": false
-  },
-  {
-   "text": "HARIBO Deutschland",
-   "url": "https://www.ingenieur.de/firmenprofile/haribo-deutschland/",
    "extern": false
   }
  ],

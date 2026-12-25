@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-24",
+ "abgerufen": "2026-12-25",
  "koepfe": [
   "Top Beiträge",
+  "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
+  "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
+  "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
   "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
   "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
-  "Supermond an Heiligabend: So nah war uns der Mond an diesem Tag seit 1787 nicht mehr",
-  "Heiko Mell: Mit 60 bekomme ich nur noch Absagen",
-  "Brüssels Weihnachtsgeschenk für grünen Wasserstoff könnte zu klein sein",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
+  "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
+  "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
   "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
-  "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
-  "Supermond an Heiligabend: So nah war uns der Mond an diesem Tag seit 1787 nicht mehr",
-  "Heiko Mell: Mit 60 bekomme ich nur noch Absagen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,6 +59,36 @@
    "extern": false
   },
   {
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
+   "extern": false
+  },
+  {
+   "text": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
+   "url": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
+   "extern": false
+  },
+  {
+   "text": "Umwelt",
+   "url": "https://www.ingenieur.de/umwelt/",
+   "extern": false
+  },
+  {
+   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
+   "url": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
+   "extern": false
+  },
+  {
+   "text": "Raumfahrt",
+   "url": "https://www.ingenieur.de/raumfahrt/",
+   "extern": false
+  },
+  {
+   "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
+   "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
+   "extern": false
+  },
+  {
    "text": "Chemie und Umwelt",
    "url": "https://www.ingenieur.de/chemie-und-umwelt/",
    "extern": false
@@ -76,36 +106,6 @@
   {
    "text": "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
    "url": "https://www.ingenieur.de/seit-jahrzehnten-gesucht-james-webb-findet-spuren-der-ersten-sterne-des-universums-cf2daca0-f3ed-4349-8861-c7a7e03f9766/",
-   "extern": false
-  },
-  {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
-   "extern": false
-  },
-  {
-   "text": "Supermond an Heiligabend: So nah war uns der Mond an diesem Tag seit 1787 nicht mehr",
-   "url": "https://www.ingenieur.de/supermond-an-heiligabend-so-nah-uns-der-mond-an-diesem-tag-seit-1787-nicht-mehr-a1e0f026-ed40-411a-a066-630fbae33a42/",
-   "extern": false
-  },
-  {
-   "text": "Arbeitsalltag",
-   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
-   "extern": false
-  },
-  {
-   "text": "Heiko Mell: Mit 60 bekomme ich nur noch Absagen",
-   "url": "https://www.ingenieur.de/heiko-mell-mit-60-bekomme-ich-nur-noch-absagen-5831ae75-ab7f-4f75-8147-9f3fe87f49a3/",
-   "extern": false
-  },
-  {
-   "text": "Energie",
-   "url": "https://www.ingenieur.de/energie/",
-   "extern": false
-  },
-  {
-   "text": "Brüssels Weihnachtsgeschenk für grünen Wasserstoff könnte zu klein sein",
-   "url": "https://www.ingenieur.de/durchbruch-fur-grunen-wasserstoff-diese-5-regeln-will-brussel-2027-lockern-e02d6822-234c-42dd-9fa1-04051602e353/",
    "extern": false
   },
   {
@@ -314,13 +314,23 @@
    "extern": false
   },
   {
-   "text": "Chemie und Umwelt",
-   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
-   "url": "https://www.ingenieur.de/die-eu-will-pfas-in-chips-batterien-und-elektrolyseuren-verbieten-077972b6-31d4-437f-bf0e-32c15b746b5c/",
+   "text": "Athen baut ein Mini-Dubai am Meer, auf einem stillgelegten Flughafen",
+   "url": "https://www.ingenieur.de/athen-baut-ein-mini-dubai-am-meer-auf-einem-stillgelegten-flughafen-8060e626-2177-4538-b563-7cdab8661f34/",
+   "extern": false
+  },
+  {
+   "text": "Umwelt",
+   "url": "https://www.ingenieur.de/umwelt/",
+   "extern": false
+  },
+  {
+   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch ein Kanal stößt an seine Grenzen",
+   "url": "https://www.ingenieur.de/aegypten-baut-einen-neuen-nil-durch-die-wueste-doch-es-gibt-ein-problem-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
    "extern": false
   },
   {
@@ -329,28 +339,18 @@
    "extern": false
   },
   {
-   "text": "Seit Jahrzehnten gesucht: James Webb findet Spuren der ersten Sterne des Universums",
-   "url": "https://www.ingenieur.de/seit-jahrzehnten-gesucht-james-webb-findet-spuren-der-ersten-sterne-des-universums-cf2daca0-f3ed-4349-8861-c7a7e03f9766/",
+   "text": "100 m durchs Eis: Deutsche Forscher proben die Suche nach außerirdischem Leben",
+   "url": "https://www.ingenieur.de/100-m-durchs-eis-deutsche-forscher-proben-die-suche-nach-ausserirdischem-leben-950c6d5f-df07-4f40-899a-54b5a797f68f/",
    "extern": false
   },
   {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
+   "text": "Chemie und Umwelt",
+   "url": "https://www.ingenieur.de/chemie-und-umwelt/",
    "extern": false
   },
   {
-   "text": "Supermond an Heiligabend: So nah war uns der Mond an diesem Tag seit 1787 nicht mehr",
-   "url": "https://www.ingenieur.de/supermond-an-heiligabend-so-nah-uns-der-mond-an-diesem-tag-seit-1787-nicht-mehr-a1e0f026-ed40-411a-a066-630fbae33a42/",
-   "extern": false
-  },
-  {
-   "text": "Arbeitsalltag",
-   "url": "https://www.ingenieur.de/karriere/arbeitsalltag/",
-   "extern": false
-  },
-  {
-   "text": "Heiko Mell: Mit 60 bekomme ich nur noch Absagen",
-   "url": "https://www.ingenieur.de/heiko-mell-mit-60-bekomme-ich-nur-noch-absagen-5831ae75-ab7f-4f75-8147-9f3fe87f49a3/",
+   "text": "EU will PFAS verbieten – was bedeutet das für Elektrolyseure, Batterien und Chips?",
+   "url": "https://www.ingenieur.de/die-eu-will-pfas-in-chips-batterien-und-elektrolyseuren-verbieten-077972b6-31d4-437f-bf0e-32c15b746b5c/",
    "extern": false
   },
   {
@@ -399,63 +399,63 @@
    "extern": false
   },
   {
-   "text": "KLEUSBERG GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/kleusberg-gmbh-co-kg/",
+   "text": "Mooser EMC Technik GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/mooser-emc-technik-gmbh/",
    "extern": false
   },
   {
-   "text": "Bundesamt für Bauwesen und Raumordnung",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
+   "text": "Flex Automotive GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/flex-automotive-gmbh/",
    "extern": false
   },
   {
-   "text": "Diehl Stiftung & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/diehl-stiftung-co-kg/",
+   "text": "ALTEN GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/alten-gmbh/",
    "extern": false
   },
   {
-   "text": "Capgemini Engineering",
-   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
+   "text": "SCHOTT AG",
+   "url": "https://www.ingenieur.de/firmenprofile/schott-ag/",
    "extern": false
   },
   {
-   "text": "ISCUE GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
+   "text": "ZCC Cutting Tools Europe GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/zcc-cutting-tools-europe-gmbh/",
    "extern": false
   },
   {
-   "text": "HENSOLDT",
-   "url": "https://www.ingenieur.de/firmenprofile/hensoldt/",
+   "text": "Sweco GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/sweco-gmbh/",
    "extern": false
   },
   {
-   "text": "Hengst SE",
-   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
+   "text": "WACKER Chemie AG",
+   "url": "https://www.ingenieur.de/firmenprofile/wacker-chemie-ag/",
    "extern": false
   },
   {
-   "text": "Micro-Epsilon Messtechnik GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/micro-epsilon-messtechnik-gmbh-co-kg/",
+   "text": "Siemens Industry Software for Energy",
+   "url": "https://www.ingenieur.de/firmenprofile/siemens-industry-software-for-energy/",
    "extern": false
   },
   {
-   "text": "PLANFRED GMBH",
-   "url": "https://www.ingenieur.de/firmenprofile/planfred-gmbh/",
+   "text": "KS Engineers Deutschland GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/ks-engineers-deutschland-gmbh/",
    "extern": false
   },
   {
-   "text": "ENERCON GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/enercon-gmbh/",
+   "text": "ZEISS",
+   "url": "https://www.ingenieur.de/firmenprofile/zeiss/",
    "extern": false
   },
   {
-   "text": "HAIX Schuhe Produktions und Vertriebs GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/haix-schuhe-produktions-und-vertriebs-gmbh/",
+   "text": "FAULHABER Antriebssysteme",
+   "url": "https://www.ingenieur.de/firmenprofile/faulhaber-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Quantum-Systems GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/quantum-systems-gmbh/",
+   "text": "Rhein-Neckar-Verkehr GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/rhein-neckar-verkehr-gmbh/",
    "extern": false
   }
  ],

@@ -27,6 +27,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
+  "start": "2027-01-04",
+  "ende": "2027-01-04",
+  "ort": "AKUSO Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-26",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Jasmin Schmidt: One door opens",
   "start": "2027-01-05",
   "ende": "2027-01-05",
@@ -172,58 +196,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "Online",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
-  "veranstalter": "",
-  "kurz": "Eine interne Veranstaltung für GIH Mitglieder. Wir stellen Dir Details zum GIH NRW Wärmepumpen Pre-Check vor. Diese Infoveranstaltung führt dich in die […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik"
-  ],
-  "schluessel": "2027-01-12|gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Richtiges Heizen und Lüften von Aufenthaltsräumen zur Vermeidung von Hygieneproblemen",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "Online-Schulung",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen/",
-  "veranstalter": "",
-  "kurz": "Vermeidung von Hygieneproblemen unter Berücksichtigung der Bausubstanz Der Nutzen im Überblick Zentrale Lüftungsanlagen mit Wärmerückgewinnung werden von der Lüftungsindustrie als […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gebäudetechnik",
-   "Industrie & Fertigung",
-   "Metall & Oberflächen"
-  ],
-  "schluessel": "2027-01-12|gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Veranstaltung: Autobiografischer Vortrag zum Thema \"Autismus-Spektrum\"",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -298,75 +270,26 @@
   "entscheidung": ""
  },
  {
-  "titel": "BAU München: GIH-Messerundgang",
+  "titel": "Networking Café+Croissant",
   "start": "2027-01-14",
   "ende": "2027-01-14",
-  "ort": "Messe München &#8211; Treffpunkt: GIH Stand Halle A 1, 515",
+  "ort": "FONGIT HQ, Route de la Galaise 34, 6th floor, 1228 Plan-les-Ouates",
   "land": "",
   "online": false,
-  "url": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang/",
+  "url": "https://www.startupticker.ch/en/events/networking-cafe-croissant",
   "veranstalter": "",
-  "kurz": "Der GIH lädt herzlich zu einem gemeinsamen Messerundgang ein. Treffpunkt ist der GIH-Stand in Halle A1, Stand 515. Von dort […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Bau & Immobilien"
-  ],
-  "schluessel": "2027-01-14|gih.de/veranstaltung/bau-muenchen-gih-messerundgang",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "GIH NRW Stammtisch (Regio-Treff) Aachen",
-  "start": "2027-01-14",
-  "ende": "2027-01-14",
-  "ort": "Exil Aachen. Schlossstraße 2, 52066 Aachen",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
-  "veranstalter": "",
-  "kurz": "Stammtisch (Regio-Treff) in Aachen Thema: Netzwerken / fachlicher Austausch - Teilnahme kostenlos - Getränke und Speisen auf eigene Rechnung Veranstaltungsort: […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-14|gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen",
+  "schluessel": "2027-01-14|startupticker.ch/en/events/networking-cafe-croissant",
   "quellen": [
-   "geb-energieberater"
+   "startupticker"
   ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
-  "start": "2027-01-14",
-  "ende": "2027-01-14",
-  "ort": "Haus des Sports, Schäferkampsallee 1, 20357 Hamburg (Alexander-Otto-Saal, 1. OG)",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord/",
-  "veranstalter": "",
-  "kurz": "Achtung! Die Veranstaltung kann ausschließlich über das ZEBAU gebucht werden! Um den GIH-Rabatt zu bekommen, muss unbedingt bei der Buchung […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Material & Kreislauf"
-  ],
-  "schluessel": "2027-01-14|gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-17",
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -394,50 +317,25 @@
   "entscheidung": ""
  },
  {
-  "titel": "<b>Neujahrsempfang- Anmeldung für Mitglieder</b>",
+  "titel": "SALON DE L'ESCALADE – 7th Edition",
   "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "GIH Baden-Württemberg Geschäftsstelle, Elwertstraße 10, 70372 Stuttgart",
-  "land": "",
+  "ende": "2027-01-17",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
   "online": false,
-  "url": "https://www.gih.de/veranstaltung/neujahrsempfang-anmeldung-fuer-mitglieder/",
+  "url": "https://www.viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
   "veranstalter": "",
-  "kurz": "Wir laden Sie herzlich zu unserem Neujahrsempfang 2027 des GIH Baden-Württemberg ein! Datum: Freitag, 15. Januar 2027Uhrzeit: Ab 16:00 Uhr Ort: Geschäftsstelle […] \\n",
+  "kurz": "SALON DE L'ESCALADE – 7th EditionEurope's must-attend event for all things climbing and vertical!Climb. Discover. Connect.Get ready to experience Europe's l...",
   "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|gih.de/veranstaltung/neujahrsempfang-anmeldung-fuer-mitglieder",
+  "schluessel": "2027-01-15|viparis.com/en/news-events/events/salon-de-l-escalade-7th-edition",
   "quellen": [
-   "geb-energieberater"
+   "messe-viparis"
   ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "BAU München: GIH-Messerundgang",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "Messe München &#8211; Treffpunkt: GIH Stand Halle A 1, 515",
-  "land": "",
-  "online": false,
-  "url": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang-2/",
-  "veranstalter": "",
-  "kurz": "Der GIH lädt herzlich zu einem gemeinsamen Messerundgang ein. Treffpunkt ist der GIH-Stand in Halle A1, Stand 515. Von dort […] \\n",
-  "methode": "json-ld",
-  "quelle_id": "geb-energieberater",
-  "quelle_name": "GIH Energieberater – Veranstaltungen",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Bau & Immobilien"
-  ],
-  "schluessel": "2027-01-15|gih.de/veranstaltung/bau-muenchen-gih-messerundgang-2",
-  "quellen": [
-   "geb-energieberater"
-  ],
-  "zuerst_gesehen": "2026-12-18",
+  "zuerst_gesehen": "2026-12-26",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -485,6 +383,32 @@
    "wrs-termine"
   ],
   "zuerst_gesehen": "2026-12-23",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Lessons Learned from Coaching 250+ Life Sciences Startups",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "Campus Biotech, Ch. des Mines 9, 1202 Genève",
+  "land": "",
+  "online": false,
+  "url": "https://www.startupticker.ch/en/events/lessons-learned-from-coaching-250-life-sciences-startups",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|startupticker.ch/en/events/lessons-learned-from-coaching-250-life-sciences-startups",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -537,6 +461,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Deep Tech Investor Summit: Beyond the inflection point",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "ETH Zurich",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-26|startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-26",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
   "start": "2027-01-27",
   "ende": "2027-01-27",
@@ -562,6 +512,32 @@
   "entscheidung": ""
  },
  {
+  "titel": "Connect & Convince: Essential Communication Tools for the Startup Professional",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "FONGIT HQ, Route de la Galaise 34, 6th floor, 1228 Plan-les-Ouates",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-28|startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
   "start": "2027-01-29",
   "ende": "2027-01-29",
@@ -582,30 +558,6 @@
    "startupverband"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Ursula Bolck-Jopp: Imagine",
-  "start": "2027-01-30",
-  "ende": "2027-01-30",
-  "ort": "artspace Erdel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/624109",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-30|regensburg.de/veranstaltungen/detail/624109",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -664,80 +616,50 @@
   "entscheidung": ""
  },
  {
-  "titel": "Founders Circle \"Next-Gen Industrial Tech\"",
-  "start": "2027-02-04",
-  "ende": "2027-02-04",
-  "ort": "Experience Center || Friedenstraße 22b, 81671 Munich (Werksviertel)",
+  "titel": "Das 1x1 der EU-Förderungen",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "url": "https://www.biz-up.at/veranstaltung/das-1x1-der-eu-foerderungen-11-02-2027",
+  "veranstalter": "",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-04|baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058",
+  "quelle_id": "business-upper-austria",
+  "quelle_name": "Business Upper Austria – Veranstaltungen",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-11|biz-up.at/veranstaltung/das-1x1-der-eu-foerderungen-11-02-2027",
   "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
-  "start": "2027-02-10",
-  "ende": "2027-02-10",
-  "ort": "Marktvorstehersaal, Nürnberg",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-10|baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4",
-  "quellen": [
-   "baystartup"
+   "business-upper-austria"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
  {
-  "titel": "Founders Circle \"Tissue Restoration\" (MedTech)",
-  "start": "2027-03-01",
-  "ende": "2027-03-01",
-  "ort": "BayStartUP Eventspace, Agnes-Pockels-Bogen 1, 80992 München-Moosach",
+  "titel": "Créer son entreprise",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "Online",
   "land": "",
   "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
+  "url": "https://www.startupticker.ch/en/events/creer-son-entreprise-%28114%29",
+  "veranstalter": "",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-03-01|baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60",
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/creer-son-entreprise-%28114%29",
   "quellen": [
-   "baystartup"
+   "startupticker"
   ],
-  "zuerst_gesehen": "2026-12-23",
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -930,52 +852,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "ESHRE 43rd Annual Meeting 2027",
-  "start": "2027-07-04",
-  "ende": "2027-07-07",
-  "ort": "Stockholmsmässan",
-  "land": "",
-  "online": false,
-  "url": "https://stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027/",
-  "veranstalter": "European Society of Human Reproduction and Embryology",
-  "kurz": "ESHRE 2027 is the world's leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
-  "methode": "json-ld",
-  "quelle_id": "messe-stockholmsmassan",
-  "quelle_name": "Stockholmsmässan – Kalender",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-04|stockholmsmassan.se/en/calendar/eshre-43rd-annual-meeting-2027",
-  "quellen": [
-   "messe-stockholmsmassan"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "ESHRE 43rd Annual Meeting 2027",
-  "start": "2027-07-04",
-  "ende": "2027-07-07",
-  "ort": "Stockholmsmässan",
-  "land": "",
-  "online": false,
-  "url": "https://stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027/",
-  "veranstalter": "",
-  "kurz": "ESHRE 2027 is the world’s leading congress in reproductive science and medicine. Bringing more than 10,000 clinicians, scientists, embryologists, nurses and other reproductive health professionals to Stockholm. Over four",
-  "methode": "ical",
-  "quelle_id": "messe-stockholmsmassan",
-  "quelle_name": "Stockholmsmässan – Kalender",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-07-04|stockholmsmassan.se/kalender/eshre-43rd-annual-meeting-2027",
-  "quellen": [
-   "messe-stockholmsmassan"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Solarplaza Summit | Nordics PV & Storage",
   "start": "2027-10-01",
   "ende": "2027-10-01",
@@ -1030,27 +906,29 @@
   "entscheidung": ""
  },
  {
-  "titel": "TRA 2028 – Transport Research Arena (Milan)",
-  "start": "2028-06-05",
-  "ende": "2028-06-08",
-  "ort": "",
-  "land": "",
+  "titel": "International Contract Fair for Interior Design Industry - Warsaw Home & Contract 2027",
+  "start": "2027-10-27",
+  "ende": "2027-10-30",
+  "ort": "Ptak Warsaw Expo, Nadarzyn",
+  "land": "PL",
   "online": false,
-  "url": "https://ectp.info/event/tra-2028-transport-research-arena-milan/",
-  "veranstalter": "",
-  "kurz": "The next Transport Research Arena (TRA), Europe’s foremost conference covering all transport modes and aspects of mobility, will take place in Milan, Italy, from 5 to 8 June 2028. It will bring together researchers, indu",
-  "methode": "ical",
-  "quelle_id": "ectp-events",
-  "quelle_name": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "url": "https://warsawhome.eu/en/",
+  "veranstalter": "Ptak Warsaw Expo",
+  "kurz": "Warsaw Home & Contract is a key industry event presenting design, furniture, bathroom and kitchen fixtures, sanitary ceramics, and finishing materials. Discover flooring, wall coverings, lighting, windows, doors, stairs,",
+  "methode": "json-ld",
+  "quelle_id": "messe-ptak-warsaw",
+  "quelle_name": "Ptak Warsaw Expo – Kalender",
   "region_hinweis": "Europa",
   "branchen_vorschlag": [
-   "Software, KI & Daten"
+   "Industrie & Fertigung",
+   "Energie & Solar",
+   "Material & Kreislauf"
   ],
-  "schluessel": "2028-06-05|ectp.info/event/tra-2028-transport-research-arena-milan",
+  "schluessel": "2027-10-27|warsawhome.eu/en",
   "quellen": [
-   "ectp-events"
+   "messe-ptak-warsaw"
   ],
-  "zuerst_gesehen": "2026-12-16",
+  "zuerst_gesehen": "2026-12-26",
   "erfasst_als": null,
   "entscheidung": ""
  }

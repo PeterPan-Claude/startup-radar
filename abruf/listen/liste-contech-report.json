@@ -2,14 +2,16 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-25",
+ "abgerufen": "2026-12-26",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
   "Jack Ma: Der Mann hinter Alibaba",
-  "Geld ist nichts für die Bank"
+  "Drei klassische Fehler begünstigen den Wildwuchs",
+  "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
+  "Fazit"
  ],
  "links": [
   {
@@ -268,13 +270,23 @@
    "extern": false
   },
   {
-   "text": "HAGER Executive Consulting",
-   "url": "https://hager-consulting.com/",
+   "text": "professionelle Universalreiniger",
+   "url": "https://www.sandoro.de/products/winterhalter-f-8500-universalreiniger",
    "extern": true
   },
   {
+   "text": "HACCP-Konzept",
+   "url": "https://www.bvl.bund.de/DE/Arbeitsbereiche/01_Lebensmittel/01_Aufgaben/09_BELA/BELA_node.html",
+   "extern": true
+  },
+  {
+   "text": "Starttipps Gastronomie von StartingUp",
+   "url": "https://www.starting-up.de/gruenden/checklisten/starttipps-gastronomie.html",
+   "extern": false
+  },
+  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/ideen/unternehmer-typen/interview-der-bruch-zeigt-sich-zuerst-im-vertrieb.html",
+   "url": "https://www.starting-up.de/ideen/gastronomie-und-tourismus/unsichtbar-aber-entscheidend-warum-hygiene-in-der-gastronomie-ueber-vertrauen-entscheidet.html",
    "extern": false
   },
   {
@@ -293,33 +305,63 @@
    "extern": false
   },
   {
-   "text": "Immoly",
-   "url": "https://immoly.ai/",
+   "text": "digitalen",
+   "url": "https://www.leovegas.de/de-de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/immoly-ki-statt-aktenordner.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/daniel-ek-und-die-spotify-story.html",
    "extern": false
   },
   {
-   "text": "spiceboys",
-   "url": "https://www.spiceboys.shop/",
+   "text": "BobDaHacker",
+   "url": "https://bobdahacker.com/blog/tldv-hack",
+   "extern": true
+  },
+  {
+   "text": "Neurawork",
+   "url": "https://www.google.com/search?q=https://neurawork.de/",
+   "extern": true
+  },
+  {
+   "text": "Gartner",
+   "url": "https://www.gartner.com/en/information-technology",
+   "extern": true
+  },
+  {
+   "text": "IBM Cost of a Data Breach Report",
+   "url": "https://www.ibm.com/reports/data-breach",
+   "extern": true
+  },
+  {
+   "text": "EU AI Act",
+   "url": "https://artificialintelligenceact.eu/de/das-gesetz/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spiceboys-chai-latte-vibes-statt-kaesefuss.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/ki/shadow-ki-alarmstufe-rot-fuer-start-ups.html",
    "extern": false
   },
   {
-   "text": "Karevo",
-   "url": "https://www.karevo.de/de",
+   "text": "Wellturana",
+   "url": "https://www.wellturana.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/karevo-der-125000-euro-befreiungsschlag-von-der-knochenarbeit.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wellturana-kuration-statt-code.html",
+   "extern": false
+  },
+  {
+   "text": "Order Right",
+   "url": "https://orderright.de/",
+   "extern": true
+  },
+  {
+   "text": "Weiterlesen",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-order-right-mit-ki-das-gastro-sterben-bekaempft.html",
    "extern": false
   },
   {
@@ -373,8 +415,18 @@
    "extern": false
   },
   {
+   "text": "ScanlyAI",
+   "url": "https://www.scanlyai.de/login",
+   "extern": true
+  },
+  {
+   "text": "SFP-IT",
+   "url": "https://www.sfp-it.de/",
+   "extern": true
+  },
+  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/b2b-edtech-start-up-report.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
    "extern": false
   },
   {

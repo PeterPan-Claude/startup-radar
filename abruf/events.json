@@ -9714,6 +9714,30 @@
   "entscheidung": "aufgenommen: physical-ai-von-intelligenter-automation-bis-zur-robotik-von-2027"
  },
  {
+  "titel": "14. Tag der Forschung der THD",
+  "start": "2027-02-25",
+  "ende": "2027-02-25",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.th-deg.de/de/veranstaltung?id=44257094",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "thd-events",
+  "quelle_name": "TH Deggendorf – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-02-25|th-deg.de/de/veranstaltung",
+  "quellen": [
+   "thd-events"
+  ],
+  "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
+  "entscheidung": ""
+ },
+ {
   "titel": "BOS:EXPO 2027",
   "start": "2027-02-25",
   "ende": "2027-02-25",
@@ -13437,6 +13461,30 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027",
   "entscheidung": "aufgenommen: digitale-kaffeepause-foerdermittel-1x1-was-sollten-sie-beach-2027"
+ },
+ {
+  "titel": "FIRSTCONTACT 2027",
+  "start": "2027-04-06",
+  "ende": "2027-04-06",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.th-deg.de/de/veranstaltung?id=44212019",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "thd-events",
+  "quelle_name": "TH Deggendorf – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-04-06|th-deg.de/de/veranstaltung",
+  "quellen": [
+   "thd-events"
+  ],
+  "zuerst_gesehen": "2026-12-01",
+  "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
+  "entscheidung": ""
  },
  {
   "titel": "Legendary Rock Voices",

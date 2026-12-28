@@ -55602,162 +55602,63 @@
   }
  },
  "https://www.th-deg.de/de/veranstaltung?id=44104336": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44281408": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289256": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44049857": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44277251": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289259": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289634": {
-  "geholt": "2026-12-01",
-  "events": [
-   {
-    "titel": "WEBINAR: Quantum Computing and Smart Energy Systems",
-    "start": "2026-12-15",
-    "ende": "2026-12-15",
-    "ort": "",
-    "land": "",
-    "online": true,
-    "url": "https://www.th-deg.de/de/veranstaltung?id=44289634",
-    "veranstalter": "",
-    "kurz": "",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "thd-events",
-    "quelle_name": "TH Deggendorf – Veranstaltungen",
-    "region_hinweis": "Ostbayern",
-    "branchen_vorschlag": [
-     "Energie & Solar"
-    ],
-    "schluessel": "2026-12-15|th-deg.de/de/veranstaltung",
-    "quellen": [
-     "thd-events"
-    ],
-    "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-    "entscheidung": "aufgenommen: webinar-quantum-computing-and-smart-energy-systems-2026"
-   }
-  ],
+  "geholt": "2026-12-28",
+  "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289798": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289260": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289636": {
-  "geholt": "2026-12-01",
-  "events": [
-   {
-    "titel": "WEBINAR: Der Weg zum Quantenvorteil: Erfahrungen aus dem industriellen Einsatz",
-    "start": "2026-12-15",
-    "ende": "2026-12-15",
-    "ort": "",
-    "land": "",
-    "online": true,
-    "url": "https://www.th-deg.de/de/veranstaltung?id=44289636",
-    "veranstalter": "",
-    "kurz": "",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "thd-events",
-    "quelle_name": "TH Deggendorf – Veranstaltungen",
-    "region_hinweis": "Ostbayern",
-    "branchen_vorschlag": [
-     "Industrie & Fertigung"
-    ]
-   }
-  ],
+  "geholt": "2026-12-28",
+  "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44290128": {
-  "geholt": "2026-12-01",
-  "events": [
-   {
-    "titel": "Mitgliederversammlung des THD-Fördervereins",
-    "start": "2026-12-07",
-    "ende": "2026-12-07",
-    "ort": "Deggendorf",
-    "land": "",
-    "online": false,
-    "url": "https://www.th-deg.de/de/veranstaltung?id=44290128",
-    "veranstalter": "",
-    "kurz": "",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "thd-events",
-    "quelle_name": "TH Deggendorf – Veranstaltungen",
-    "region_hinweis": "Ostbayern",
-    "branchen_vorschlag": [],
-    "schluessel": "2026-12-07|th-deg.de/de/veranstaltung",
-    "quellen": [
-     "thd-events"
-    ],
-    "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-    "entscheidung": "abgelehnt: interne Gremiensitzung"
-   }
-  ],
+  "geholt": "2026-12-28",
+  "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289919": {
-  "geholt": "2026-12-01",
-  "events": [
-   {
-    "titel": "KI-Workshop für den Mittelstand",
-    "start": "2026-12-17",
-    "ende": "2026-12-17",
-    "ort": "Campus Kemnath, Schulplatz 4, 95478 Kemnath",
-    "land": "",
-    "online": false,
-    "url": "https://www.th-deg.de/de/veranstaltung?id=44289919",
-    "veranstalter": "",
-    "kurz": "",
-    "methode": "detailseite-text",
-    "datum_aus_text": true,
-    "quelle_id": "thd-events",
-    "quelle_name": "TH Deggendorf – Veranstaltungen",
-    "region_hinweis": "Ostbayern",
-    "branchen_vorschlag": [
-     "Software, KI & Daten"
-    ],
-    "schluessel": "2026-12-17|th-deg.de/de/veranstaltung",
-    "quellen": [
-     "thd-events"
-    ],
-    "zuerst_gesehen": "2026-12-01",
-    "erfasst_als": "webinar-quantum-computing-and-smart-energy-systems-2026",
-    "entscheidung": "aufgenommen: ki-workshop-fuer-den-mittelstand-2026"
-   }
-  ],
+  "geholt": "2026-12-28",
+  "events": [],
   "v": 2
  },
  "https://www.ihk-nuernberg.de/veranstaltungen/detail/ipec-2027-advanced-automation-human-centric-robotics-3178": {
@@ -55792,12 +55693,12 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289261": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44257094": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [
    {
     "titel": "14. Tag der Forschung der THD",
@@ -55827,7 +55728,7 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289917": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
@@ -55863,7 +55764,7 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44212019": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [
    {
     "titel": "FIRSTCONTACT 2027",
@@ -55893,7 +55794,7 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289819": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
@@ -55930,12 +55831,12 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289588": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44043336": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
@@ -55971,17 +55872,17 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289990": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289993": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44289994": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },
@@ -57392,7 +57293,7 @@
   "v": 2
  },
  "https://www.th-deg.de/de/veranstaltung?id=44290638": {
-  "geholt": "2026-12-03",
+  "geholt": "2026-12-28",
   "events": [],
   "v": 2
  },

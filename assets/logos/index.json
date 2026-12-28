@@ -113,6 +113,12 @@
   "datei": "carbmee.png",
   "quelle": "https://www.carbmee.com/images/favicons/apple-touch-icon-180x180.png"
  },
+ "carbonaide": {
+  "abgerufen": "2026-12-28",
+  "art": "icon",
+  "datei": "carbonaide.png",
+  "quelle": "https://carbonaide.com/wp-content/uploads/2025/08/cropped-carbonaide-favicon-180x180.png"
+ },
  "carno": {
   "abgerufen": "2026-11-30",
   "art": "icon",
@@ -251,6 +257,12 @@
   "datei": "focused-ai.png",
   "quelle": "https://static.wixstatic.com/media/4f41f9_45779f45877c462f807d4d6522ed625a%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/4f41f9_45779f45877c462f807d4d6522ed625a%7Emv2.png"
  },
+ "foldcast": {
+  "abgerufen": "2026-12-28",
+  "art": "icon",
+  "datei": "foldcast.png",
+  "quelle": "https://www.google.com/s2/favicons?domain=foldcast.com&sz=128"
+ },
  "fuenf-prozent": {
   "abgerufen": "2026-11-04",
   "art": "logo",
@@ -268,6 +280,12 @@
   "art": "icon",
   "datei": "good-heat.png",
   "quelle": "https://cdn.prod.website-files.com/694691171a263793bb4b754f/695e8a79bb2897d04aecd56d_256.jpg"
+ },
+ "gradyent": {
+  "abgerufen": "2026-12-28",
+  "art": "icon",
+  "datei": "gradyent.png",
+  "quelle": "https://www.gradyent.ai/apple-touch-icon.png"
  },
  "greenlyte": {
   "abgerufen": "2026-12-01",
@@ -376,6 +394,18 @@
   "art": "icon",
   "datei": "marvel-fusion.png",
   "quelle": "https://www.marvelfusion.com/favicons/apple-touch-icon.png"
+ },
+ "material-evolution": {
+  "abgerufen": "2026-12-28",
+  "art": "icon",
+  "datei": "material-evolution.png",
+  "quelle": "https://www.materialevolution.com/wp-content/uploads/2024/10/favicon.png"
+ },
+ "metroc": {
+  "abgerufen": "2026-12-28",
+  "art": "icon",
+  "datei": "metroc.png",
+  "quelle": "https://metroc.ai/wp-content/uploads/2022/01/cropped-cropped-favicon-1-1-300x300.png"
  },
  "monco-ai": {
   "abgerufen": "2026-11-04",

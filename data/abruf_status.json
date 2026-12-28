@@ -1,8 +1,8 @@
 {
- "abgerufen": "2026-12-28 04:49 UTC",
+ "abgerufen": "2026-12-28 05:43 UTC",
  "quellen_gesamt": 161,
- "quellen_ok": 156,
- "kandidaten": 826,
+ "quellen_ok": 157,
+ "kandidaten": 828,
  "neu": 51,
  "quellen": [
   {
@@ -1416,11 +1416,13 @@
   },
   {
    "id": "thd-events",
-   "ok": false,
-   "anzahl": 0,
-   "zuletzt_ok": "2026-12-15",
-   "methoden": [],
-   "fehler": "RuntimeError: alle Seiten fehlgeschlagen: URLError, URLError"
+   "ok": true,
+   "anzahl": 2,
+   "zuletzt_ok": "2026-12-28",
+   "methoden": [
+    "detailseiten:23"
+   ],
+   "fehler": ""
   },
   {
    "id": "tum-venture-labs",

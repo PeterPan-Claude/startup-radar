@@ -2,13 +2,12 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-27",
+ "abgerufen": "2026-12-28",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
-  "Jack Ma: Der Mann hinter Alibaba",
   "Drei klassische Fehler begünstigen den Wildwuchs",
   "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
   "Fazit"
@@ -310,18 +309,18 @@
    "extern": false
   },
   {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/die-alibaba-story.html",
+   "text": "Dies ist ein Auszug aus einem aktuellen Artikel unseres Print-Objekts StartingUp: Den vollständigen Artikel lesen Sie in der aktuellen StartingUp - Heft 01/16 -",
+   "url": "http://www.starting-up.de/abo-service/alle-ausgaben.html",
    "extern": false
   },
   {
-   "text": "digitalen",
-   "url": "https://www.leovegas.de/de-de/",
-   "extern": true
+   "text": "Weiterlesen",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/joe-gebbia-und-die-airbnb-story.html",
+   "extern": false
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/daniel-ek-und-die-spotify-story.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/travis-kalanick-und-die-uber-story.html",
    "extern": false
   },
   {
@@ -355,48 +354,43 @@
    "extern": false
   },
   {
-   "text": "Wellturana",
-   "url": "https://www.wellturana.de/",
-   "extern": true
-  },
-  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wellturana-kuration-statt-code.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/in-orbit-economy-der-wahre-milliardenmarkt-im-all.html",
    "extern": false
   },
   {
-   "text": "Karevo",
-   "url": "https://www.karevo.de/de",
+   "text": "Order Right",
+   "url": "https://orderright.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/karevo-der-125000-euro-befreiungsschlag-von-der-knochenarbeit.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-order-right-mit-ki-das-gastro-sterben-bekaempft.html",
    "extern": false
   },
   {
-   "text": "Biodiversity Credits",
-   "url": "https://initiatives.weforum.org/financing-for-nature/biodiversitycreditsinitiative",
+   "text": "Reflip",
+   "url": "https://www.reflip.net/",
+   "extern": true
+  },
+  {
+   "text": "TTI Technologie-Transfer-Initiative GmbH",
+   "url": "https://www.tti-stuttgart.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/naturetech-start-ups-und-die-messbarkeits-illusion.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/reflip-die-europaeische-social-media-hoffnung.html",
    "extern": false
   },
   {
-   "text": "LYBS",
-   "url": "https://lybs.eu/",
-   "extern": true
-  },
-  {
-   "text": "Sonica",
-   "url": "https://www.sonica.studio/",
+   "text": "Sheap",
+   "url": "https://www.sheap.app/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sonica-ki-sound-ohne-abmahnrisiko.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sheap-wie-roman-wolf-15-den-prospekt-dschungel-digitalisiert.html",
    "extern": false
   },
   {
@@ -455,38 +449,38 @@
    "extern": false
   },
   {
-   "text": "QOODA",
-   "url": "https://www.qooda.io/",
-   "extern": true
-  },
-  {
-   "text": "BayStartUP-Wettbewerb",
-   "url": "https://www.baystartup.de/businessplan-wettbewerbe",
+   "text": "TenderWalls",
+   "url": "https://tenderwalls.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/qooda-satelliten-blackout-als-geschaeftsmodell.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/tenderwalls-bootstrapping-im-tapeten-dschungel.html",
    "extern": false
   },
   {
-   "text": "Pfandpirat",
-   "url": "https://pfandpirat.com/",
+   "text": "ScanlyAI",
+   "url": "https://www.scanlyai.de/login",
+   "extern": true
+  },
+  {
+   "text": "SFP-IT",
+   "url": "https://www.sfp-it.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
    "extern": false
   },
   {
-   "text": "CoTrainer",
-   "url": "https://www.cotrainer.com/",
+   "text": "Friday/Poppins",
+   "url": "https://www.fridaypoppins.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/cotrainer-vom-ascheplatz-in-die-cloud.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-friday/poppins-im-hr-aufraeumen-will.html",
    "extern": false
   },
   {

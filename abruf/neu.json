@@ -123,6 +123,30 @@
   "entscheidung": ""
  },
  {
+  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
+  "start": "2027-01-10",
+  "ende": "2027-01-10",
+  "ort": "llwirkergasse 4, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Island in Bewegung: Wie Vulkane und ein resilienter Geist eine weltweit erfolgreiche Tourismusdestination formen",
   "start": "2027-01-11",
   "ende": "2027-01-11",
@@ -585,6 +609,30 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-27",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "Gefährdet leben. Queere Menschen 1933–1945",
+  "start": "2027-01-24",
+  "ende": "2027-01-24",
+  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622130",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "regensburg-wirtschaft",
+  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622130",
+  "quellen": [
+   "regensburg-wirtschaft"
+  ],
+  "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
   "entscheidung": ""
  },

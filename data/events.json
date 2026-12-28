@@ -17945,6 +17945,49 @@
   "gesamt": 3.8,
   "prioritaet": "B",
   "kategorie": "Vortrag & Webinar",
+  "archiv": true
+ },
+ {
+  "id": "build-your-ai-startup-in-2027-ask-founder-institute-anything-2026",
+  "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
+  "format": "Webinar",
+  "veranstalter": "Founder Institute",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2026-12-29",
+  "ende": "2026-12-29",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Offene Fragerunde zur Gründung eines KI-Start-ups",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:dev-events-at",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -17990,8 +18033,53 @@
   "archiv": false
  },
  {
-  "status": "geschätzt",
-  "geprueft": "2026-12-21",
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "kostenfrei, Anmeldung per E-Mail",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "veranstalter": "Technische Hochschule Deggendorf",
+  "rubrik": "region",
+  "land": "DE",
+  "region": "Bayern (Niederbayern)",
+  "id": "fireside-chat-co2-boden-thd-2027",
+  "name": "Fireside Chat: Wie wir CO₂ zurück in den Boden holen",
+  "format": "Vortrag",
+  "ort": "Glashaus, Campus Deggendorf, Deggendorf",
+  "start": "2027-01-08",
+  "fokus": "Pflanzenkohle und CO₂-Speicherung im Boden",
+  "branchen": [
+   "Material & Kreislauf",
+   "Gründung & Innovation"
+  ],
+  "quelle": "https://www.th-deg.de/de/veranstaltung?id=44289261",
+  "ende": "2027-01-08",
+  "geo": [
+   48.84,
+   12.9606
+  ],
+  "gesamt": 3.2,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "status": "bestätigt",
+  "geprueft": "2026-12-28",
   "herkunft": "websuche",
   "scores": {
    "relevanz": 2,
@@ -18014,7 +18102,7 @@
    "Logistik & Handel"
   ],
   "fokus": "Schweizer Fachmesse für Werkzeuge, Eisenwaren und Beschläge",
-  "quelle": "https://www.messen.de/de/4959/luzern/hardware/info",
+  "quelle": "https://www.magazin.messeluzern.ch/de/c/das-ist-die-hardware-2027.85815",
   "turnus": "",
   "zeitraum": "",
   "kosten": "",
@@ -18305,6 +18393,93 @@
   "archiv": false
  },
  {
+  "id": "online-infoveranstaltung-zum-waermepumpen-pre-check-2027",
+  "name": "Online-Infoveranstaltung zum Wärmepumpen Pre-Check",
+  "format": "Infoveranstaltung",
+  "veranstalter": "GIH",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "GIH-Mitglieder",
+  "fokus": "Vorstellung des Wärmepumpen-Pre-Checks für Energieberatende",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gebäudetechnik",
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/online-infoveranstaltung-zum-waermepumpen-pre-check-2/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "kostenfrei, ohne Anmeldung",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "ohne Anmeldung",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 5,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "praxisvortrag-ingenieurbau-oth-regensburg-2027",
+  "name": "Praxisvortrag Bauingenieurwesen: Ingenieurbau rund um Regensburg und weltweit",
+  "format": "Vortrag",
+  "veranstalter": "OTH Regensburg, Fakultät Bauingenieurwesen",
+  "ort": "OTH Regensburg, Galgenbergstraße 30, Regensburg",
+  "region": "Bayern (Oberpfalz)",
+  "rubrik": "region",
+  "land": "DE",
+  "start": "2027-01-12",
+  "fokus": "Ingenieurbauprojekte aus der Praxis eines Planungsbüros",
+  "branchen": [
+   "Bau & Immobilien"
+  ],
+  "quelle": "https://www.oth-regensburg.de/termine/detailansicht/praxisvortrag-der-fakultaet-bauingenieurwesen-ingenieurbau-rund-um-regensburg-und-weltweit",
+  "ende": "2027-01-12",
+  "geo": [
+   49.003,
+   12.0958
+  ],
+  "gesamt": 3.7,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "qualitaetssicherung-in-automotiven-projekten-fuer-projektman-2027",
   "name": "Qualitätssicherung in automotiven Projekten für Projektmanager",
   "format": "Seminar",
@@ -18343,6 +18518,49 @@
    47.8,
    14.5
   ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
+  "id": "richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-verm-2027",
+  "name": "Richtiges Heizen und Lüften von Aufenthaltsräumen zur Vermeidung von Hygieneproblemen",
+  "format": "Seminar",
+  "veranstalter": "GIH",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Heizen und Lüften von Aufenthaltsräumen, Feuchte- und Hygieneschäden vermeiden",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gebäudetechnik",
+   "Bau & Immobilien"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-vermeidung-von-hygieneproblemen/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": null,
+  "online": true,
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Workshop & Seminar",
@@ -18390,6 +18608,51 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "bau-2027-talks-tours-world-architects",
+  "name": "Talks+Tours auf der BAU 2027",
+  "format": "Vortrag",
+  "veranstalter": "World-Architects",
+  "ort": "Messe München, München",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "land": "DE",
+  "start": "2027-01-12",
+  "ende": "2027-01-15",
+  "fokus": "Tägliche Architekturvorträge (Kreislaufwirtschaft, KI im Entwurf, Klimawandel, Bauen im Bestand) mit anschließender Messeführung",
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "quelle": "https://world-architects.com/de/veranstaltungen?term=%2CiMe",
+  "geo": [
+   48.135,
+   11.69
+  ],
+  "gesamt": 3.3,
+  "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -18522,6 +18785,48 @@
   "archiv": false
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "meet-the-austria-startup-ecosystem-2027",
+  "name": "Meet the Austria Startup Ecosystem",
+  "format": "Webinar",
+  "veranstalter": "Founder Institute Austria",
+  "ort": "Online",
+  "region": "Online",
+  "rubrik": "de",
+  "land": "AT",
+  "start": "2027-01-13",
+  "fokus": "Einstieg in die österreichische Start-up-Szene für frühe Gründungsteams",
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "quelle": "https://fi.co/event/meet-the-austria-startup-ecosystem-w-top-partners-more",
+  "ende": "2027-01-13",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "ringvorlesung-entrepreneurship-intrapreneurship-gruendungser-2027",
   "name": "Ringvorlesung “Entrepreneurship” – Intrapreneurship & Gründungserfahrungen",
   "format": "Vortrag",
@@ -18612,6 +18917,51 @@
   "archiv": false
  },
  {
+  "id": "bau-muenchen-gih-messerundgang-2027",
+  "name": "BAU München: GIH-Messerundgang",
+  "format": "Netzwerktreffen",
+  "veranstalter": "GIH",
+  "ort": "Messe München, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2027-01-14",
+  "ende": "2027-01-15",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Gemeinsamer Messerundgang über die BAU für Energieberatende",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Bau & Immobilien",
+   "Gebäudetechnik"
+  ],
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/bau-muenchen-gih-messerundgang/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": [
+   48.135,
+   11.69
+  ],
+  "gesamt": 3.3,
+  "prioritaet": "B",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
   "id": "dld-2027",
   "name": "DLD Munich 2027",
   "format": "Innovationskonferenz",
@@ -18654,6 +19004,140 @@
    "Software, KI & Daten",
    "Gründung & Innovation"
   ]
+ },
+ {
+  "id": "gih-nrw-stammtisch-regio-treff-aachen-2027",
+  "name": "GIH NRW Stammtisch (Regio-Treff) Aachen",
+  "format": "Stammtisch",
+  "veranstalter": "GIH NRW",
+  "ort": "Exil Aachen, Aachen",
+  "land": "DE",
+  "region": "Nordrhein-Westfalen",
+  "rubrik": "de",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "fokus": "Austausch unter Energieberatenden",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gebäudetechnik",
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/gih-nrw-stammtisch-regio-treff-aachen/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": [
+   50.7753,
+   6.0839
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "networking-caf-croissant-2027",
+  "name": "Networking Café+Croissant",
+  "format": "Netzwerktreffen",
+  "veranstalter": "FONGIT",
+  "ort": "FONGIT, Plan-les-Ouates (Genf)",
+  "land": "CH",
+  "region": "Schweiz (Genf)",
+  "rubrik": "noneu",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Morgendliches Netzwerken der Genfer Start-up-Szene",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startupticker.ch/en/events/networking-cafe-croissant",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupticker",
+  "geo": [
+   46.2044,
+   6.1432
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027",
+  "name": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
+  "format": "Fachveranstaltung",
+  "veranstalter": "ZEBAU und GIH Nord",
+  "ort": "Haus des Sports, Hamburg",
+  "land": "DE",
+  "region": "Hamburg",
+  "rubrik": "de",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Aktuelle Gesetzeslage und Lebenszyklusberechnung (LCA) von Gebäuden",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Bau & Immobilien",
+   "Material & Kreislauf"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/fachveranstaltung-zur-aktuellen-gesetzlichen-entwicklung-und-zur-lebenszyklusberechnung-lca-mit-zebau-und-gih-nord/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": [
+   53.5511,
+   9.9937
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Sonstiges",
+  "archiv": false
  },
  {
   "id": "sensorik-vor-ort-recendt-laser-ultraschall-2027",
@@ -18825,6 +19309,51 @@
   ],
   "gesamt": 3.3,
   "prioritaet": "B",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
+  "id": "b-neujahrsempfang-anmeldung-fuer-mitglieder-b-2027",
+  "name": "<b>Neujahrsempfang- Anmeldung für Mitglieder</b>",
+  "format": "Netzwerktreffen",
+  "veranstalter": "GIH Baden-Württemberg",
+  "ort": "GIH Geschäftsstelle, Stuttgart",
+  "land": "DE",
+  "region": "Baden-Württemberg",
+  "rubrik": "de",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "GIH-Mitglieder",
+  "fokus": "Neujahrsempfang des Energieberaterverbands",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gebäudetechnik",
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.gih.de/veranstaltung/neujahrsempfang-anmeldung-fuer-mitglieder/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:geb-energieberater",
+  "geo": [
+   48.7758,
+   9.1829
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
   "kategorie": "Netzwerk",
   "archiv": false
  },
@@ -19225,6 +19754,48 @@
   "archiv": false
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "rechtsprechungsreport-energierecht-gvw-2027",
+  "name": "Rechtsprechungsreport: Energierecht",
+  "format": "Webinar",
+  "veranstalter": "GvW Graf von Westphalen",
+  "ort": "Online",
+  "region": "Online",
+  "rubrik": "de",
+  "land": "DE",
+  "start": "2027-01-19",
+  "fokus": "Wichtige Gerichtsentscheidungen des Jahres 2026 im Energierecht",
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "quelle": "https://www.gvw.com/aktuelles/veranstaltungen/details/rechtsprechungsreport-2027-energierecht",
+  "ende": "2027-01-19",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
   "name": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
   "format": "Workshop",
@@ -19351,6 +19922,49 @@
   "online": true,
   "gesamt": 3.5,
   "prioritaet": "B",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "id": "aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-pla-2027",
+  "name": "Aufzeichnung: Leistungselektronik für solare Dachanlagen planen",
+  "format": "Webinar",
+  "veranstalter": "Gentner Verlag",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Aufzeichnung: Wechselrichter und Speicher für PV-Dachanlagen planen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Dach & Gebäudehülle"
+  ],
+  "scores": {
+   "relevanz": 4,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://events.gentner.de/de/aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-planen",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:gentner-events",
+  "geo": null,
+  "online": true,
+  "gesamt": 4.2,
+  "prioritaet": "A",
   "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
@@ -19536,10 +20150,10 @@
   "region": "Schweiz (Luzern)",
   "rubrik": "noneu",
   "start": "2027-01-21",
-  "ende": "2027-01-24",
+  "ende": "2027-01-23",
   "turnus": "alle zwei Jahre",
   "zeitraum": "",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
   "kosten": "",
@@ -19559,8 +20173,8 @@
    "aufwand": 2,
    "verlaesslichkeit": 3
   },
-  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction.html",
-  "geprueft": "2026-11-04",
+  "quelle": "https://www.baumaschinen-messe.ch/",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    47.0502,
@@ -19569,6 +20183,50 @@
   "gesamt": 2.4,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "abruf:wirtschaftsagentur-wien",
+  "id": "growth-talks-product-market-fit-wien-2027",
+  "name": "Growth Talks: Product-Market Fit",
+  "format": "Workshop",
+  "veranstalter": "Wirtschaftsagentur Wien",
+  "ort": "Wirtschaftsagentur Wien, Wien",
+  "region": "Österreich (Wien)",
+  "rubrik": "eu",
+  "land": "AT",
+  "start": "2027-01-21",
+  "fokus": "Workshop für junge Unternehmen zur Marktpassung von Produkten",
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "quelle": "https://wirtschaftsagentur.at/veranstaltungen/",
+  "ende": "2027-01-21",
+  "geo": [
+   48.2082,
+   16.3738
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
   "archiv": false
  },
  {
@@ -19933,7 +20591,7 @@
   "ende": "2027-01-29",
   "turnus": "jährlich",
   "zeitraum": "Januar/Februar",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Termin laut Messekalender – vor der Planung beim Veranstalter prüfen",
   "kosten": "",
@@ -19955,8 +20613,8 @@
    "aufwand": 2,
    "verlaesslichkeit": 4
   },
-  "quelle": "https://www.showsbee.com/fairs/81560-BUDMA-2027.html",
-  "geprueft": "2026-11-04",
+  "quelle": "https://www.budma.pl/en/",
+  "geprueft": "2026-12-28",
   "herkunft": "recherche:europa",
   "geo": [
    52.3962,
@@ -19965,6 +20623,50 @@
   "gesamt": 2.9,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "deep-tech-investor-summit-beyond-the-inflection-point-2027",
+  "name": "Deep Tech Investor Summit: Beyond the inflection point",
+  "format": "Konferenz",
+  "veranstalter": "Startupticker.ch – Events",
+  "ort": "ETH Zürich, Zürich",
+  "land": "CH",
+  "region": "Schweiz (Zürich)",
+  "rubrik": "noneu",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Investorentreffen zu Deep-Tech-Start-ups",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startupticker.ch/en/events/deep-tech-investor-summit-beyond-the-inflection-point",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupticker",
+  "geo": [
+   47.3769,
+   8.5417
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {
@@ -20054,6 +20756,49 @@
   "archiv": false
  },
  {
+  "id": "112-treffen-ihk-anwenderclub-energie-klima-2027",
+  "name": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
+  "format": "Netzwerktreffen",
+  "veranstalter": "IHK Nürnberg für Mittelfranken",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-27",
+  "ende": "2027-01-27",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "fokus": "Erfahrungsaustausch zu Energie und Klimaschutz in Unternehmen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.ihk-nuernberg.de/ihk-themen/umwelt-ressourcen-oekologische-nachhaltigkeit/uebersicht-aller-veranstaltungen-innovation-umwelt-digitalisierung",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:ihk-nuernberg",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
   "id": "empack-zuerich-2027",
   "name": "Empack Zürich 2027",
   "format": "Fachmesse",
@@ -20087,7 +20832,7 @@
    "verlaesslichkeit": 3
   },
   "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_logistics-transportation-engineering-han.html",
-  "geprueft": "2026-12-01",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    47.3769,
@@ -20139,6 +20884,52 @@
   "gesamt": 3.4,
   "prioritaet": "B",
   "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": "2027-01-20",
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 5,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "indien-im-fokus-neumarkt-2027",
+  "name": "Indien im Fokus: Chancen erkennen, Kontakte knüpfen",
+  "format": "Netzwerktreffen",
+  "veranstalter": "IHK Nürnberg für Mittelfranken und IHK Regensburg",
+  "ort": "TH Nürnberg, Residenzplatz 5, Neumarkt in der Oberpfalz",
+  "region": "Bayern (Oberpfalz)",
+  "rubrik": "region",
+  "land": "DE",
+  "start": "2027-01-27",
+  "frist_art": "Anmeldung",
+  "fokus": "Indien als Wachstumsmarkt: Impulsvortrag, Diskussion und Austausch",
+  "branchen": [
+   "Logistik & Handel",
+   "Industrie & Fertigung"
+  ],
+  "quelle": "https://www.bayern-international.de/termine-veranstaltungen/veranstaltungsdetails/indien-im-fokus-chancen-erkennen-kontakte-knuepfen-6208",
+  "ende": "2027-01-27",
+  "geo": [
+   49.4521,
+   11.0767
+  ],
+  "gesamt": 3.4,
+  "prioritaet": "B",
+  "kategorie": "Netzwerk",
   "archiv": false
  },
  {
@@ -20409,7 +21200,7 @@
   "name": "all about automation Berlin 2027",
   "format": "Regionale Fachmesse",
   "veranstalter": "laut Messeverzeichnis",
-  "ort": "The Station Berlin, Berlin",
+  "ort": "STATION Berlin, Berlin",
   "land": "DE",
   "region": "Berlin",
   "rubrik": "de",
@@ -20417,7 +21208,7 @@
   "ende": "2027-01-28",
   "turnus": "jährlich",
   "zeitraum": "",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
   "kosten": "",
@@ -20437,8 +21228,8 @@
    "aufwand": 1,
    "verlaesslichkeit": 3
   },
-  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_machines-tools-tools.html",
-  "geprueft": "2026-12-01",
+  "quelle": "https://www.allaboutautomation.de/en/berlin/",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    52.52,
@@ -20492,6 +21283,50 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "connect-convince-essential-communication-tools-for-the-start-2027",
+  "name": "Connect & Convince: Essential Communication Tools for the Startup Professional",
+  "format": "Workshop",
+  "veranstalter": "FONGIT",
+  "ort": "FONGIT, Plan-les-Ouates (Genf)",
+  "land": "CH",
+  "region": "Schweiz (Genf)",
+  "rubrik": "noneu",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Kommunikationswerkzeuge für Start-up-Teams",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupticker",
+  "geo": [
+   46.2044,
+   6.1432
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
   "archiv": false
  },
  {
@@ -20845,6 +21680,48 @@
   "archiv": false
  },
  {
+  "id": "nice-product-aber-wer-solls-kaufen-sales-session-mit-robert-2027",
+  "name": "Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+  "format": "Webinar",
+  "veranstalter": "Startup-Verband",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-01-29",
+  "ende": "2027-01-29",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Vertrieb für junge Unternehmen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupverband",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "bouwbeurs-2027",
   "name": "Bouwbeurs 2027",
   "format": "Baufachmesse",
@@ -20978,6 +21855,90 @@
   "gesamt": 2.7,
   "prioritaet": "C",
   "kategorie": "Matchmaking",
+  "archiv": false
+ },
+ {
+  "id": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
+  "name": "Online-Infoabend zum berufsbegleitenden Hochschulzertifikat Innovations-Coaching",
+  "format": "Infoveranstaltung",
+  "veranstalter": "OTH Regensburg",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-02",
+  "ende": "2027-02-02",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Berufsbegleitendes Hochschulzertifikat Innovations-Coaching",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-innovations-coaching",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:oth-regensburg",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "190 € zzgl. MwSt. (Mitglieder ermäßigt)",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "regulierung-netzwirtschaft-energierecht-q1-roedl-2027",
+  "name": "Regulierung, Netzwirtschaft und Energierecht im 1. Quartal 2027",
+  "format": "Webinar",
+  "veranstalter": "Rödl & Partner (Netzwerk Regulierte Netze)",
+  "ort": "Online",
+  "region": "Online",
+  "rubrik": "de",
+  "land": "DE",
+  "start": "2027-02-02",
+  "fokus": "Netzregulierung, Gasnetz-Transformation und aktuelle Rechtsprechung",
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "quelle": "https://www.roedl.com/events/netzwerk-regulierte-netze-ersten-quartal-webinar/",
+  "ende": "2027-02-02",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -21156,6 +22117,140 @@
   "archiv": false
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "id": "techarena-2027",
+  "name": "TechArena 2027",
+  "format": "Konferenz",
+  "veranstalter": "TechArena",
+  "ort": "Strawberry Arena, Stockholm",
+  "region": "Schweden",
+  "rubrik": "eu",
+  "land": "SE",
+  "start": "2027-02-03",
+  "ende": "2027-02-04",
+  "fokus": "Nordisches Tech- und Start-up-Treffen mit Investoren, Konzernen und Scale-ups",
+  "branchen": [
+   "Gründung & Innovation",
+   "Software, KI & Daten"
+  ],
+  "quelle": "https://techarena.se/events/techarena-2027",
+  "geo": [
+   59.3293,
+   18.0686
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027",
+  "name": "CO₂-Transportinfrastruktur in Bayern: Einblicke in die Planungen für Deutschland und Bayern",
+  "format": "Webinar",
+  "veranstalter": "Bayern Innovativ",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "fokus": "Planungsstand der CO2-Transportinfrastruktur in Deutschland und Bayern",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Material & Kreislauf",
+   "Energie & Solar",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.bayern-innovativ.de/events-termine/energie-bau/detail/co2-transportinfrastruktur-in-bayern-einblicke-in-die-planungen-fuer-deutschland-und-bayern/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:bayern-innovativ",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
+  "id": "founders-circle-next-gen-industrial-tech-2027",
+  "name": "Founders Circle \"Next-Gen Industrial Tech\"",
+  "format": "Netzwerktreffen",
+  "veranstalter": "BayStartUP",
+  "ort": "Werksviertel, München",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2027-02-04",
+  "ende": "2027-02-04",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Austausch zu Industrietechnik-Start-ups",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:baystartup",
+  "geo": [
+   48.1374,
+   11.5755
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
   "id": "fruehstuecks-talk-agnes-netzentgelte-2027",
   "name": "Frühstücks-Talk Energiereformen: Reform der Netzentgelte (AgNes)",
   "format": "Webinar",
@@ -21330,6 +22425,93 @@
   "gesamt": 3.0,
   "prioritaet": "B",
   "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "id": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
+  "name": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
+  "format": "Pitch-Wettbewerb",
+  "veranstalter": "IHK Nürnberg und ANDERS GRÜNDEN",
+  "ort": "Marktvorstehersaal, Nürnberg",
+  "land": "DE",
+  "region": "Bayern (Mittelfranken)",
+  "rubrik": "de",
+  "start": "2027-02-10",
+  "ende": "2027-02-10",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Gründungsideen aus Mittelfranken im Kurzpitch",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:baystartup",
+  "geo": [
+   49.4521,
+   11.0767
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Pitch & Demo Day",
+  "archiv": false
+ },
+ {
+  "id": "das-1x1-der-eu-foerderungen-2027",
+  "name": "Das 1x1 der EU-Förderungen",
+  "format": "Webinar",
+  "veranstalter": "Business Upper Austria",
+  "ort": "Online",
+  "land": "AT",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-02-11",
+  "ende": "2027-02-11",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "fokus": "EU-Förderprogramme für F&E-Projekte von KMU",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.biz-up.at/veranstaltung/das-1x1-der-eu-foerderungen-11-02-2027",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:business-upper-austria",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
   "archiv": false
  },
  {
@@ -21529,7 +22711,7 @@
   "ende": "2027-02-19",
   "turnus": "alle drei Jahre",
   "zeitraum": "",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Termin laut Messeverzeichnis – vor der Planung beim Veranstalter prüfen",
   "kosten": "",
@@ -21550,8 +22732,8 @@
    "aufwand": 3,
    "verlaesslichkeit": 3
   },
-  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction.html",
-  "geprueft": "2026-11-04",
+  "quelle": "https://www.messe-stuttgart.de/r-t/en",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    48.6936,
@@ -22633,6 +23815,51 @@
   ]
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 3,
+   "zugang": 3,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "abruf:sensorik-cluster",
+  "id": "campusforum-mensch-roboter-12-2027",
+  "name": "12. Campusforum Mensch-Roboter",
+  "format": "Fachtagung",
+  "veranstalter": "Bezirk Oberpfalz, Technologie Campus Cham und Klastr Mechatronika",
+  "ort": "Technologie Campus Cham, Cham",
+  "region": "Bayern (Oberpfalz)",
+  "rubrik": "region",
+  "land": "DE",
+  "start": "2027-02-25",
+  "fokus": "Roboterschweißen, Laserbearbeitung, KI und Sensorik für flexible Automatisierung im Mittelstand",
+  "branchen": [
+   "Industrie & Fertigung",
+   "Metall & Oberflächen"
+  ],
+  "quelle": "https://eveeno.com/campusforum_12",
+  "ende": "2027-02-25",
+  "geo": [
+   49.2256,
+   12.656
+  ],
+  "gesamt": 3.3,
+  "prioritaet": "B",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "tag-der-forschung-thd-2027",
   "name": "14. Tag der Forschung der TH Deggendorf",
   "format": "Forschungstag mit Postern, Science Slam und Workshops",
@@ -22765,6 +23992,52 @@
  {
   "turnus": "",
   "zeitraum": "",
+  "anmeldeschluss": "2027-02-20",
+  "kosten": "kostenfrei",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "abruf:sensorik-cluster",
+  "id": "technologieforum-ki-sensorik-praxis-2027",
+  "name": "Technologieforum – KI & Sensorik in der Praxis",
+  "format": "Fachtagung",
+  "veranstalter": "Cluster Sensorik (Strategische Partnerschaft Sensorik e.V.) mit TH Aschaffenburg",
+  "ort": "ICO Obernburg, Obernburg am Main",
+  "region": "Bayern (Unterfranken)",
+  "rubrik": "de",
+  "land": "DE",
+  "start": "2027-02-25",
+  "frist_art": "Anmeldung",
+  "fokus": "Sensorik und KI in Produktion und Mobilität, Rundgang durch ein Photonik-Labor",
+  "branchen": [
+   "Industrie & Fertigung",
+   "Software, KI & Daten"
+  ],
+  "quelle": "https://eveeno.com/technologieforum-sensorik-ki-2027",
+  "ende": "2027-02-25",
+  "geo": [
+   48.95,
+   11.4
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
   "anmeldeschluss": null,
   "kosten": "",
   "zielgruppe": "",
@@ -22863,7 +24136,7 @@
   "ende": "2027-02-28",
   "turnus": "jährlich",
   "zeitraum": "",
-  "status": "geschätzt",
+  "status": "bestätigt",
   "anmeldeschluss": null,
   "anmeldung": "Anmeldung über die Veranstalterseite",
   "kosten": "",
@@ -22884,8 +24157,8 @@
    "aufwand": 3,
    "verlaesslichkeit": 3
   },
-  "quelle": "https://www.eventseye.com/fairs/zst1_trade-shows_europe_building-construction.html",
-  "geprueft": "2026-11-16",
+  "quelle": "https://a.storyblok.com/f/136739/x/a8a72a73de/cb27_ausstellereinladung.pdf",
+  "geprueft": "2026-12-28",
   "herkunft": "abruf:eventseye",
   "geo": [
    47.8,
@@ -23924,6 +25197,48 @@
   "archiv": false
  },
  {
+  "id": "trade-secrets-safe-vertraege-die-dein-know-how-schuetzen-2027",
+  "name": "Trade Secrets safe: Verträge, die dein Know-how schützen",
+  "format": "Webinar",
+  "veranstalter": "Startup-Verband",
+  "ort": "Online",
+  "land": "DE",
+  "region": "Online",
+  "rubrik": "de",
+  "start": "2027-03-05",
+  "ende": "2027-03-05",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "geschätzt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Schutz von Geschäftsgeheimnissen durch Verträge",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:startupverband",
+  "geo": null,
+  "online": true,
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Vortrag & Webinar",
+  "archiv": false
+ },
+ {
   "id": "pv-symposium-2027",
   "name": "42. PV-Symposium",
   "format": "Fachkonferenz",
@@ -24411,6 +25726,50 @@
    "Gründung & Innovation",
    "Software, KI & Daten"
   ]
+ },
+ {
+  "id": "from-idea-to-impact-explore-emerging-ventures-2027",
+  "name": "From Idea to Impact: Explore Emerging Ventures",
+  "format": "Ausstellung",
+  "veranstalter": "UnternehmerTUM",
+  "ort": "UnternehmerTUM, Garching",
+  "land": "DE",
+  "region": "Bayern (Oberbayern)",
+  "rubrik": "de",
+  "start": "2027-03-11",
+  "ende": "2027-03-11",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Projektschau mit Prototypen aus dem Executive MBA",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Gründung & Innovation"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.unternehmertum.de/events/from-idea-to-impact-explore-emerging-ventures/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:unternehmertum",
+  "geo": [
+   48.249,
+   11.651
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
  },
  {
   "id": "salon-bois-2027",
@@ -26738,6 +28097,51 @@
   ]
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "veranstalter": "TH Deggendorf, Campus Vilshofen",
+  "rubrik": "region",
+  "land": "DE",
+  "region": "Bayern (Niederbayern)",
+  "id": "digisikmu-netzwerkveranstaltung-vilshofen-2027",
+  "name": "4. Netzwerkveranstaltung im Projekt DigiSiKMU",
+  "format": "Netzwerktreffen",
+  "ort": "Campus Vilshofen, Vilshofen an der Donau",
+  "start": "2027-04-15",
+  "fokus": "Digitalisierung und Cybersicherheit im Mittelstand mit simuliertem Cyberangriff",
+  "branchen": [
+   "Software, KI & Daten",
+   "Handwerk"
+  ],
+  "quelle": "https://www.th-deg.de/de/veranstaltung?id=44289819",
+  "ende": "2027-04-15",
+  "geo": [
+   48.7,
+   12.7
+  ],
+  "gesamt": 3.2,
+  "prioritaet": "B",
+  "kategorie": "Netzwerk",
+  "archiv": false
+ },
+ {
   "id": "startup-factory-ndb-2027",
   "name": "StartUP Factory Niederbayern 2027",
   "format": "Gründungswochenende",
@@ -28210,6 +29614,50 @@
   "gesamt": 2.6,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 4,
+   "aufwand": 4,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "websuche",
+  "veranstalter": "TH Deggendorf, Institute Future Technologies",
+  "rubrik": "region",
+  "land": "DE",
+  "region": "Bayern (Niederbayern)",
+  "id": "fut3ch-symposium-deggendorf-2027",
+  "name": "FuT3ch Symposium 2027",
+  "format": "Fachtagung",
+  "ort": "TH Deggendorf, Deggendorf",
+  "start": "2027-05-12",
+  "ende": "2027-05-13",
+  "fokus": "KI, Hochleistungsrechnen, Quantencomputing und Rechenzentren",
+  "branchen": [
+   "Software, KI & Daten"
+  ],
+  "quelle": "https://www.th-deg.de/de/veranstaltung?id=44289588",
+  "geo": [
+   48.84,
+   12.9606
+  ],
+  "gesamt": 3.2,
+  "prioritaet": "B",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {
@@ -30631,6 +32079,50 @@
   "archiv": false
  },
  {
+  "turnus": "",
+  "zeitraum": "",
+  "anmeldeschluss": null,
+  "kosten": "",
+  "zielgruppe": "Studierende und Absolventen",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "geprueft": "2026-12-28",
+  "status": "bestätigt",
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "herkunft": "abruf:sensorik-cluster",
+  "id": "sensorik-summer-school-2027",
+  "name": "Sensorik Summer School 2027",
+  "format": "Workshop",
+  "veranstalter": "Cluster Sensorik (Strategische Partnerschaft Sensorik e.V.)",
+  "ort": "Regensburg",
+  "region": "Bayern (Oberpfalz)",
+  "rubrik": "region",
+  "land": "DE",
+  "start": "2027-09-06",
+  "ende": "2027-09-09",
+  "fokus": "Sensorsysteme mit Fachvorträgen, Praxisteilen und Firmenbesuchen (englischsprachig)",
+  "branchen": [
+   "Industrie & Fertigung"
+  ],
+  "quelle": "https://eveeno.com/sensorik-summer-school-2027",
+  "geo": [
+   49.0134,
+   12.1016
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Workshop & Seminar",
+  "archiv": false
+ },
+ {
   "id": "iaa-mobility-2027",
   "name": "IAA Mobility 2027",
   "format": "Fachmesse",
@@ -31756,6 +33248,50 @@
   "archiv": false
  },
  {
+  "id": "solarplaza-summit-nordics-pv-storage-2027",
+  "name": "Solarplaza Summit | Nordics PV & Storage",
+  "format": "Konferenz",
+  "veranstalter": "Solarplaza",
+  "ort": "Copenhagen Marriott Hotel, Kopenhagen",
+  "land": "DK",
+  "region": "Dänemark",
+  "rubrik": "eu",
+  "start": "2027-10-06",
+  "ende": "2027-10-06",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Erneuerbare und Speicher im nordischen Strommarkt",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.solarplaza.com/event/solarplaza-summit-nordics/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:solarplaza-events",
+  "geo": [
+   55.6761,
+   12.5683
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
+  "archiv": false
+ },
+ {
   "id": "smart-country-convention-2027",
   "name": "Smart Country Convention",
   "format": "Kongress",
@@ -31933,6 +33469,50 @@
   "gesamt": 2.4,
   "prioritaet": "C",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "solarplaza-summit-bulgaria-2027",
+  "name": "Solarplaza Summit | Bulgaria",
+  "format": "Konferenz",
+  "veranstalter": "Solarplaza",
+  "ort": "Hilton Sofia, Sofia",
+  "land": "BG",
+  "region": "Bulgarien",
+  "rubrik": "eu",
+  "start": "2027-10-12",
+  "ende": "2027-10-12",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "PV und Batteriespeicher in Bulgarien",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Energie & Solar"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://www.solarplaza.com/event/solarplaza-summit-bulgaria-2027/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:solarplaza-events",
+  "geo": [
+   42.6977,
+   23.3219
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {
@@ -32470,6 +34050,51 @@
    "Metall & Oberflächen",
    "Industrie & Fertigung"
   ]
+ },
+ {
+  "id": "international-contract-fair-for-interior-design-industry-war-2027",
+  "name": "International Contract Fair for Interior Design Industry - Warsaw Home & Contract 2027",
+  "format": "Fachmesse",
+  "veranstalter": "Ptak Warsaw Expo",
+  "ort": "Ptak Warsaw Expo, Nadarzyn (Warschau)",
+  "land": "PL",
+  "region": "Polen",
+  "rubrik": "eu",
+  "start": "2027-10-27",
+  "ende": "2027-10-30",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Objekteinrichtung, Bad- und Küchenausstattung",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Bau & Immobilien",
+   "Industrie & Fertigung"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://warsawhome.eu/en/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:messe-ptak-warsaw",
+  "geo": [
+   52.2297,
+   21.0122
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Messe",
+  "archiv": false
  },
  {
   "id": "off-grid-expo-conference-2027",
@@ -34819,6 +36444,51 @@
   "gesamt": 3.2,
   "prioritaet": "B",
   "kategorie": "Messe",
+  "archiv": false
+ },
+ {
+  "id": "tra-2028-transport-research-arena-milan-2028",
+  "name": "TRA 2028 – Transport Research Arena (Milan)",
+  "format": "Konferenz",
+  "veranstalter": "ECTP (European Construction, built environment and energy efficient building Technology Platform) – Events",
+  "ort": "Mailand",
+  "land": "IT",
+  "region": "Italien",
+  "rubrik": "eu",
+  "start": "2028-06-05",
+  "ende": "2028-06-08",
+  "turnus": "",
+  "zeitraum": "",
+  "status": "bestätigt",
+  "anmeldeschluss": null,
+  "anmeldung": "Anmeldung über die Veranstalterseite",
+  "kosten": "",
+  "zielgruppe": "",
+  "fokus": "Europäische Verkehrsforschung über alle Verkehrsträger",
+  "begruendung": "",
+  "rolle": [
+   "Besuch"
+  ],
+  "branchen": [
+   "Logistik & Handel",
+   "Software, KI & Daten"
+  ],
+  "scores": {
+   "relevanz": 2,
+   "zugang": 3,
+   "aufwand": 3,
+   "verlaesslichkeit": 4
+  },
+  "quelle": "https://ectp.info/event/tra-2028-transport-research-arena-milan/",
+  "geprueft": "2026-12-28",
+  "herkunft": "abruf:ectp-events",
+  "geo": [
+   45.4642,
+   9.19
+  ],
+  "gesamt": 2.7,
+  "prioritaet": "C",
+  "kategorie": "Konferenz & Kongress",
   "archiv": false
  },
  {

@@ -1,16 +1,18 @@
 {
  "titel": "Start-up- & Event-Radar",
  "site_url": "https://peterpan-claude.github.io/startup-radar/",
- "stand": "2026-12-21",
+ "stand": "2026-12-28",
  "aenderungen": [
-  "Wöchentliche Aktualisierung am 21.12.2026: 51 neue Termine – 21 aus dem Kalenderabruf (u. a. Ringvorlesung Entrepreneurship an der Uni Stuttgart, Keramik für die Elektronik in Eschenbach i.d.OPf., 13. Landshuter Leichtbau-Colloquium, KEDi Roadshow Nürnberg, Fire Safety Event Europe in Birmingham, Stanztec und SurfaceTechnology GERMANY 2028), 22 aus den Terminzeilen der Abrufquellen (u. a. Kreislaufwirtschaftstage Münster, efa:on Leipzig, pv magazine Webinare zu Netzpaket und EEG 2027, MunichTech EXPO, FILTECH, Exkursion zu MICRO-EPSILON in Ortenburg) und 8 aus der Websuche (u. a. IHK-Webinare zu Energierecht und Industriestrompreis, GreenTech BW TechTalks).",
-  "17 neue Start-ups (u. a. SOLAR MATERIALS, BEO, powerIO, FenX, Voliro, Fiber Elements, Impact Build) und 2 neue Finanzierungsrunden (SOLAR MATERIALS Series B, BEO Series A).",
-  "106 Abruf-Kandidaten abgelehnt (ohne Branchenbezug, Aufzeichnungen, Publikumsmessen, Bewerbungsfristen) bzw. als Dublette erkannt; alle Termine der kommenden 30 Tage geprüft, Hyvolution Paris und Perimeter Protection bestätigt, Termin der Angel-Akademie korrigiert, ein Sensorik-Termin als unsicher markiert, eine doppelte Messe (SHK+E Essen 2028) zusammengeführt, 24 Termine ins Archiv verschoben."
+  "Wöchentliche Aktualisierung am 28.12.2026: 24 neue Termine aus dem Kalenderabruf (u. a. GIH-Messerundgang auf der BAU, ZEBAU-Fachveranstaltung zur Lebenszyklusberechnung, BayStartUP Founders Circle Industrial Tech, Solarplaza Summits Nordics und Bulgaria, Warsaw Home & Contract, TRA 2028 Mailand).",
+  "14 weitere Termine per Websuche ergänzt, u. a. Campusforum Mensch-Roboter in Cham, Technologieforum KI & Sensorik, Sensorik Summer School Regensburg, Praxisvortrag Ingenieurbau an der OTH Regensburg, Talks+Tours auf der BAU, TechArena Stockholm sowie drei Termine der TH Deggendorf.",
+  "7 Messetermine bestätigt bzw. korrigiert: Hardware und BAUMAG (Luzern), BUDMA (Posen), EMPACK Zürich, all about automation Berlin, R+T Stuttgart, com:bau Dornbirn.",
+  "5 neue Start-ups: Carbonaide (Joensuu), Gradyent (Rotterdam), Material Evolution (Middlesbrough), Foldcast (Lugano), Metroc (Helsinki).",
+  "1 Termin ins Archiv verschoben; 26 Abruf-Kandidaten ohne Branchenbezug oder Publikumsformate abgelehnt."
  ],
  "anzahl": {
-  "events_aktiv": 381,
-  "events_archiv": 407,
-  "startups": 165,
+  "events_aktiv": 418,
+  "events_archiv": 408,
+  "startups": 170,
   "runden": 74,
   "investoren": 13
  }

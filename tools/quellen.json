@@ -445,7 +445,8 @@
    "region": "Deutschland",
    "typ": "Agentur",
    "url": "https://www.dena.de/infocenter/alle-veranstaltungen/",
-   "rendern": true
+   "rendern": true,
+   "notiz": "Seit 14.12.2026 nicht erreichbar (Website meldet HTTP 503); vorerst per Websuche ergänzen, bleibt aktiv"
   },
   {
    "id": "bitkom",

@@ -1,52 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 23",
-  "start": "2026-12-27",
-  "ende": "2026-12-27",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-27|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "Een Speciale Kindereditie: De Notenkraker",
-  "start": "2026-12-28",
-  "ende": "2026-12-28",
-  "ort": "",
-  "land": "",
-  "online": false,
-  "url": "https://www.rai.nl/agenda/een-speciale-kindereditie-de-notenkraker",
-  "veranstalter": "",
-  "kurz": "Een betoverend ballet waarin Madame Rose het verhaal toegankelijk maakt voor iedereen. Met de dansers van de Nationale Opera van Oekraïne, prachtige decors en Tsjaikovski’s muziek ontstaat een magische wereld waar liefde",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "messe-rai",
-  "quelle_name": "RAI Amsterdam – Agenda",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-28|rai.nl/agenda/een-speciale-kindereditie-de-notenkraker",
-  "quellen": [
-   "messe-rai"
-  ],
-  "zuerst_gesehen": "2026-11-28",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Winter Funland - Day 24",
   "start": "2026-12-28",
   "ende": "2026-12-28",
@@ -80,21 +33,21 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation",
    "Software, KI & Daten"
   ],
   "schluessel": "2026-12-29|dev.events/conferences/build-your-ai-startup-in-2027-ask-founder-institute-anything-317907367",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "build-your-ai-startup-in-2027-ask-founder-institute-anything-2026",
+  "entscheidung": "aufgenommen: build-your-ai-startup-in-2027-ask-founder-institute-anything-2026"
  },
  {
   "titel": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
@@ -107,16 +60,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2026-12-29|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvyjcqbmc",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
@@ -179,17 +132,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Software, KI & Daten",
    "Gründung & Innovation"
   ],
   "schluessel": "2026-12-31|dev.events/conferences/ai-unleashed-summit-whgxztyjcqbpc",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
@@ -366,7 +319,7 @@
   "ort": "AKUSO Regensburg, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622804",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -375,13 +328,13 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622804",
+  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-26",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
@@ -420,20 +373,68 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-05|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "IP Workshop: Trade marks, Registration procedure",
+  "start": "2027-01-05",
+  "ende": "2027-01-05",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-trade-marks-registration-procedure-%288%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-05|startupticker.ch/index.php/en/events/ip-workshop-trade-marks-registration-procedure-%288%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "IP-Workshop: Marken, Eintragungsverfahren",
+  "start": "2027-01-05",
+  "ende": "2027-01-05",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-marken-eintragungsverfahren-%2811%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-05|startupticker.ch/index.php/en/events/ip-workshop-marken-eintragungsverfahren-%2811%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Jasmin Schmidt: One door opens",
@@ -442,7 +443,7 @@
   "ort": "Schaulager Erdel, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620748",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -451,13 +452,13 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620748",
+  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-11-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Deadline AIT South Africa",
@@ -494,20 +495,44 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-06|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-316768905",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-16",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "IP Workshop : le droit des designs, reine secrète des titres de protection",
+  "start": "2027-01-06",
+  "ende": "2027-01-06",
+  "ort": "En ligne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-le-droit-des-designs-reine-secrete-des-titres-de-protection-%282%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-06|startupticker.ch/index.php/en/events/ip-workshop-le-droit-des-designs-reine-secrete-des-titres-de-protection-%282%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Ökumenischer Krippenweg",
@@ -516,7 +541,7 @@
   "ort": "Altstadt, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/599483",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/599486",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -525,13 +550,13 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599483",
+  "schluessel": "2027-01-06|regensburg.de/veranstaltungen/detail/599486",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-12-14",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Eröffnung der Posteraustellung „Gemeinsam gegen Sexismus“",
@@ -560,28 +585,28 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "The ASI Show!",
+  "titel": "IP-Basisworkshop",
   "start": "2027-01-07",
   "ende": "2027-01-07",
-  "ort": "_on",
+  "ort": "Online",
   "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_advertising-industry-exhibition_232467",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-basisworkshop-%2823%29",
   "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "kurz": "",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-07|auma.de/messen-finden/details",
+  "schluessel": "2027-01-07|startupticker.ch/index.php/en/events/ip-basisworkshop-%2823%29",
   "quellen": [
-   "auma-bau"
+   "startupticker"
   ],
-  "zuerst_gesehen": "2026-11-26",
+  "zuerst_gesehen": "2026-12-29",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "entscheidung": ""
  },
  {
   "titel": "Deadline BaseLaunch",
@@ -618,20 +643,44 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-08|dev.events/conferences/find-a-cofounder-help-or-join-a-tech-startup-317827917",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "IP Workshop: Reading patents made easy",
+  "start": "2027-01-08",
+  "ende": "2027-01-08",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-reading-patents-made-easy-%283%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-08|startupticker.ch/index.php/en/events/ip-workshop-reading-patents-made-easy-%283%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "Preview 2027: YFN Day One: Gemeinsam ins Startup-Jahr 2027",
@@ -659,30 +708,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Surf Expo",
-  "start": "2027-01-08",
-  "ende": "2027-01-08",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=orlando_watersports-and-coastal-lifestyle-tradesho_232123",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-08|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "ZIMZUMFESTIVAL",
   "start": "2027-01-08",
   "ende": "2027-01-08",
@@ -703,30 +728,6 @@
    "messe-augsburg"
   ],
   "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "CES - Consumer Electronics Show",
-  "start": "2027-01-09",
-  "ende": "2027-01-09",
-  "ort": "rld Tech Event",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=las-vegas_ces-consumer-electronics-show_228890",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-09|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
@@ -781,37 +782,13 @@
   "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
  },
  {
-  "titel": "Masterpieces - immersive Licht- und Videoshow",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "llwirkergasse 4, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616229",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616229",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
   "start": "2027-01-10",
   "ende": "2027-01-10",
   "ort": "llwirkergasse 4, Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
+  "url": "https://www.regensburg.de/veranstaltungen/detail/616265",
   "veranstalter": "",
   "kurz": "",
   "methode": "detailseite-text",
@@ -820,36 +797,12 @@
   "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
   "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
+  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616265",
   "quellen": [
    "regensburg-wirtschaft"
   ],
-  "zuerst_gesehen": "2026-12-24",
+  "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Start?Zuschuss!",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
-  "veranstalter": "",
-  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-11-28",
-  "erfasst_als": "bau-2027",
   "entscheidung": ""
  },
  {
@@ -877,28 +830,28 @@
   "entscheidung": ""
  },
  {
-  "titel": "VAKANTIEBEURS",
+  "titel": "Start?Zuschuss!",
   "start": "2027-01-10",
   "ende": "2027-01-10",
-  "ort": "_on",
+  "ort": "",
   "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=utrecht_touristik-und-freizeitmesse_231881",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
   "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
+  "kurz": "Wettbewerb, 25.11.2026 bis 10.01.2027 (Fristende)",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
   "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|auma.de/messen-finden/details",
+  "schluessel": "2027-01-10|techbase.de/news-termine/events-termine/detail/10/1/2027/startzuschuss-3",
   "quellen": [
-   "auma-bau"
+   "techbase-events"
   ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "zuerst_gesehen": "2026-11-28",
+  "erfasst_als": "bau-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Venture Leaders Technology 2027 (Silicon Valley)",
@@ -974,31 +927,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Nordstil Winter",
-  "start": "2027-01-11",
-  "ende": "2027-01-11",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=hamburg_nordstil-winter_229228",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-11|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Tourismus)"
  },
  {
   "titel": "Online-Infoabend im BA Musik- und bewegungsorientierte Soziale Arbeit",
@@ -1282,7 +1211,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kosmetik)"
  },
  {
   "titel": "Davos Catalyst: AI Summit 2027",
@@ -1346,16 +1275,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-12|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbqb",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -1410,6 +1339,30 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "hardware-luzern-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "IP Workshop de base",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "En ligne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-workshop-de-base-%287%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-12|startupticker.ch/index.php/en/events/ip-workshop-de-base-%287%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": "baumetall-workshop-flugzeugmodell-aus-titanzink-2027",
   "entscheidung": ""
  },
  {
@@ -1510,8 +1463,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-15",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "online-infoveranstaltung-zum-waermepumpen-pre-check-2027",
+  "entscheidung": "aufgenommen: online-infoveranstaltung-zum-waermepumpen-pre-check-2027"
  },
  {
   "titel": "PMG Promogift",
@@ -1535,30 +1488,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "PROWINTER",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=bozen_international-trade-show-for-snow-sports-a_232492",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-12|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Qualitätssicherung in automotiven Projekten für Projektmanager",
@@ -1610,8 +1539,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-verm-2027",
+  "entscheidung": "aufgenommen: richtiges-heizen-und-lueften-von-aufenthaltsraeumen-zur-verm-2027"
  },
  {
   "titel": "Ringvorlesung Legal Tech WS 2026/27 - KI auf beiden Seiten des Richtertischs – der Zivilprozess im Zeitalter generierter Schriftsätze",
@@ -2012,30 +1941,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Christmas & Gift Show",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=harrogate_christmas-gift-show_232100",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-13|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
   "start": "2027-01-13",
   "ende": "2027-01-13",
@@ -2244,16 +2149,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-13|dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-event-317845951",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "hardware-luzern-2027",
@@ -2281,7 +2186,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "Veranstaltung: Kritische Perspektiven auf Bildung für nachhaltige Entwicklung: Theoretische Grundlagen und Praxisanwendungen",
@@ -2333,7 +2238,7 @@
   ],
   "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Thema Politik und Gesellschaft)"
  },
  {
   "titel": "Veranstaltung: Verfassungsdebatten: Antike Ursprünge, historische Wirkung, aktuelle Relevanz",
@@ -2357,7 +2262,7 @@
   ],
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen"
  },
  {
   "titel": "Vorstellung des Jahresgutachtens 26/27 des Sachverständigenrates Wirtschaft",
@@ -2531,8 +2436,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "bau-muenchen-gih-messerundgang-2027",
+  "entscheidung": "aufgenommen: bau-muenchen-gih-messerundgang-2027"
  },
  {
   "titel": "Einladung zur Vorstellung des Sammelbandes „Ausnahmezustand\" am 14. Januar 2027",
@@ -2601,8 +2506,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "gih-nrw-stammtisch-regio-treff-aachen-2027",
+  "entscheidung": "aufgenommen: gih-nrw-stammtisch-regio-treff-aachen-2027"
  },
  {
   "titel": "Informationsveranstaltung 1 - Zusatzstudien an der OTH",
@@ -2649,8 +2554,8 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "networking-caf-croissant-2027",
+  "entscheidung": "aufgenommen: networking-caf-croissant-2027"
  },
  {
   "titel": "Neujahrsfrühstück und Fachveranstaltung zur aktuellen gesetzlichen Entwicklung und zur Lebenszyklusberechnung LCA mit ZEBAU und GIH-Nord",
@@ -2674,8 +2579,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027",
+  "entscheidung": "aufgenommen: neujahrsfruehstueck-und-fachveranstaltung-zur-aktuellen-gese-2027"
  },
  {
   "titel": "PARIS INTERNATIONAL DIVE SHOW",
@@ -2698,31 +2603,7 @@
   ],
   "zuerst_gesehen": "2026-12-25",
   "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "PSI",
-  "start": "2027-01-14",
-  "ende": "2027-01-14",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=dusseldorf_psi_229475",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-14|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "entscheidung": "abgelehnt: Publikumsmesse ohne Branchenbezug"
  },
  {
   "titel": "Startup Board Academy Online",
@@ -2795,32 +2676,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "ANFAS Food Product",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=antalya_international-trade-exhibition-for-food-an_230360",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-15|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+  "erfasst_als": "b-neujahrsempfang-anmeldung-fuer-mitglieder-b-2027",
+  "entscheidung": "aufgenommen: b-neujahrsempfang-anmeldung-fuer-mitglieder-b-2027"
  },
  {
   "titel": "About Pop Pre-Session x About Film: Best of Musikvideos – von den 1920er- bis 2000er-Jahren",
@@ -2894,8 +2751,8 @@
    "geb-energieberater"
   ],
   "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "bau-muenchen-gih-messerundgang-2027",
+  "entscheidung": "schon erfasst: bau-muenchen-gih-messerundgang-2027"
  },
  {
   "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
@@ -2972,7 +2829,7 @@
    "dgnb"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
+  "erfasst_als": "bau-2027-talks-tours-world-architects",
   "entscheidung": "schon erfasst: bau-2027"
  },
  {
@@ -3105,6 +2962,30 @@
   "ende": "2027-01-15",
   "ort": "Remote",
   "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/index.php/en/events/ip-practice-costs-and-benefits-of-ip-protection-%281%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-15|startupticker.ch/index.php/en/events/ip-practice-costs-and-benefits-of-ip-protection-%281%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "IP Practice: costs and benefits of IP protection",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Remote",
+  "land": "",
   "online": false,
   "url": "https://www.startupticker.ch/index.php/en/events/ip-practice-costs-and-benefits-of-ip-protection",
   "veranstalter": "",
@@ -3122,6 +3003,32 @@
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
+ },
+ {
+  "titel": "Informationsveranstaltung MSc Entrepreneurship & Business Innovation",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Online",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/informationsveranstaltung-msc-entrepreneurship-business-innovation",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-15|startupticker.ch/en/events/informationsveranstaltung-msc-entrepreneurship-business-innovation",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "JAGEN UND FISCHEN 2027",
@@ -3192,7 +3099,7 @@
    "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": "unternehmertum-incubator-info-session-january-14-2027",
+  "erfasst_als": "online-infoveranstaltung-zum-waermepumpen-pre-check-2027",
   "entscheidung": ""
  },
  {
@@ -3216,7 +3123,7 @@
   ],
   "zuerst_gesehen": "2026-12-26",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse ohne Branchenbezug"
  },
  {
   "titel": "Von Energieausweis bis Gasnetz  Was 2027 auf die Energieberatung zukommt",
@@ -3347,30 +3254,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "INTERLOOK",
-  "start": "2027-01-17",
-  "ende": "2027-01-17",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=dortmund_interlook_229334",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-17|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "SALON DE L'AUTO 2027 - Brussels Expo",
   "start": "2027-01-17",
   "ende": "2027-01-17",
@@ -3416,7 +3299,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Kultur)"
  },
  {
   "titel": "Veranstaltung: Führung durch die Ausstellung HUMAN NATURE",
@@ -3467,30 +3350,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Cool Climate Wine Summit",
-  "start": "2027-01-18",
-  "ende": "2027-01-18",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=kopenhagen_conference-trade-fair-for-winemakers-from_232434",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-18|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-26",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "FAQs zu Aufenthalt und Arbeitserlaubnis",
   "start": "2027-01-18",
   "ende": "2027-01-18",
@@ -3511,7 +3370,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Aufenthaltsrecht)"
  },
  {
   "titel": "Global Innovation Week 2027 Zurich",
@@ -3614,7 +3473,7 @@
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
-  "titel": "#154 AustrianStartups Community Night - Regulated, Not Stuck - Save the Date",
+  "titel": "#154 AustrianStartups Community Night - Regulated, Not Stuck",
   "start": "2027-01-19",
   "ende": "2027-01-19",
   "ort": "Stella-Klein-Löw-Weg 8, 1020 Wien, Austria Stella-Klein-Löw-Weg 8, 1020 Wien, Austria",
@@ -3637,30 +3496,6 @@
   "zuerst_gesehen": "2026-12-16",
   "erfasst_als": "154-austrianstartups-stammtisch-regulated-not-stuck-save-the-2027",
   "entscheidung": "aufgenommen: 154-austrianstartups-stammtisch-regulated-not-stuck-save-the-2027"
- },
- {
-  "titel": "Expo Riva Schuh",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=riva-del-garda_expo-riva-schuh_232017",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-19|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Formex January 2027",
@@ -3721,16 +3556,16 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-01-19|dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbzb",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-21",
   "erfasst_als": null,
@@ -3787,6 +3622,32 @@
   "entscheidung": "aufgenommen: ihk-webinare-startups-und-gruendung-digitalisierung-2027"
  },
  {
+  "titel": "IP Workshop: Can software solutions be patented?",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-can-software-solutions-be-patented-%285%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|startupticker.ch/en/events/ip-workshop-can-software-solutions-be-patented-%285%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Info-Webinar: Fachkräfte gewinnen mit “Transition Bridge – Fachkräfte für die Zukunft”",
   "start": "2027-01-19",
   "ende": "2027-01-19",
@@ -3837,7 +3698,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Gesundheit)"
  },
  {
   "titel": "Offene Sprechstunde Landshut Graduate Center",
@@ -4205,8 +4066,8 @@
    "gentner-events"
   ],
   "zuerst_gesehen": "2026-12-27",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-pla-2027",
+  "entscheidung": "aufgenommen: aufzeichnung-leistungselektronik-fuer-solare-dachanlagen-pla-2027"
  },
  {
   "titel": "Aufzeichnung: Solaranlagen an Trapezblechfassaden montieren",
@@ -4656,17 +4517,17 @@
   "veranstalter": "",
   "kurz": "Startup meetup Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation",
    "Software, KI & Daten"
   ],
   "schluessel": "2027-01-20|dev.events/conferences/launch-your-startup-with-ai-agents-from-idea-to-first-traction-fast-317845898",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-18",
   "erfasst_als": null,
@@ -4801,30 +4662,6 @@
   "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "veranstalter": "",
-  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "baumag-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Patent- und Markensprechtage 2027",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
   "veranstalter": "",
   "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
@@ -4837,6 +4674,30 @@
   "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/patent-markensprechtage-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Patent- und Markensprechtage 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "online via Teams oder in Präsenz in der IHK Regensburg, D.-Martin-Luther-Straße 12, 93047 Regensburg (je nach Termin)",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "veranstalter": "",
+  "kurz": "Kostenlose Beratung zu Patenten, Marken und Designs: Bei den IHK-Sprechtagen 2027 klärt ihr eure Fragen vertraulich mit Patentanwält:innen, online oder vor Ort.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/patent-markensprechtage-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "baumag-2027",
@@ -4874,30 +4735,6 @@
   "ort": "",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "veranstalter": "",
-  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-08",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
-  "start": "2027-01-20",
-  "ende": "2027-01-20",
-  "ort": "",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "veranstalter": "",
   "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
@@ -4910,6 +4747,30 @@
   "schluessel": "2027-01-20|digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-08",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
+ },
+ {
+  "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "veranstalter": "",
+  "kurz": "FRAMED eröffnet das Vernissagenjahr 2027 der TechBase mit einer besonderen Ausstellung von Alessio Farris und Leonie Bechtold. Zwei TechBase-Mitarbeitende zeigen ihre kreativen Seiten: abstrakte Gemälde inspiriert vom Me",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-08",
   "erfasst_als": null,
@@ -5442,6 +5303,30 @@
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
+  "titel": "IP Workshop: Patenting in Life Science",
+  "start": "2027-01-21",
+  "ende": "2027-01-21",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2817%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-21|startupticker.ch/en/events/ip-workshop-patenting-in-life-science-%2817%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Informationsveranstaltung - Zusatzstudium Digital Skills",
   "start": "2027-01-21",
   "ende": "2027-01-21",
@@ -5712,6 +5597,32 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
+  "titel": "IP Workshop: Searching Patents in public databases",
+  "start": "2027-01-22",
+  "ende": "2027-01-22",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2819%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-22|startupticker.ch/en/events/ip-workshop-searching-patents-in-public-databases-%2819%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Informationsveranstaltung: Kofinanzierungsprogramm „Zukunftstechnologien“",
   "start": "2027-01-22",
   "ende": "2027-01-22",
@@ -5910,30 +5821,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Gefährdet leben. Queere Menschen 1933–1945",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622130",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622130",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "Grüne Woche 2027",
   "start": "2027-01-24",
   "ende": "2027-01-24",
@@ -5979,30 +5866,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
-  "titel": "NDWBF - New Delhi World Book Fair",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=new-delhi_ndwbf-new-delhi-world-book-fair_229872",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "7th IEEE Symposium on Joint Communications & Sensing Symposium",
@@ -6053,6 +5916,30 @@
   "zuerst_gesehen": "2026-12-15",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+ },
+ {
+  "titel": "IP Workshop: Searching with The Lens",
+  "start": "2027-01-25",
+  "ende": "2027-01-25",
+  "ort": "Remote",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2812%29",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-25|startupticker.ch/en/events/ip-workshop-searching-with-the-lens-%2812%29",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "January Furniture Show - Day 2",
@@ -6152,8 +6039,8 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-26",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "deep-tech-investor-summit-beyond-the-inflection-point-2027",
+  "entscheidung": "aufgenommen: deep-tech-investor-summit-beyond-the-inflection-point-2027"
  },
  {
   "titel": "Digitale Kaffeepause: Cyber Resilience Act – so bereiten Sie sich vor!",
@@ -6358,8 +6245,8 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
+  "entscheidung": "aufgenommen: 112-treffen-ihk-anwenderclub-energie-klima-2027"
  },
  {
   "titel": "112. Treffen IHK-AnwenderClub „Energie | Klima“",
@@ -6383,32 +6270,8 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "How to start a company",
-  "start": "2027-01-27",
-  "ende": "2027-01-27",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/how-to-start-a-company-%287%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-27|startupticker.ch/en/events/how-to-start-a-company-%287%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "January Furniture Show - Day 4",
@@ -6634,80 +6497,6 @@
   "entscheidung": "aufgenommen: app-vision-27-2027"
  },
  {
-  "titel": "Businessplan Basic",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/index.php/en/events/businessplan-basic-%28170%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|startupticker.ch/index.php/en/events/businessplan-basic-%28170%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
- },
- {
-  "titel": "Connect & Convince: Essential Communication Tools for the Startup Professional",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "FONGIT HQ, Route de la Galaise 34, 6th floor, 1228 Plan-les-Ouates",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-28|startupticker.ch/en/events/connect-convince-essential-communication-tools-for-the-startup-professional",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Deadline EIC STEP Scale Up",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-eic-step-scale-up",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|startupticker.ch/en/events/deadline-eic-step-scale-up",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
- },
- {
   "titel": "Doppel-Meetup: KI Summit Stuttgart x Sustainable Industry 4.0 and IoT Community",
   "start": "2027-01-28",
   "ende": "2027-01-28",
@@ -6839,30 +6628,6 @@
   "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
   "land": "",
   "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "veranstalter": "",
-  "kurz": "TechBase Neujahrsfest 2027",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "budma-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
-  "land": "",
-  "online": true,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "veranstalter": "",
   "kurz": "TechBase Neujahrsfest 2027",
@@ -6875,6 +6640,30 @@
   "schluessel": "2027-01-28|digitale-oberpfalz.de/news-events/termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-22",
+  "erfasst_als": "budma-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "New Year – New Connections: Das TechBase Neujahrsfest 2027",
+  "start": "2027-01-28",
+  "ende": "2027-01-28",
+  "ort": "TechBase Regensburg, Foyer, Franz-Mayer-Straße 1, 93053 Regensburg",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "veranstalter": "",
+  "kurz": "TechBase Neujahrsfest 2027",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-28|techbase.de/news-termine/events-termine/detail/28/1/2027/new-year-new-connections-das-techbase-neujahrsfest-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "budma-2027",
@@ -6907,32 +6696,6 @@
   "entscheidung": "aufgenommen: webinar-gmodg-und-nun-2027"
  },
  {
-  "titel": "Webinar: Hong Kong & Beyond – Growth Opportunities for Swiss Startups",
-  "start": "2027-01-28",
-  "ende": "2027-01-28",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-28|startupticker.ch/en/events/webinar-hong-kong-beyond-growth-opportunities-for-swiss-startups",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
- },
- {
   "titel": "A\\FAIR",
   "start": "2027-01-29",
   "ende": "2027-01-29",
@@ -6955,30 +6718,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Deadline Swiss Economic Award",
-  "start": "2027-01-29",
-  "ende": "2027-01-29",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-swiss-economic-award",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-29|startupticker.ch/en/events/deadline-swiss-economic-award",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
  },
  {
   "titel": "From Learning to Green Careers: Turning Climate Concern into Action",
@@ -7025,8 +6764,8 @@
    "startupverband"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "nice-product-aber-wer-solls-kaufen-sales-session-mit-robert-2027",
+  "entscheidung": "aufgenommen: nice-product-aber-wer-solls-kaufen-sales-session-mit-robert-2027"
  },
  {
   "titel": "Collected Card Show NEC Edition - Day 1",
@@ -7119,82 +6858,6 @@
   "zuerst_gesehen": "2026-11-06",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "Deadline INNOVATION BASEL",
-  "start": "2027-01-31",
-  "ende": "2027-01-31",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-innovation-basel",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-innovation-basel",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
- },
- {
-  "titel": "Deadline Launch Control - Startup Incubator",
-  "start": "2027-01-31",
-  "ende": "2027-01-31",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-launch-control-startup-incubator",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-launch-control-startup-incubator",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-18",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
- },
- {
-  "titel": "Deadline World Economic Forum Technology Pioneers",
-  "start": "2027-01-31",
-  "ende": "2027-01-31",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-world-economic-forum-tech-pioneers",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-31|startupticker.ch/en/events/deadline-world-economic-forum-tech-pioneers",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-17",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist ohne Veranstaltungsangaben"
  },
  {
   "titel": "National Running Show 2027 - Day 2",
@@ -7339,7 +7002,7 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
@@ -7365,8 +7028,8 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
+  "entscheidung": "aufgenommen: online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027"
  },
  {
   "titel": "Online-Infoabend zum berufsbegleitenden Master Leitung und Kommunikationsmanagement (M.A.)",
@@ -7389,7 +7052,7 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-12-03",
-  "erfasst_als": null,
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
   "entscheidung": "abgelehnt: Studien-Informationsveranstaltung"
  },
  {
@@ -7560,7 +7223,7 @@
    "hs-landshut"
   ],
   "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
@@ -7631,7 +7294,7 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": null,
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
@@ -7655,34 +7318,8 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": null,
+  "erfasst_als": "online-infoabend-zum-berufsbegleitenden-hochschulzertifikat-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Tiger der TechBase – Winter 2027",
-  "start": "2027-02-03",
-  "ende": "2027-02-03",
-  "ort": "",
-  "land": "",
-  "online": true,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "veranstalter": "",
-  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-07",
-  "erfasst_als": "bouwbeurs-2027",
-  "entscheidung": ""
  },
  {
   "titel": "Tiger der TechBase – Winter 2027",
@@ -7705,6 +7342,32 @@
   "schluessel": "2027-02-03|digitale-oberpfalz.de/news-events/termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
   "quellen": [
    "dgo-termine"
+  ],
+  "zuerst_gesehen": "2026-12-07",
+  "erfasst_als": "bouwbeurs-2027",
+  "entscheidung": ""
+ },
+ {
+  "titel": "Tiger der TechBase – Winter 2027",
+  "start": "2027-02-03",
+  "ende": "2027-02-03",
+  "ort": "",
+  "land": "",
+  "online": true,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "veranstalter": "",
+  "kurz": "Am 3. Feburar 2027 pitchen in der TechBase wieder sechs Start-ups vor einer erfahrenen Jury und großem Publikum.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-03|techbase.de/news-termine/events-termine/detail/3/2/2027/tiger-der-techbase-winter-2027",
+  "quellen": [
+   "techbase-events"
   ],
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": "bouwbeurs-2027",
@@ -7758,8 +7421,8 @@
    "bayern-innovativ"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027",
+  "entscheidung": "aufgenommen: co-transportinfrastruktur-in-bayern-einblicke-in-die-planung-2027"
  },
  {
   "titel": "Digitaler Partnerstammtisch Partnernetzwerk Gesundheit Februar 2027",
@@ -7810,8 +7473,8 @@
    "baystartup"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "founders-circle-next-gen-industrial-tech-2027",
+  "entscheidung": "aufgenommen: founders-circle-next-gen-industrial-tech-2027"
  },
  {
   "titel": "MOMAD",
@@ -7885,7 +7548,7 @@
    "messe-berlin"
   ],
   "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
+  "erfasst_als": "techarena-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
@@ -8218,8 +7881,8 @@
    "baystartup"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
+  "entscheidung": "aufgenommen: ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027"
  },
  {
   "titel": "Spring Fair - Day 4",
@@ -8312,32 +7975,8 @@
    "business-upper-austria"
   ],
   "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
-  "titel": "Business Creation Engineering",
-  "start": "2027-02-13",
-  "ende": "2027-02-13",
-  "ort": "startup space, Wiesenstrasse 10A, 8952 Schlieren",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/business-creation-engineering-%2855%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-engineering-%2855%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+  "erfasst_als": "das-1x1-der-eu-foerderungen-2027",
+  "entscheidung": "aufgenommen: das-1x1-der-eu-foerderungen-2027"
  },
  {
   "titel": "Business Creation ICT",
@@ -8362,30 +8001,6 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "Business Creation ICT",
-  "start": "2027-02-13",
-  "ende": "2027-02-13",
-  "ort": "Unlimitrust, Lausanne",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/business-creation-ict-%2887%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-02-13|startupticker.ch/en/events/business-creation-ict-%2887%29",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Businessplan Basic",
@@ -8433,7 +8048,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Einsteigerkurs ohne Branchenbezug"
  },
  {
   "titel": "De l’innovation locale aux marchés internationaux",
@@ -8510,28 +8125,27 @@
   "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
-  "titel": "Introduction to trademark protection",
+  "titel": "JAPAN WEEKEND MADRID",
   "start": "2027-02-13",
-  "ende": "2027-02-13",
-  "ort": "Online",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
+  "ende": "2027-02-14",
+  "ort": "IFEMA, Madrid",
+  "land": "ES",
+  "online": false,
+  "url": "https://www.ifema.es/japan-weekend-madrid",
+  "veranstalter": "IFEMA MADRID",
+  "kurz": "Manga, Anime and Japanese Culture Fair",
+  "methode": "json-ld",
+  "quelle_id": "messe-ifema",
+  "quelle_name": "IFEMA Madrid – Messekalender",
+  "region_hinweis": "Europa",
   "branchen_vorschlag": [],
-  "schluessel": "2027-02-13|startupticker.ch/en/events/introduction-to-trademark-protection-%2829%29",
+  "schluessel": "2027-02-13|ifema.es/japan-weekend-madrid",
   "quellen": [
-   "startupticker"
+   "messe-ifema"
   ],
-  "zuerst_gesehen": "2026-12-16",
+  "zuerst_gesehen": "2026-12-29",
   "erfasst_als": null,
-  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
+  "entscheidung": ""
  },
  {
   "titel": "TRYKA Birmingham 2027 - Day 1",
@@ -9101,7 +8715,7 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "ihk-energie-und-ressourcen-scouts-qualifizierung-fuer-auszub-2027",
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": "abgelehnt: Doppelmeldung über Übersichtsseite"
  },
  {
@@ -9488,7 +9102,7 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "energiemanager-training-ihk-european-energymanager-2027",
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": "abgelehnt: Doppelmeldung über Übersichtsseite"
  },
  {
@@ -10269,7 +9883,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizintechnik)"
  },
  {
   "titel": "HIP - Horeca Profesional Expo",
@@ -10314,7 +9928,7 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "grindtec-2027",
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": ""
  },
  {
@@ -10498,30 +10112,6 @@
   "ort": "",
   "land": "",
   "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "veranstalter": "",
-  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-12-19",
-  "erfasst_als": "spaetschicht-goes-ikea-2027",
-  "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
- },
- {
-  "titel": "Spätschicht goes Ikea",
-  "start": "2027-03-03",
-  "ende": "2027-03-03",
-  "ort": "",
-  "land": "",
-  "online": false,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/3/3/2027/spaetschicht-ikea",
   "veranstalter": "",
   "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
@@ -10538,6 +10128,30 @@
   "zuerst_gesehen": "2026-12-19",
   "erfasst_als": "spaetschicht-goes-ikea-2027",
   "entscheidung": "aufgenommen: spaetschicht-goes-ikea-2027"
+ },
+ {
+  "titel": "Spätschicht goes Ikea",
+  "start": "2027-03-03",
+  "ende": "2027-03-03",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "veranstalter": "",
+  "kurz": "Unser erster DGO-Netzwerkfeierabend findet im Möbelhaus IKEA in Regensburg statt. Das genaue Programm folgt in Kürze.",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-03|techbase.de/news-termine/events-termine/detail/3/3/2027/spaetschicht-ikea",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-19",
+  "erfasst_als": "spaetschicht-goes-ikea-2027",
+  "entscheidung": "schon erfasst: spaetschicht-goes-ikea-2027"
  },
  {
   "titel": "32. Leipziger Fachseminar",
@@ -10613,30 +10227,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
-  "titel": "AIMEXPO",
-  "start": "2027-03-05",
-  "ende": "2027-03-05",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=anaheim_american-international-motorcycle-expo_232525",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-05|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
   "titel": "Crufts 2027 - Day 2",
   "start": "2027-03-05",
   "ende": "2027-03-05",
@@ -10680,8 +10270,8 @@
    "startupverband"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "trade-secrets-safe-vertraege-die-dein-know-how-schuetzen-2027",
+  "entscheidung": "aufgenommen: trade-secrets-safe-vertraege-die-dein-know-how-schuetzen-2027"
  },
  {
   "titel": "Coffee Fest",
@@ -10971,7 +10561,7 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "h2-forum-2027",
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": ""
  },
  {
@@ -11277,8 +10867,8 @@
    "unternehmertum"
   ],
   "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "from-idea-to-impact-explore-emerging-ventures-2027",
+  "entscheidung": "aufgenommen: from-idea-to-impact-explore-emerging-ventures-2027"
  },
  {
   "titel": "Funding Insights 2027",
@@ -12217,30 +11807,6 @@
   "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
   "land": "",
   "online": false,
-  "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "veranstalter": "",
-  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "techbase-events",
-  "quelle_name": "TechBase Regensburg – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-16|techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
-  "quellen": [
-   "techbase-events"
-  ],
-  "zuerst_gesehen": "2026-11-06",
-  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Seminar: Von der Idee zum Produkt",
-  "start": "2027-03-16",
-  "ende": "2027-03-16",
-  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
-  "land": "",
-  "online": false,
   "url": "https://www.digitale-oberpfalz.de/news-events/termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
   "veranstalter": "",
   "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
@@ -12257,6 +11823,30 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
   "entscheidung": "aufgenommen: seminar-von-der-idee-zum-produkt-2027"
+ },
+ {
+  "titel": "Seminar: Von der Idee zum Produkt",
+  "start": "2027-03-16",
+  "ende": "2027-03-16",
+  "ort": "Landratsamt Regensburg, Großer Sitzungssaal, Altmühlstraße 3, 93059 Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "veranstalter": "",
+  "kurz": "Starte erfolgreich in die Selbstständigkeit: Grundlagen zu Businessplan, Formalien & Förderung beim Seminar 1 der UnternehmerSchule. Jetzt anmelden!",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "techbase-events",
+  "quelle_name": "TechBase Regensburg – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-03-16|techbase.de/news-termine/events-termine/detail/16/3/2027/seminar-von-der-idee-zum-produkt",
+  "quellen": [
+   "techbase-events"
+  ],
+  "zuerst_gesehen": "2026-11-06",
+  "erfasst_als": "seminar-von-der-idee-zum-produkt-2027",
+  "entscheidung": ""
  },
  {
   "titel": "UnternehmerSchule Regensburg",
@@ -13111,7 +12701,7 @@
    "ihk-nuernberg"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "workshop-nachhaltige-batterietechnik-2027",
+  "erfasst_als": "112-treffen-ihk-anwenderclub-energie-klima-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
@@ -13162,30 +12752,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
- },
- {
-  "titel": "IEE",
-  "start": "2027-03-24",
-  "ende": "2027-03-24",
-  "ort": "_on",
-  "land": "",
-  "online": false,
-  "url": "https://www.auma.de/messen-finden/details/?tfd=bagdad_internationale-energieausstellung-und-konf_230181",
-  "veranstalter": "",
-  "kurz": "Der AUMA stärkt die Messewirtschaft und unterstützt Sie beim Ausstellen. Ob Informationen zur Messeplanung oder zum Messeauftritt – wir vertreten die Interessen von Ausstellern, Veranstaltern, Serviceunternehmen und Besu",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "auma-bau",
-  "quelle_name": "AUMA Messedatenbank – Messen finden",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-03-24|auma.de/messen-finden/details",
-  "quellen": [
-   "auma-bau"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Innovation Coffee mit Neue Materialien Bayreuth GmbH",
@@ -13508,7 +13074,7 @@
   ],
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Konzert)"
  },
  {
   "titel": "Battery Business & Development Forum 2027",
@@ -15549,7 +15115,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
   "titel": "DDG Diabetes Kongress 2027",
@@ -15596,7 +15162,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
   "titel": "MAZ Oldtimertage",
@@ -15643,7 +15209,7 @@
   ],
   "zuerst_gesehen": "2026-12-24",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
   "titel": "38. Control",
@@ -15976,16 +15542,16 @@
   "veranstalter": "",
   "kurz": "Startup masterclass Online",
   "methode": "json-ld",
-  "quelle_id": "dev-events-at",
-  "quelle_name": "dev.events – Start-up-Meetups Österreich",
-  "region_hinweis": "Österreich",
+  "quelle_id": "dev-events-de",
+  "quelle_name": "dev.events – Start-up-Meetups Deutschland",
+  "region_hinweis": "Deutschland",
   "branchen_vorschlag": [
    "Gründung & Innovation"
   ],
   "schluessel": "2027-05-20|dev.events/conferences/principal-developer-online-5-2022",
   "quellen": [
-   "dev-events-at",
-   "dev-events-de"
+   "dev-events-de",
+   "dev-events-at"
   ],
   "zuerst_gesehen": "2026-12-01",
   "erfasst_als": null,
@@ -16315,7 +15881,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
   "titel": "Mary Jane Berlin",
@@ -16362,7 +15928,7 @@
   ],
   "zuerst_gesehen": "2026-12-23",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: Publikumsmesse"
  },
  {
   "titel": "Automechanika Birmingham - Day 1",
@@ -17722,7 +17288,7 @@
   ],
   "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizin)"
  },
  {
   "titel": "ESHRE 43rd Annual Meeting 2027",
@@ -17745,7 +17311,7 @@
   ],
   "zuerst_gesehen": "2026-12-17",
   "erfasst_als": null,
-  "entscheidung": ""
+  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizin)"
  },
  {
   "titel": "Smart Health Asia 2027",
@@ -18228,7 +17794,7 @@
    "messe-berlin"
   ],
   "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "iaa-mobility-2027",
+  "erfasst_als": "sensorik-summer-school-2027",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
@@ -18644,8 +18210,8 @@
    "solarplaza-events"
   ],
   "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "solarplaza-summit-nordics-pv-storage-2027",
+  "entscheidung": "aufgenommen: solarplaza-summit-nordics-pv-storage-2027"
  },
  {
   "titel": "next.app devcon Berlin 2027",
@@ -18840,8 +18406,8 @@
    "solarplaza-events"
   ],
   "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "solarplaza-summit-bulgaria-2027",
+  "entscheidung": "aufgenommen: solarplaza-summit-bulgaria-2027"
  },
  {
   "titel": "Boot Camping Fahrrad 2027",
@@ -19202,8 +18768,8 @@
    "messe-ptak-warsaw"
   ],
   "zuerst_gesehen": "2026-12-26",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "international-contract-fair-for-interior-design-industry-war-2027",
+  "entscheidung": "aufgenommen: international-contract-fair-for-interior-design-industry-war-2027"
  },
  {
   "titel": "OFF-GRID Expo + Conference 2027",
@@ -20214,8 +19780,8 @@
    "ectp-events"
   ],
   "zuerst_gesehen": "2026-12-16",
-  "erfasst_als": null,
-  "entscheidung": ""
+  "erfasst_als": "tra-2028-transport-research-arena-milan-2028",
+  "entscheidung": "aufgenommen: tra-2028-transport-research-arena-milan-2028"
  },
  {
   "titel": "09. Stanztec",

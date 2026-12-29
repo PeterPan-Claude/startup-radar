@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-28",
+ "abgerufen": "2026-12-29",
  "koepfe": [
   "Top Beiträge",
-  "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
-  "Hier landeten einst Jumbojets, jetzt entsteht eine Milliardenstadt am Mittelmeer",
-  "Ägypten pumpt einen neuen Nil durch die Wüste, doch das Wasser wird zum Problem",
-  "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
-  "50 m hoch, 36 m breit: Norwegens gigantischer Schiffstunnel steht vor dem Baustart",
+  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+  "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
+  "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
+  "Sparkassen-Einbruch in Gelsenkirchen: Warum massive Tresorwände allein nicht genügen",
+  "Altermagnetismus: Die ungewöhnliche Kraft hinter den Speicherchips von morgen",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
-  "Hier landeten einst Jumbojets, jetzt entsteht eine Milliardenstadt am Mittelmeer",
-  "Ägypten pumpt einen neuen Nil durch die Wüste, doch das Wasser wird zum Problem",
-  "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
+  "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+  "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
+  "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
+  "Sparkassen-Einbruch in Gelsenkirchen: Warum massive Tresorwände allein nicht genügen",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,13 +59,13 @@
    "extern": false
   },
   {
-   "text": "Mobilität",
-   "url": "https://www.ingenieur.de/mobilitaet/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
-   "url": "https://www.ingenieur.de/big-boy-4014-so-funktioniert-die-groesste-aktive-dampflok-der-welz-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
    "extern": false
   },
   {
@@ -74,28 +74,18 @@
    "extern": false
   },
   {
-   "text": "Hier landeten einst Jumbojets, jetzt entsteht eine Milliardenstadt am Mittelmeer",
-   "url": "https://www.ingenieur.de/hier-landeten-einst-jumbojets-jetzt-entsteht-eine-milliardenstadt-am-mittelmeer-8060e626-2177-4538-b563-7cdab8661f34/",
+   "text": "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
+   "url": "https://www.ingenieur.de/strassen-aus-dem-werk-diese-bauweise-koennte-uns-lange-baustellen-ersparen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
    "extern": false
   },
   {
-   "text": "Umwelt",
-   "url": "https://www.ingenieur.de/umwelt/",
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
    "extern": false
   },
   {
-   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch das Wasser wird zum Problem",
-   "url": "https://www.ingenieur.de/aegypten-pumpt-einen-neuen-nil-durch-die-wueste-doch-ein-kanal-stoesst-an-seine-grenzen-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
-   "extern": false
-  },
-  {
-   "text": "Luft- & Raumfahrt",
-   "url": "https://www.ingenieur.de/luft-raumfahrt/",
-   "extern": false
-  },
-  {
-   "text": "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
-   "url": "https://www.ingenieur.de/fp-7-was-ueber-die-neue-ballistische-raketer-der-ukraine-bekannt-ist-361bd6a5-7cd9-494d-a068-9b357970e7ba/",
+   "text": "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
+   "url": "https://www.ingenieur.de/50-jahre-hoai-organisiert-deutschland-seine-bauprojekte-falsch-ab388d7e-b84e-45c7-8d99-f9cae80052d2/",
    "extern": false
   },
   {
@@ -104,8 +94,18 @@
    "extern": false
   },
   {
-   "text": "50 m hoch, 36 m breit: Norwegens gigantischer Schiffstunnel steht vor dem Baustart",
-   "url": "https://www.ingenieur.de/50-m-hoch-36-m-breit-norwegens-gigantischer-schiffstunnel-steht-vor-dem-baustart-c00cf04c-ceb5-4596-87a2-1170a9d07656/",
+   "text": "Sparkassen-Einbruch in Gelsenkirchen: Warum massive Tresorwände allein nicht genügen",
+   "url": "https://www.ingenieur.de/sparkassen-einbruch-in-gelsenkirchen-warum-massive-tresorwaende-allein-nicht-genuegen-ac4f11c7-10dc-4587-8e16-efa1f767ec6b/",
+   "extern": false
+  },
+  {
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
+   "extern": false
+  },
+  {
+   "text": "Altermagnetismus: Die ungewöhnliche Kraft hinter den Speicherchips von morgen",
+   "url": "https://www.ingenieur.de/verdrehte-kristalle-erzeugen-ungewoehnlichen-magnetismus-was-altermagnetismus-besonders-macht-1cfaea47-48e9-4ddb-bc47-a79eb84f4ae6/",
    "extern": false
   },
   {
@@ -314,13 +314,13 @@
    "extern": false
   },
   {
-   "text": "Mobilität",
-   "url": "https://www.ingenieur.de/mobilitaet/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "Big Boy 4014 – so funktioniert die größte aktive Dampflok der Welt",
-   "url": "https://www.ingenieur.de/big-boy-4014-so-funktioniert-die-groesste-aktive-dampflok-der-welz-c938dd01-4da5-4c7e-8c5e-3dcc6bfbbe07/",
+   "text": "Hauseinsturz in Leverkusen: Was bisher bekannt ist",
+   "url": "https://www.ingenieur.de/hauseinsturz-in-leverkusen-was-bisher-bekannt-ist-22706a20-aee4-47ef-9bc4-bea20d54e02a/",
    "extern": false
   },
   {
@@ -329,28 +329,28 @@
    "extern": false
   },
   {
-   "text": "Hier landeten einst Jumbojets, jetzt entsteht eine Milliardenstadt am Mittelmeer",
-   "url": "https://www.ingenieur.de/hier-landeten-einst-jumbojets-jetzt-entsteht-eine-milliardenstadt-am-mittelmeer-8060e626-2177-4538-b563-7cdab8661f34/",
+   "text": "Straßen aus dem Werk: Diese Bauweise könnte uns lange Baustellen ersparen",
+   "url": "https://www.ingenieur.de/strassen-aus-dem-werk-diese-bauweise-koennte-uns-lange-baustellen-ersparen-83afbdfa-7e8b-4e2d-bee2-051ae73d8bb5/",
    "extern": false
   },
   {
-   "text": "Umwelt",
-   "url": "https://www.ingenieur.de/umwelt/",
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
    "extern": false
   },
   {
-   "text": "Ägypten pumpt einen neuen Nil durch die Wüste, doch das Wasser wird zum Problem",
-   "url": "https://www.ingenieur.de/aegypten-pumpt-einen-neuen-nil-durch-die-wueste-doch-ein-kanal-stoesst-an-seine-grenzen-4b28501d-3f99-4d44-94ab-9f8bf0585020/",
+   "text": "50 Jahre HOAI: Organisiert Deutschland seine Bauprojekte falsch?",
+   "url": "https://www.ingenieur.de/50-jahre-hoai-organisiert-deutschland-seine-bauprojekte-falsch-ab388d7e-b84e-45c7-8d99-f9cae80052d2/",
    "extern": false
   },
   {
-   "text": "Luft- & Raumfahrt",
-   "url": "https://www.ingenieur.de/luft-raumfahrt/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "FP-7: Was über die neue ballistische Rakete der Ukraine bekannt ist",
-   "url": "https://www.ingenieur.de/fp-7-was-ueber-die-neue-ballistische-raketer-der-ukraine-bekannt-ist-361bd6a5-7cd9-494d-a068-9b357970e7ba/",
+   "text": "Sparkassen-Einbruch in Gelsenkirchen: Warum massive Tresorwände allein nicht genügen",
+   "url": "https://www.ingenieur.de/sparkassen-einbruch-in-gelsenkirchen-warum-massive-tresorwaende-allein-nicht-genuegen-ac4f11c7-10dc-4587-8e16-efa1f767ec6b/",
    "extern": false
   },
   {
@@ -399,13 +399,23 @@
    "extern": false
   },
   {
-   "text": "Bundesamt für Bauwesen und Raumordnung",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
+   "text": "SCHOTT AG",
+   "url": "https://www.ingenieur.de/firmenprofile/schott-ag/",
    "extern": false
   },
   {
-   "text": "businessAD",
-   "url": "https://www.ingenieur.de/firmenprofile/businessad/",
+   "text": "Region Mainfranken GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Covestro Deutschland AG",
+   "url": "https://www.ingenieur.de/firmenprofile/covestro-deutschland-ag/",
+   "extern": false
+  },
+  {
+   "text": "STILL GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/still-gmbh/",
    "extern": false
   },
   {
@@ -414,48 +424,38 @@
    "extern": false
   },
   {
-   "text": "Agentur Junges Herz",
-   "url": "https://www.ingenieur.de/firmenprofile/agentur-junges-herz/",
+   "text": "Neugart GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/neugart-gmbh/",
    "extern": false
   },
   {
-   "text": "eMoSys GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/emosys-gmbh/",
+   "text": "Fernstraßen-Bundesamt",
+   "url": "https://www.ingenieur.de/firmenprofile/fernstrassen-bundesamt/",
    "extern": false
   },
   {
-   "text": "Knorr-Bremse AG",
-   "url": "https://www.ingenieur.de/firmenprofile/knorr-bremse-ag/",
+   "text": "Bürkert Fluid Control Systems",
+   "url": "https://www.ingenieur.de/firmenprofile/buerkert-fluid-control-systems/",
    "extern": false
   },
   {
-   "text": "Rhein-Neckar-Verkehr GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/rhein-neckar-verkehr-gmbh/",
+   "text": "it’s OWL – Intelligente Technische Systeme OstWestfalenLippe",
+   "url": "https://www.ingenieur.de/firmenprofile/its-owl-intelligente-technische-systeme-ostwestfalenlippe/",
    "extern": false
   },
   {
-   "text": "Hengst SE",
-   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
+   "text": "TenneT TSO GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/tennet-tso-gmbh/",
    "extern": false
   },
   {
-   "text": "Akkodis",
-   "url": "https://www.ingenieur.de/firmenprofile/akkodis/",
+   "text": "ZEISS",
+   "url": "https://www.ingenieur.de/firmenprofile/zeiss/",
    "extern": false
   },
   {
-   "text": "ALTANA AG",
-   "url": "https://www.ingenieur.de/firmenprofile/altana-ag/",
-   "extern": false
-  },
-  {
-   "text": "SKF Deutschland",
-   "url": "https://www.ingenieur.de/firmenprofile/skf-deutschland/",
-   "extern": false
-  },
-  {
-   "text": "Phoenix Contact GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/phoenix-contact-gmbh-co-kg/",
+   "text": "HENSOLDT",
+   "url": "https://www.ingenieur.de/firmenprofile/hensoldt/",
    "extern": false
   }
  ],

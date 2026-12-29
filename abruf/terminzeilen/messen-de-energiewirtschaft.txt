@@ -1,4 +1,4 @@
-# messen.de – Messekalender Energiewirtschaft – https://www.messen.de/de/1048/branche/energiewirtschaft – abgerufen 2026-12-28
+# messen.de – Messekalender Energiewirtschaft – https://www.messen.de/de/1048/branche/energiewirtschaft – abgerufen 2026-12-29
 TicketsStandanfrage | Termin:08.01.2027 – 10.01.2027 | Ort:Essen, Messe Essen
 Weltleitmesse für Architektur, Materialien und Systeme | Termin:11.01.2027 – 15.01.2027 | Ort:München, Messe München
 TicketsStandanfrage | Termin:12.01.2027 – 14.01.2027 | Ort:Rheda-Wiedenbrück, A2 Forum
@@ -190,3 +190,4 @@ Fachmesse für Sanitär, Heizung, Klima und Elektro | Termin:21.03.2028 – 24.0
 Fachmesse für digitale Lösungen in der Baubranche | Termin:21.03.2028 – 23.03.2028 | Ort:Köln, Köln Messe
 Fachveranstaltung zu den Themen Wärme, Kälte und Kraft-Wärmekopplung (KWK) | Termin:25.04.2028 – 26.04.2028 | Ort:Kassel, Kongress Palais Kassel
 Der Branchentreffpunkt der Schweizer Stromwirtschaft | Termin:16.05.2028 – 18.05.2028 | Ort:Zürich, Messezentrum Zürich
+Begeisterung für Technik | Termin:01.07.2028 – 09.07.2028 | Ort:Hannover, Messegelände Hannover

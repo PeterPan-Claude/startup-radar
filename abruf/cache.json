@@ -7541,7 +7541,7 @@
   "v": 2
  },
  "https://www.auma.de/messen-finden/details/?tfd=hongkong_hktdc-hong-kong-baby-products-fair_230869": {
-  "geholt": "2026-12-01",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "HKTDC Hong Kong Baby Products Fair",
@@ -55527,7 +55527,7 @@
   "v": 2
  },
  "https://www.gruenderkueche.de/news/events/termin-highlights-fuer-startups-und-gruendende-vom-30-november-bis-6-dezember-2026/": {
-  "geholt": "2026-12-15",
+  "geholt": "2026-12-30",
   "zeilen": []
  },
  "https://www.intersolar.de/konferenz/call-for-abstracts?ref=m5f53a666f3a2cb2fee160554-s648b1d3a246f8c29905bc943-t1796048576-c1a90b480": {
@@ -57258,7 +57258,7 @@
   "v": 2
  },
  "https://www.thenec.co.uk/events/pokémon-regional-championships-birmingham/": {
-  "geholt": "2026-12-29",
+  "geholt": "2026-12-30",
   "events": [],
   "fehler": "UnicodeEncodeError"
  },
@@ -61108,10 +61108,10 @@
   "v": 2
  },
  "https://www.digitale-oberpfalz.de/news-events/termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
-    "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+    "titel": "Vernissage: FRAMED – Was der Rahmen [nicht] zeigt",
     "start": "2027-01-20",
     "ende": "2027-01-20",
     "ort": "",
@@ -61138,10 +61138,10 @@
   "v": 2
  },
  "https://www.techbase.de/news-termine/events-termine/detail/20/1/2027/vernissage-framed-was-der-rahmen-nicht-zeigt": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
-    "titel": "VERNISSAGE: FRAMED – WAS DER RAHMEN [NICHT] ZEIGT",
+    "titel": "Vernissage: FRAMED – Was der Rahmen [nicht] zeigt",
     "start": "2027-01-20",
     "ende": "2027-01-20",
     "ort": "",
@@ -61203,7 +61203,7 @@
   "v": 2
  },
  "https://www.haw-landshut.de/veranstaltungen?tx_calendarizepheenetz_fecalendarizepheenetz%5Baction%5D=show&tx_calendarizepheenetz_fecalendarizepheenetz%5Bcontroller%5D=Calendar&tx_calendarizepheenetz_fecalendarizepheenetz%5Bdate%5D=2027-01-20&tx_calendarizepheenetz_fecalendarizepheenetz%5Bslug%5D=vaetercampus-lagerfeuer&cHash=1c2a90af436775fa325a5b76b48f9fff": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "VäterCampus - Lagerfeuer",
@@ -61273,7 +61273,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-c640b605d83c44c5aa7392b25a4e558d?no_cache=1": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
@@ -61288,7 +61288,7 @@
   "v": 2
  },
  "https://www.baystartup.de/termine/detailview/event-64622d195d3c44f1808d0fa6d052d660?no_cache=1": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
@@ -61308,7 +61308,7 @@
   "v": 2
  },
  "https://www.tum-venture-labs.de/events/from-lab-to-market-challenge-2027/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "From Lab to Market Challenge 2027",
@@ -61412,7 +61412,7 @@
   "v": 2
  },
  "https://messe-muenchen.de/de/veranstaltungen/bau/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "BAU 2027",
@@ -61445,7 +61445,7 @@
   "v": 2
  },
  "https://messe-muenchen.de/de/veranstaltungen/hochzeitstage/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "HOCHZEITSTAGE 2027",
@@ -61475,7 +61475,7 @@
   "v": 2
  },
  "https://messe-muenchen.de/de/veranstaltungen/opti/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "opti 2027",
@@ -61505,7 +61505,7 @@
   "v": 2
  },
  "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/dropzonexpo-2027": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "DROPZONEXPO",
@@ -61516,15 +61516,13 @@
     "online": false,
     "url": "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/dropzonexpo-2027",
     "veranstalter": "",
-    "kurz": "Business. Networking. Deals. The industry meets to shape the future.",
+    "kurz": "Brand Experience Expovention \nfor Streetwear, Fashion & Urban Culture",
     "methode": "detailseite-text",
     "datum_aus_text": true,
     "quelle_id": "messe-berlin",
     "quelle_name": "Messe Berlin – Veranstaltungen",
     "region_hinweis": "Deutschland",
-    "branchen_vorschlag": [
-     "Industrie & Fertigung"
-    ],
+    "branchen_vorschlag": [],
     "schluessel": "2027-07-04|messe-berlin.de/de/veranstaltungen/veranstaltungskalender/dropzonexpo-2027",
     "quellen": [
      "messe-berlin"
@@ -61537,7 +61535,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/index.php/en/events/ip-practice-costs-and-benefits-of-ip-protection": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "IP Practice: costs and benefits of IP protection",
@@ -61545,7 +61543,7 @@
     "ende": "2027-01-15",
     "ort": "Remote",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/index.php/en/events/ip-practice-costs-and-benefits-of-ip-protection",
     "veranstalter": "",
     "kurz": "",
@@ -61567,7 +61565,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/deadline-perl-prix-entreprendre-region-lausanne": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Deadline PERL – Prix Entreprendre Région Lausanne",
@@ -61575,7 +61573,7 @@
     "ende": "2027-01-15",
     "ort": "Startup Camp India",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/en/events/deadline-perl-prix-entreprendre-region-lausanne",
     "veranstalter": "",
     "kurz": "",
@@ -61597,7 +61595,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/deadline-social-business-innovation-lab": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Deadline Social Business Innovation Lab",
@@ -61605,7 +61603,7 @@
     "ende": "2027-01-15",
     "ort": "Startup Camp India",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/en/events/deadline-social-business-innovation-lab",
     "veranstalter": "",
     "kurz": "",
@@ -61629,7 +61627,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/index.php/en/events/deadline-startfeld-diamant": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Deadline Startfeld Diamant",
@@ -61637,7 +61635,7 @@
     "ende": "2027-01-17",
     "ort": "Startup Camp India",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/index.php/en/events/deadline-startfeld-diamant",
     "veranstalter": "",
     "kurz": "",
@@ -61659,7 +61657,7 @@
   "v": 2
  },
  "https://www.startupticker.ch/en/events/global-innovation-week-2027-zurich": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Global Innovation Week 2027 Zurich",
@@ -61667,7 +61665,7 @@
     "ende": "2027-01-18",
     "ort": "Zurich: The Circle, Zurich Airport (18 Jan) and University of Zurich (22 Jan)",
     "land": "",
-    "online": false,
+    "online": true,
     "url": "https://www.startupticker.ch/en/events/global-innovation-week-2027-zurich",
     "veranstalter": "",
     "kurz": "",
@@ -61691,7 +61689,7 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-gesundheitliche-wirkungen-hochfrequenter-elektromagnetischer-felder-kooperation-mit": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Aufzeichnung: Gesundheitliche Wirkungen hochfrequenter elektromagnetischer Felder (in Kooperation mit der DGAUM)",
@@ -61721,13 +61719,13 @@
   "v": 2
  },
  "https://events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [
    {
     "titel": "Aufzeichnung: Wärmebrücken am Fensteranschluss",
-    "start": "2026-12-09",
-    "ende": "2026-12-09",
-    "ort": "",
+    "start": "2027-01-12",
+    "ende": "2027-01-12",
+    "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
     "land": "",
     "online": true,
     "url": "https://events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
@@ -61741,11 +61739,11 @@
     "branchen_vorschlag": [
      "Dach & Gebäudehülle"
     ],
-    "schluessel": "2026-12-09|events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
+    "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
     "quellen": [
      "gentner-events"
     ],
-    "zuerst_gesehen": "2026-12-08",
+    "zuerst_gesehen": "2026-12-30",
     "erfasst_als": null,
     "entscheidung": ""
    }
@@ -61786,22 +61784,49 @@
   "v": 2
  },
  "https://www.viparis.com/en/news-events/events/hyvolution-paris-1": {
-  "geholt": "2026-12-08",
-  "events": [],
+  "geholt": "2026-12-30",
+  "events": [
+   {
+    "titel": "HYVOLUTION PARIS",
+    "start": "2027-01-19",
+    "ende": "2027-01-21",
+    "ort": "Paris Expo Porte de Versailles, Paris",
+    "land": "FR",
+    "online": false,
+    "url": "https://www.viparis.com/en/news-events/events/hyvolution-paris-1",
+    "veranstalter": "",
+    "kurz": "Hyvolution Paris is the leading international event dedicated to hydrogen. It brings together the entire hydrogen value chain—including industrial companies...",
+    "methode": "json-ld",
+    "quelle_id": "messe-viparis",
+    "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+    "region_hinweis": "Europa",
+    "branchen_vorschlag": [
+     "Energie & Solar",
+     "Software, KI & Daten"
+    ],
+    "schluessel": "2027-01-19|viparis.com/en/news-events/events/hyvolution-paris-1",
+    "quellen": [
+     "messe-viparis"
+    ],
+    "zuerst_gesehen": "2026-12-30",
+    "erfasst_als": "hyvolution-paris-2027",
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  },
  "https://www.rai.nl/agenda/jumpingamsterdam2027": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
  "https://www.brussels-expo.com/event/textiles-recycling-expo-2027/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
  "https://warsawexpo.eu/en/fair-calendar/dairy-expo-poland/": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
@@ -61839,7 +61864,7 @@
   "v": 2
  },
  "https://www.solarpowereurope.org/events/eu-battery-storage-market-review-2026": {
-  "geholt": "2026-12-08",
+  "geholt": "2026-12-30",
   "events": [],
   "v": 2
  },
@@ -71949,6 +71974,107 @@
  "https://warsawexpo.eu/en/fair-calendar/biotech-expo-poland/": {
   "geholt": "2026-12-29",
   "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620443": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620444": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/621598": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/617706": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620729": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620735": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620824": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.regensburg.de/veranstaltungen/detail/620445": {
+  "geholt": "2026-12-30",
+  "events": [],
+  "v": 2
+ },
+ "https://www.startupticker.ch/en/events/techdavos": {
+  "geholt": "2026-12-30",
+  "events": [
+   {
+    "titel": "TechDavos",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
+    "ort": "Davos",
+    "land": "",
+    "online": true,
+    "url": "https://www.startupticker.ch/en/events/techdavos",
+    "veranstalter": "",
+    "kurz": "",
+    "methode": "detailseite-text",
+    "datum_aus_text": true,
+    "quelle_id": "startupticker",
+    "quelle_name": "Startupticker.ch – Events",
+    "region_hinweis": "Schweiz",
+    "branchen_vorschlag": [],
+    "schluessel": "2027-01-20|startupticker.ch/en/events/techdavos",
+    "quellen": [
+     "startupticker"
+    ],
+    "zuerst_gesehen": "2026-12-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
+  "v": 2
+ },
+ "https://www.startbase.de/events/techdavos-2027-01-davos/": {
+  "geholt": "2026-12-30",
+  "events": [
+   {
+    "titel": "TechDavos",
+    "start": "2027-01-20",
+    "ende": "2027-01-20",
+    "ort": "Davos, Davos",
+    "land": "CH",
+    "online": false,
+    "url": "https://www.startbase.de/events/techdavos-2027-01-davos/",
+    "veranstalter": "",
+    "kurz": "Tech Davos is a private, invitation-only afternoon for founders, investors, executives and researchers in technology, held in Davos, Switzerland, on Wednesday 20 January 2027, 15:00 to 18:00. The first part is conversati",
+    "methode": "json-ld",
+    "quelle_id": "startbase-events",
+    "quelle_name": "Startbase – Start-up-Events Deutschland",
+    "region_hinweis": "Deutschland",
+    "branchen_vorschlag": [
+     "Gründung & Innovation"
+    ],
+    "schluessel": "2027-01-20|startbase.de/events/techdavos-2027-01-davos",
+    "quellen": [
+     "startbase-events"
+    ],
+    "zuerst_gesehen": "2026-12-30",
+    "erfasst_als": null,
+    "entscheidung": ""
+   }
+  ],
   "v": 2
  }
 }

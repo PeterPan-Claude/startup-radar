@@ -120,26 +120,28 @@
   "entscheidung": ""
  },
  {
-  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "llwirkergasse 4, Regensburg",
+  "titel": "Aufzeichnung: Wärmebrücken am Fensteranschluss",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "rkshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich ...",
   "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616265",
-  "veranstalter": "",
-  "kurz": "",
+  "online": true,
+  "url": "https://events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
+  "veranstalter": "Gentner Events",
+  "kurz": "Fenstereinbau und -tausch sind komplex: Das GEB-Webinar zeigt Planung, Bauphysik, Luftdichtheit und Praxis-Tipps vom Profi mit Franz Freundorfer.",
   "methode": "detailseite-text",
   "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616265",
-  "quellen": [
-   "regensburg-wirtschaft"
+  "quelle_id": "gentner-events",
+  "quelle_name": "Gentner Verlag – Veranstaltungen (u. a. Dachdecker-Handwerk, Photovoltaik)",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Dach & Gebäudehülle"
   ],
-  "zuerst_gesehen": "2026-12-22",
+  "schluessel": "2027-01-12|events.gentner.de/de/aufzeichnung-waermebruecken-am-fensteranschluss",
+  "quellen": [
+   "gentner-events"
+  ],
+  "zuerst_gesehen": "2026-12-30",
   "erfasst_als": null,
   "entscheidung": ""
  },
@@ -220,6 +222,55 @@
   "entscheidung": ""
  },
  {
+  "titel": "TechDavos",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Davos",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/techdavos",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|startupticker.ch/en/events/techdavos",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-30",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "TechDavos",
+  "start": "2027-01-20",
+  "ende": "2027-01-20",
+  "ort": "Davos, Davos",
+  "land": "CH",
+  "online": false,
+  "url": "https://www.startbase.de/events/techdavos-2027-01-davos/",
+  "veranstalter": "",
+  "kurz": "Tech Davos is a private, invitation-only afternoon for founders, investors, executives and researchers in technology, held in Davos, Switzerland, on Wednesday 20 January 2027, 15:00 to 18:00. The first part is conversati",
+  "methode": "json-ld",
+  "quelle_id": "startbase-events",
+  "quelle_name": "Startbase – Start-up-Events Deutschland",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-20|startbase.de/events/techdavos-2027-01-davos",
+  "quellen": [
+   "startbase-events"
+  ],
+  "zuerst_gesehen": "2026-12-30",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "IP Workshop: Patenting in Life Science",
   "start": "2027-01-21",
   "ende": "2027-01-21",
@@ -294,7 +345,7 @@
   "entscheidung": ""
  },
  {
-  "titel": "JAPAN WEEKEND MADRID",
+  "titel": "Japan Weekend Madrid",
   "start": "2027-02-13",
   "ende": "2027-02-14",
   "ort": "IFEMA, Madrid",

@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 25",
-  "start": "2026-12-29",
-  "ende": "2026-12-29",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-29|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 26",
   "start": "2026-12-30",
   "ende": "2026-12-30",
@@ -71,30 +48,6 @@
   "zuerst_gesehen": "2026-12-07",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: allgemeines Online-Format ohne Branchenbezug"
- },
- {
-  "titel": "Deadline Ernst Göhner Stiftung",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "Startup Camp India",
-  "land": "",
-  "online": true,
-  "url": "https://www.startupticker.ch/en/events/deadline-i4n-award",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "startupticker",
-  "quelle_name": "Startupticker.ch – Events",
-  "region_hinweis": "Schweiz",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|startupticker.ch/en/events/deadline-i4n-award",
-  "quellen": [
-   "startupticker"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Bewerbungsfrist, kein Veranstaltungstermin"
  },
  {
   "titel": "Fristen Kreativwirtschaft",
@@ -237,30 +190,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Ausstellung \"Albert Hiller - Regensburger Leben & Werk, Modelle & Gemälde\"",
-  "start": "2027-01-04",
-  "ende": "2027-01-04",
-  "ort": "AKUSO Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622845",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-04|regensburg.de/veranstaltungen/detail/622845",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-14",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
   "titel": "Deadline W A de Vigier Foundation Startup Award",
   "start": "2027-01-04",
   "ende": "2027-01-04",
@@ -359,30 +288,6 @@
   "zuerst_gesehen": "2026-12-29",
   "erfasst_als": null,
   "entscheidung": ""
- },
- {
-  "titel": "Jasmin Schmidt: One door opens",
-  "start": "2027-01-05",
-  "ende": "2027-01-05",
-  "ort": "Schaulager Erdel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/620787",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-05|regensburg.de/veranstaltungen/detail/620787",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-11-24",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
   "titel": "Deadline AIT South Africa",
@@ -1114,7 +1019,7 @@
   "ende": "2027-01-12",
   "ort": "Eisenkies Spenglerbedarf Tirol GmbH",
   "land": "",
-  "online": true,
+  "online": false,
   "url": "https://events.gentner.de/de/baumetall-workshop-flugzeugmodell-aus-titanzink",
   "veranstalter": "Gentner Events",
   "kurz": "Workshop bei Eisenkies in Tirol unter Leitung der Spenglermeister Friedrich und Thomas Reinbold. Inklusive Material, Zertifikat und Betriebsrundgang. Max. 12 Teilnehmer.",
@@ -2036,10 +1941,10 @@
   "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
-  "titel": "Cybersecurity Region Stuttgart Meetup bei der IHK Stuttgart",
+  "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
   "start": "2027-01-13",
   "ende": "2027-01-13",
-  "ort": "IHK Stuttgart, Stuttgart",
+  "ort": "IHK Region Stuttgart, Stuttgart",
   "land": "",
   "online": false,
   "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
@@ -2058,7 +1963,7 @@
    "it-region-stuttgart"
   ],
   "zuerst_gesehen": "2026-12-09",
-  "erfasst_als": "cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027",
+  "erfasst_als": "hardware-luzern-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
@@ -2510,6 +2415,31 @@
   "entscheidung": "aufgenommen: bau-muenchen-gih-messerundgang-2027"
  },
  {
+  "titel": "Community Coffee Check-in #1/27",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/232205",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-14|austrianstartups.com/events/232205",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-31",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "Einladung zur Vorstellung des Sammelbandes „Ausnahmezustand\" am 14. Januar 2027",
   "start": "2027-01-14",
   "ende": "2027-01-14",
@@ -2876,31 +2806,6 @@
   "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
   "start": "2027-01-15",
   "ende": "2027-01-15",
-  "ort": "Ostbayerische Technische Hochschule Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html?eve=1858",
-  "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-15|hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
- },
- {
-  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
   "ort": "",
   "land": "",
   "online": false,
@@ -2920,6 +2825,31 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-11-26",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Ostbayerische Technische Hochschule Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html?eve=1858",
+  "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-15|hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2026-11-27",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
@@ -4583,7 +4513,7 @@
   "ende": "2027-01-20",
   "ort": "Startup Camp India",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/deadline-export-award",
   "veranstalter": "",
   "kurz": "",
@@ -4999,7 +4929,7 @@
   "ende": "2027-01-20",
   "ort": "Zurich",
   "land": "",
-  "online": false,
+  "online": true,
   "url": "https://www.startupticker.ch/en/events/venture-leaders-graduation-ceremony-year-2026",
   "veranstalter": "",
   "kurz": "",
@@ -6278,6 +6208,31 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Ort unklar, kein Branchenbezug"
+ },
+ {
+  "titel": "AustrianStartups Afterwork - Open Mic",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "Stella-Klein-Löw-Weg 8, 1020 Wien, Austria Stella-Klein-Löw-Weg 8, 1020 Wien, Austria",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/232206",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-26|austrianstartups.com/events/232206",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-31",
+  "erfasst_als": null,
+  "entscheidung": ""
  },
  {
   "titel": "BWP-Expertenrunde: Wartung von Wärmepumpenanlagen (Grundlagen)",
@@ -8338,6 +8293,32 @@
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Einsteigerkurs ohne Branchenbezug"
+ },
+ {
+  "titel": "De l’innovation locale aux marchés internationaux",
+  "start": "2027-02-13",
+  "ende": "2027-02-13",
+  "ort": "En ligne",
+  "land": "",
+  "online": true,
+  "url": "https://www.startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "veranstalter": "",
+  "kurz": "",
+  "methode": "detailseite-text",
+  "datum_aus_text": true,
+  "quelle_id": "startupticker",
+  "quelle_name": "Startupticker.ch – Events",
+  "region_hinweis": "Schweiz",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-02-13|startupticker.ch/en/events/de-l-innovation-locale-aux-marches-internationaux",
+  "quellen": [
+   "startupticker"
+  ],
+  "zuerst_gesehen": "2026-12-16",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: allgemeines Gründerseminar ohne Branchenbezug"
  },
  {
   "titel": "Einführung Buchhaltung",
@@ -13067,7 +13048,7 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
  },
  {
-  "titel": "Innovation Coffee mit Neue Materialien Bayreuth GmbH",
+  "titel": "Innovation Coffee: Titan in Form in Zusammenarbeit mit der Neue Materialien Bayreuth GmbH",
   "start": "2027-03-24",
   "ende": "2027-03-24",
   "ort": "",

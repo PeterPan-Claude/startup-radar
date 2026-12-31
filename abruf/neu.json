@@ -146,6 +146,31 @@
   "entscheidung": ""
  },
  {
+  "titel": "Community Coffee Check-in #1/27",
+  "start": "2027-01-14",
+  "ende": "2027-01-14",
+  "ort": "",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/232205",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-14|austrianstartups.com/events/232205",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-31",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
   "titel": "IP Practice: costs and benefits of IP protection",
   "start": "2027-01-15",
   "ende": "2027-01-15",
@@ -341,6 +366,31 @@
    "startupticker"
   ],
   "zuerst_gesehen": "2026-12-29",
+  "erfasst_als": null,
+  "entscheidung": ""
+ },
+ {
+  "titel": "AustrianStartups Afterwork - Open Mic",
+  "start": "2027-01-26",
+  "ende": "2027-01-26",
+  "ort": "Stella-Klein-Löw-Weg 8, 1020 Wien, Austria Stella-Klein-Löw-Weg 8, 1020 Wien, Austria",
+  "land": "",
+  "online": false,
+  "url": "https://austrianstartups.com/events/232206",
+  "veranstalter": "AustrianStartups",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "austrianstartups",
+  "quelle_name": "AustrianStartups – Events",
+  "region_hinweis": "Österreich",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-26|austrianstartups.com/events/232206",
+  "quellen": [
+   "austrianstartups"
+  ],
+  "zuerst_gesehen": "2026-12-31",
   "erfasst_als": null,
   "entscheidung": ""
  },

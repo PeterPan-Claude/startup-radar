@@ -2,16 +2,16 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-30",
+ "abgerufen": "2026-12-31",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
-  "Geld verdienen am Stellplatz",
-  "Kapital für die europäische Expansion",
-  "Neuer Wachstumsfonds",
-  "Jack Ma: Der Mann hinter Alibaba"
+  "Jack Ma: Der Mann hinter Alibaba",
+  "Drei klassische Fehler begünstigen den Wildwuchs",
+  "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
+  "Fazit"
  ],
  "links": [
   {
@@ -270,28 +270,13 @@
    "extern": false
   },
   {
-   "text": "(ISB)",
-   "url": "https://www.isb.rlp.de/",
-   "extern": true
-  },
-  {
-   "text": "VentureCapital Magazin",
-   "url": "https://www.vc-magazin.de/",
+   "text": "Impacc",
+   "url": "https://impacc.org/de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/mehr-als-wallboxen.html",
-   "extern": false
-  },
-  {
-   "text": "HAGER Executive Consulting",
-   "url": "https://hager-consulting.com/",
-   "extern": true
-  },
-  {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/ideen/unternehmer-typen/interview-der-bruch-zeigt-sich-zuerst-im-vertrieb.html",
+   "url": "https://www.starting-up.de/ideen/unternehmer-typen/interview-wenn-der-purpose-toxisch-wird.html",
    "extern": false
   },
   {
@@ -305,23 +290,38 @@
    "extern": false
   },
   {
-   "text": "digitalen",
-   "url": "https://www.leovegas.de/de-de/",
-   "extern": true
-  },
-  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/daniel-ek-und-die-spotify-story.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/travis-kalanick-und-die-uber-story.html",
    "extern": false
   },
   {
-   "text": "Spark e-Fuels",
-   "url": "https://www.sparkefuels.com/",
+   "text": "BobDaHacker",
+   "url": "https://bobdahacker.com/blog/tldv-hack",
+   "extern": true
+  },
+  {
+   "text": "Neurawork",
+   "url": "https://www.google.com/search?q=https://neurawork.de/",
+   "extern": true
+  },
+  {
+   "text": "Gartner",
+   "url": "https://www.gartner.com/en/information-technology",
+   "extern": true
+  },
+  {
+   "text": "IBM Cost of a Data Breach Report",
+   "url": "https://www.ibm.com/reports/data-breach",
+   "extern": true
+  },
+  {
+   "text": "EU AI Act",
+   "url": "https://artificialintelligenceact.eu/de/das-gesetz/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spark-e-fuels-vom-labor-pitch-zum-e-kerosin-hoffnungstraeger.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/ki/shadow-ki-alarmstufe-rot-fuer-start-ups.html",
    "extern": false
   },
   {
@@ -340,63 +340,28 @@
    "extern": false
   },
   {
-   "text": "Tanso",
-   "url": "https://www.tanso.de/",
+   "text": "Reflip",
+   "url": "https://www.reflip.net/",
    "extern": true
   },
   {
-   "text": "Atlas Metrics",
-   "url": "https://www.atlasmetrics.io/",
-   "extern": true
-  },
-  {
-   "text": "Kertos",
-   "url": "https://kertos.io/",
-   "extern": true
-  },
-  {
-   "text": "Kodex AI",
-   "url": "https://www.kodex-ai.com/",
-   "extern": true
-  },
-  {
-   "text": "Sunhat",
-   "url": "https://www.getsunhat.com/de",
-   "extern": true
-  },
-  {
-   "text": "Fides-Technology",
-   "url": "https://fides.technology/de",
-   "extern": true
-  },
-  {
-   "text": "Briink",
-   "url": "https://www.briink.com/",
-   "extern": true
-  },
-  {
-   "text": "ContractHero",
-   "url": "https://www.contracthero.com/",
+   "text": "TTI Technologie-Transfer-Initiative GmbH",
+   "url": "https://www.tti-stuttgart.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/regtech-start-up-report-2026.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/reflip-die-europaeische-social-media-hoffnung.html",
    "extern": false
   },
   {
-   "text": "LYBS",
-   "url": "https://lybs.eu/",
-   "extern": true
-  },
-  {
-   "text": "Sonica",
-   "url": "https://www.sonica.studio/",
+   "text": "Sheap",
+   "url": "https://www.sheap.app/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sonica-ki-sound-ohne-abmahnrisiko.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sheap-wie-roman-wolf-15-den-prospekt-dschungel-digitalisiert.html",
    "extern": false
   },
   {
@@ -410,33 +375,38 @@
    "extern": false
   },
   {
-   "text": "TenderWalls",
-   "url": "https://tenderwalls.de/",
+   "text": "exist women",
+   "url": "https://exist.de/programm/women/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/tenderwalls-bootstrapping-im-tapeten-dschungel.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/drik-17-smartes-gadget-skalierbares-business.html",
    "extern": false
   },
   {
-   "text": "Pfandpirat",
-   "url": "https://pfandpirat.com/",
+   "text": "ScanlyAI",
+   "url": "https://www.scanlyai.de/login",
+   "extern": true
+  },
+  {
+   "text": "SFP-IT",
+   "url": "https://www.sfp-it.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
    "extern": false
   },
   {
-   "text": "CoTrainer",
-   "url": "https://www.cotrainer.com/",
+   "text": "Friday/Poppins",
+   "url": "https://www.fridaypoppins.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/cotrainer-vom-ascheplatz-in-die-cloud.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-friday/poppins-im-hr-aufraeumen-will.html",
    "extern": false
   },
   {

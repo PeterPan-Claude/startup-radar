@@ -2,16 +2,17 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2026-12-31",
+ "abgerufen": "2027-01-01",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
+  "So funktioniert die Prognose",
+  "Finanzierung und ECBF",
+  "Wie es weitergeht",
   "Jack Ma: Der Mann hinter Alibaba",
-  "Drei klassische Fehler begünstigen den Wildwuchs",
-  "To-Dos für Gründer*innen: So gelingt der strukturierte Rollout",
-  "Fazit"
+  "Geld ist nichts für die Bank"
  ],
  "links": [
   {
@@ -270,6 +271,26 @@
    "extern": false
   },
   {
+   "text": "foodforecast",
+   "url": "https://www.foodforecast.com/",
+   "extern": true
+  },
+  {
+   "text": "ECBF",
+   "url": "https://ecbf.vc/",
+   "extern": true
+  },
+  {
+   "text": "VentureCapital Magazin",
+   "url": "https://www.vc-magazin.de/",
+   "extern": true
+  },
+  {
+   "text": "Weiterlesen",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/weniger-abfall-mehr-umsatz.html",
+   "extern": false
+  },
+  {
    "text": "Impacc",
    "url": "https://impacc.org/de/",
    "extern": true
@@ -290,88 +311,68 @@
    "extern": false
   },
   {
+   "text": "Spark e-Fuels",
+   "url": "https://www.sparkefuels.com/",
+   "extern": true
+  },
+  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/travis-kalanick-und-die-uber-story.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spark-e-fuels-vom-labor-pitch-zum-e-kerosin-hoffnungstraeger.html",
    "extern": false
   },
   {
-   "text": "BobDaHacker",
-   "url": "https://bobdahacker.com/blog/tldv-hack",
-   "extern": true
-  },
-  {
-   "text": "Neurawork",
-   "url": "https://www.google.com/search?q=https://neurawork.de/",
-   "extern": true
-  },
-  {
-   "text": "Gartner",
-   "url": "https://www.gartner.com/en/information-technology",
-   "extern": true
-  },
-  {
-   "text": "IBM Cost of a Data Breach Report",
-   "url": "https://www.ibm.com/reports/data-breach",
-   "extern": true
-  },
-  {
-   "text": "EU AI Act",
-   "url": "https://artificialintelligenceact.eu/de/das-gesetz/",
+   "text": "spiceboys",
+   "url": "https://www.spiceboys.shop/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/ki/shadow-ki-alarmstufe-rot-fuer-start-ups.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spiceboys-chai-latte-vibes-statt-kaesefuss.html",
    "extern": false
   },
   {
+   "text": "Elvio Robotics",
+   "url": "https://www.elviorobotics.com/",
+   "extern": true
+  },
+  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/in-orbit-economy-der-wahre-milliardenmarkt-im-all.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/elvio-robotics-roboter-gegen-den-deutschen-klinik-kollaps.html",
    "extern": false
   },
   {
-   "text": "Karevo",
-   "url": "https://www.karevo.de/de",
+   "text": "Biodiversity Credits",
+   "url": "https://initiatives.weforum.org/financing-for-nature/biodiversitycreditsinitiative",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/karevo-der-125000-euro-befreiungsschlag-von-der-knochenarbeit.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/trends/naturetech-start-ups-und-die-messbarkeits-illusion.html",
    "extern": false
   },
   {
-   "text": "Reflip",
-   "url": "https://www.reflip.net/",
+   "text": "LYBS",
+   "url": "https://lybs.eu/",
    "extern": true
   },
   {
-   "text": "TTI Technologie-Transfer-Initiative GmbH",
-   "url": "https://www.tti-stuttgart.de/",
+   "text": "Sonica",
+   "url": "https://www.sonica.studio/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/reflip-die-europaeische-social-media-hoffnung.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sonica-ki-sound-ohne-abmahnrisiko.html",
    "extern": false
   },
   {
-   "text": "Sheap",
-   "url": "https://www.sheap.app/",
+   "text": "Nomado24",
+   "url": "https://www.nomado24.de/de",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/sheap-wie-roman-wolf-15-den-prospekt-dschungel-digitalisiert.html",
-   "extern": false
-  },
-  {
-   "text": "MeNotPause",
-   "url": "https://www.menotpause.com/",
-   "extern": true
-  },
-  {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/ideen/unternehmer-typen/dr-saskia-appelhoff-reichweite-ist-nicht-wachstum.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/nomado24-ki-gegen-fake-remote.html",
    "extern": false
   },
   {
@@ -385,28 +386,23 @@
    "extern": false
   },
   {
-   "text": "ScanlyAI",
-   "url": "https://www.scanlyai.de/login",
-   "extern": true
-  },
-  {
-   "text": "SFP-IT",
-   "url": "https://www.sfp-it.de/",
+   "text": "Pfandpirat",
+   "url": "https://pfandpirat.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
    "extern": false
   },
   {
-   "text": "Friday/Poppins",
-   "url": "https://www.fridaypoppins.de/",
+   "text": "CoTrainer",
+   "url": "https://www.cotrainer.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-friday/poppins-im-hr-aufraeumen-will.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/cotrainer-vom-ascheplatz-in-die-cloud.html",
    "extern": false
   },
   {

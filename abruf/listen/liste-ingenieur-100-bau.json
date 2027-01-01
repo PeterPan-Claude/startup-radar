@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2026-12-31",
+ "abgerufen": "2027-01-01",
  "koepfe": [
   "Top Beiträge",
-  "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
-  "Von der Wallbox bis zur Wärmepumpe: Das ändert sich 2027",
-  "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
-  "200 Jahre alter Bergbaustollen soll zur Wärmequelle für Dresden werden",
-  "Ein Jahr nach Crans-Montana: Die Physik hinter der Brandkatastrophe",
+  "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
+  "Diese 12 Technikpioniere haben wir 2026 verloren",
+  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
+  "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
+  "Lässt sich Lotto austricksen? Was Mathematiker herausgefunden haben",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
-  "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
-  "Von der Wallbox bis zur Wärmepumpe: Das ändert sich 2027",
-  "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
-  "200 Jahre alter Bergbaustollen soll zur Wärmequelle für Dresden werden",
+  "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
+  "Diese 12 Technikpioniere haben wir 2026 verloren",
+  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
+  "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,43 +59,23 @@
    "extern": false
   },
   {
-   "text": "Luft- & Raumfahrt",
-   "url": "https://www.ingenieur.de/luft-raumfahrt/",
+   "text": "Raumfahrt",
+   "url": "https://www.ingenieur.de/raumfahrt/",
    "extern": false
   },
   {
-   "text": "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
-   "url": "https://www.ingenieur.de/dieses-chinesische-riesenflugboot-schluckt-600-liter-wasser-pro-sekunde-feb9579e-e838-4562-a2f6-332c872bfaac/",
+   "text": "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
+   "url": "https://www.ingenieur.de/silvester-auf-der-iss-16-sonnenaufgaenge-und-kein-sekt-18f5a74b-f793-4f01-99c1-6a5b8bdba0d8/",
    "extern": false
   },
   {
-   "text": "Regelwerk & Recht",
-   "url": "https://www.ingenieur.de/regelwerk-recht/",
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
    "extern": false
   },
   {
-   "text": "Von der Wallbox bis zur Wärmepumpe: Das ändert sich 2027",
-   "url": "https://www.ingenieur.de/von-der-wallbox-bis-zur-waermepumpe-das-aendert-sich-2027-4a74617e-6209-4492-935a-7c8e78e32bcb/",
-   "extern": false
-  },
-  {
-   "text": "Energiespeicher",
-   "url": "https://www.ingenieur.de/energiespeicher/",
-   "extern": false
-  },
-  {
-   "text": "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
-   "url": "https://www.ingenieur.de/elektrische-impulse-steigern-wasserstoffaufnahme-um-faktor-67-6f5ae684-444d-443f-b353-7a8f2226f4cc/",
-   "extern": false
-  },
-  {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
-   "extern": false
-  },
-  {
-   "text": "200 Jahre alter Bergbaustollen soll zur Wärmequelle für Dresden werden",
-   "url": "https://www.ingenieur.de/200-jahre-alter-bergbaustollen-soll-zur-waermequelle-fuer-dresden-werden-6f3b004f-df63-466b-8eff-6ca0ea73c0a5/",
+   "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
+   "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
    "extern": false
   },
   {
@@ -104,8 +84,28 @@
    "extern": false
   },
   {
-   "text": "Ein Jahr nach Crans-Montana: Die Physik hinter der Brandkatastrophe",
-   "url": "https://www.ingenieur.de/ein-jahr-nach-crans-montana-die-physik-hinter-der-brandkatastrophe-4d21bc1c-fdb6-49ea-91d1-be5f4e351cc3/",
+   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
+   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
+   "extern": false
+  },
+  {
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
+   "extern": false
+  },
+  {
+   "text": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
+   "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
+   "extern": false
+  },
+  {
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
+   "extern": false
+  },
+  {
+   "text": "Lässt sich Lotto austricksen? Was Mathematiker herausgefunden haben",
+   "url": "https://www.ingenieur.de/strategie-oder-zufall-die-mathematik-hinter-den-lottozahlen-a5ce88ef-8ed7-4e88-80ee-105c700312cb/",
    "extern": false
   },
   {
@@ -194,31 +194,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Leiter Spezialisten im Bereich Neubau und Sanierung (m/w/d) bei HOWOGE Wohnungsbaugesellschaft mbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/leiter-spezialisten-im-bereich-neubau-und-sanierung-m-w-d-064991067?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Verkehrsingenieur (w/m/d) Verkehrsbeeinflussungsanlagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/verkehrsingenieur-w-m-d-verkehrsbeeinflussungsanlagen-065157497?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Teamleitung (w/m/d) Produktionssteuerung und Beschaffung bei WITTENSTEIN alpha GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/teamleitung-w-m-d-produktionssteuerung-und-beschaffung-065161279?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Projektleitung (m/w/d) Planung & Bauüberwachung Ingenieurbauwerke bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/projektleitung-m-w-d-planung-bauueberwachung-ingenieurbauwerke-065260301?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
-   "text": "mehr zu Elektroingenieur (m/w/d) bei Sihl GmbH (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/elektroingenieur-m-w-d-065355580?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Geschäftsbereichsleitung (w/m/d) Straßenplanung und Straßenentwurf – Außenstelle Hagen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/geschaeftsbereichsleitung-w-m-d-strassenplanung-und-strassenentwurf-aussenstelle-hagen-065091545?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -274,11 +249,6 @@
    "extern": true
   },
   {
-   "text": "mehr zu Fachkraft für Arbeitssicherheit (w/m/d) / Sicherheitsingenieur:in (w/m/d) / HSE-Manager:in (w/m/d) bei Hochschule Bremen (öffnet in neuem Fenster)",
-   "url": "https://jobs.ingenieur.de/job/fachkraft-fuer-arbeitssicherheit-w-m-d-sicherheitsingenieur-in-w-m-d-hse-manager-in-w-m-d-065296925?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
-   "extern": true
-  },
-  {
    "text": "mehr zu Leadership Traineeprogramm für Ingenieure (all genders) – befristet für 24 Monate bei Sanofi-Aventis Deutschland GmbH (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/leadership-traineeprogramm-fuer-ingenieure-all-genders-befristet-fuer-24-monate-065304894?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
@@ -291,6 +261,36 @@
   {
    "text": "mehr zu Ingenieur (d/m/w) für den Fachdienst Bauordnung bei Stadt Celle (öffnet in neuem Fenster)",
    "url": "https://jobs.ingenieur.de/job/ingenieur-d-m-w-fuer-den-fachdienst-bauordnung-065410731?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Architekt/in / Bautechniker/in im Hochbau (w/m/i) bei Stadt Bühl (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/architekt-in-bautechniker-in-im-hochbau-w-m-i-065321165?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Produktverantwortlicher (w/m/d) Software Konstruktiver Ingenieurbau bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/produktverantwortlicher-w-m-d-software-konstruktiver-ingenieurbau-065020667?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Diplom-Ingenieur (TH/FH) (m/w/d), Master/Bachelor (m/w/d), Dr.-Ing. (m/w/d) im Bereich « Industrial Solutions« Konstruktiver Ingenieurbau / Stahlbau bei",
+   "url": "https://jobs.ingenieur.de/job/diplom-ingenieur-th-fh-m-w-d-master-bachelor-m-w-d-dr-ing-m-w-d-im-bereich-industrial-solutions-konstruktiver-ingenieurbau-stahlbau-065037210?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Ingenieur/Techniker (gn) für Kanal- und Entwässerungsplanung bei Stadtwerke Essen AG (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/ingenieur-techniker-gn-fuer-kanal-und-entwaesserungsplanung-065122402?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Projektleiter*in bei Stadt Freiburg (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/projektleiter-in-065441444?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
+   "extern": true
+  },
+  {
+   "text": "mehr zu Trainee (w/m/d) der Fachrichtung Bauingenieurwesen bei Die Autobahn GmbH des Bundes (öffnet in neuem Fenster)",
+   "url": "https://jobs.ingenieur.de/job/trainee-w-m-d-der-fachrichtung-bauingenieurwesen-065443224?jw_chl_seg=VDI_FEED&utm_campaign=jobiqo-air&utm_term=digitalisierung-bau",
    "extern": true
   },
   {
@@ -314,43 +314,43 @@
    "extern": false
   },
   {
-   "text": "Luft- & Raumfahrt",
-   "url": "https://www.ingenieur.de/luft-raumfahrt/",
+   "text": "Raumfahrt",
+   "url": "https://www.ingenieur.de/raumfahrt/",
    "extern": false
   },
   {
-   "text": "Dieses chinesische Riesenflugboot schluckt 600 Liter Wasser pro Sekunde",
-   "url": "https://www.ingenieur.de/dieses-chinesische-riesenflugboot-schluckt-600-liter-wasser-pro-sekunde-feb9579e-e838-4562-a2f6-332c872bfaac/",
+   "text": "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
+   "url": "https://www.ingenieur.de/silvester-auf-der-iss-16-sonnenaufgaenge-und-kein-sekt-18f5a74b-f793-4f01-99c1-6a5b8bdba0d8/",
    "extern": false
   },
   {
-   "text": "Regelwerk & Recht",
-   "url": "https://www.ingenieur.de/regelwerk-recht/",
+   "text": "Naturwissenschaften",
+   "url": "https://www.ingenieur.de/naturwissenschaften/",
    "extern": false
   },
   {
-   "text": "Von der Wallbox bis zur Wärmepumpe: Das ändert sich 2027",
-   "url": "https://www.ingenieur.de/von-der-wallbox-bis-zur-waermepumpe-das-aendert-sich-2027-4a74617e-6209-4492-935a-7c8e78e32bcb/",
+   "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
+   "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
    "extern": false
   },
   {
-   "text": "Energiespeicher",
-   "url": "https://www.ingenieur.de/energiespeicher/",
+   "text": "Bau",
+   "url": "https://www.ingenieur.de/bau/",
    "extern": false
   },
   {
-   "text": "Elektrische Impulse steigern Wasserstoffaufnahme um Faktor 6,7",
-   "url": "https://www.ingenieur.de/elektrische-impulse-steigern-wasserstoffaufnahme-um-faktor-67-6f5ae684-444d-443f-b353-7a8f2226f4cc/",
+   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
+   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
    "extern": false
   },
   {
-   "text": "Energieversorgung",
-   "url": "https://www.ingenieur.de/energieversorgung/",
+   "text": "Architektur",
+   "url": "https://www.ingenieur.de/architektur/",
    "extern": false
   },
   {
-   "text": "200 Jahre alter Bergbaustollen soll zur Wärmequelle für Dresden werden",
-   "url": "https://www.ingenieur.de/200-jahre-alter-bergbaustollen-soll-zur-waermequelle-fuer-dresden-werden-6f3b004f-df63-466b-8eff-6ca0ea73c0a5/",
+   "text": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
+   "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
    "extern": false
   },
   {
@@ -399,63 +399,63 @@
    "extern": false
   },
   {
-   "text": "PROJECT Investment AG",
-   "url": "https://www.ingenieur.de/firmenprofile/project-investment-ag/",
+   "text": "Bundesamt für Bauwesen und Raumordnung",
+   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
    "extern": false
   },
   {
-   "text": "Physik Instrumente (PI) GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/physik-instrumente-pi-gmbh-co-kg/",
+   "text": "Deutsche Energie-Agentur GmbH (dena)",
+   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
    "extern": false
   },
   {
-   "text": "KLEUSBERG GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/kleusberg-gmbh-co-kg/",
+   "text": "ISCUE GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "ENERCON GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/enercon-gmbh/",
+   "text": "ZCC Cutting Tools Europe GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/zcc-cutting-tools-europe-gmbh/",
    "extern": false
   },
   {
-   "text": "Baker Hughes",
-   "url": "https://www.ingenieur.de/firmenprofile/baker-hughes/",
+   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
+   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
    "extern": false
   },
   {
-   "text": "Autobahn GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/autobahn-gmbh/",
+   "text": "Siemens Industry Software for Energy",
+   "url": "https://www.ingenieur.de/firmenprofile/siemens-industry-software-for-energy/",
    "extern": false
   },
   {
-   "text": "ASML Berlin GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/asml-berlin-gmbh/",
+   "text": "Capgemini Engineering",
+   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
    "extern": false
   },
   {
-   "text": "Bundesagentur für Arbeit",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesagentur-fuer-arbeit/",
+   "text": "ITK Engineering GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/itk-engineering-gmbh/",
    "extern": false
   },
   {
-   "text": "ALTEN GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/alten-gmbh/",
+   "text": "Akkodis",
+   "url": "https://www.ingenieur.de/firmenprofile/akkodis/",
    "extern": false
   },
   {
-   "text": "Fernstraßen-Bundesamt",
-   "url": "https://www.ingenieur.de/firmenprofile/fernstrassen-bundesamt/",
+   "text": "Baumüller Nürnberg GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/baumueller-nuernberg-gmbh/",
    "extern": false
   },
   {
-   "text": "Hengst SE",
-   "url": "https://www.ingenieur.de/firmenprofile/hengst-se/",
+   "text": "Gebäudemanagement Schleswig-Holstein AöR (GMSH)",
+   "url": "https://www.ingenieur.de/firmenprofile/gebaeudemanagement-schleswig-holstein-aoer-gmsh/",
    "extern": false
   },
   {
-   "text": "Knorr-Bremse AG",
-   "url": "https://www.ingenieur.de/firmenprofile/knorr-bremse-ag/",
+   "text": "STILL GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/still-gmbh/",
    "extern": false
   }
  ],

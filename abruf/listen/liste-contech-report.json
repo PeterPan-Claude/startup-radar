@@ -2,16 +2,12 @@
  "quelle": "liste-contech-report",
  "name": "starting-up.de – ConTech-Start-up-Report 2026",
  "url": "https://www.starting-up.de/geschaeftsideen/trends/contech-start-up-report-2026.html",
- "abgerufen": "2027-01-01",
+ "abgerufen": "2027-01-02",
  "koepfe": [
   "Highlights des Jahres",
   "Zum Newsletter per QR-Code",
   "Frage des Monats",
   "22.06.2026",
-  "So funktioniert die Prognose",
-  "Finanzierung und ECBF",
-  "Wie es weitergeht",
-  "Jack Ma: Der Mann hinter Alibaba",
   "Geld ist nichts für die Bank"
  ],
  "links": [
@@ -271,26 +267,6 @@
    "extern": false
   },
   {
-   "text": "foodforecast",
-   "url": "https://www.foodforecast.com/",
-   "extern": true
-  },
-  {
-   "text": "ECBF",
-   "url": "https://ecbf.vc/",
-   "extern": true
-  },
-  {
-   "text": "VentureCapital Magazin",
-   "url": "https://www.vc-magazin.de/",
-   "extern": true
-  },
-  {
-   "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/weniger-abfall-mehr-umsatz.html",
-   "extern": false
-  },
-  {
    "text": "Impacc",
    "url": "https://impacc.org/de/",
    "extern": true
@@ -301,13 +277,33 @@
    "extern": false
   },
   {
+   "text": "Brandenburg Labs",
+   "url": "https://brandenburg-labs.com/",
+   "extern": true
+  },
+  {
+   "text": "Prof. Dr.-Ing. Karlheinz Brandenburg",
+   "url": "https://de.wikipedia.org/wiki/Karlheinz_Brandenburg",
+   "extern": true
+  },
+  {
+   "text": "Bundesagentur für Sprunginnovationen (SPRIND)",
+   "url": "https://www.sprind.org/",
+   "extern": true
+  },
+  {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/richtigstellung.html",
+   "url": "https://www.starting-up.de/ideen/unternehmer-typen/prof-karlheinz-brandenburg-vom-mp3-triumph-zur-audio-ar.html",
+   "extern": false
+  },
+  {
+   "text": "Dies ist ein Auszug aus einem aktuellen Artikel unseres Print-Objekts StartingUp: Den vollständigen Artikel lesen Sie in der aktuellen StartingUp - Heft 01/16 -",
+   "url": "http://www.starting-up.de/abo-service/alle-ausgaben.html",
    "extern": false
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/die-alibaba-story.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/unternehmer-typen/joe-gebbia-und-die-airbnb-story.html",
    "extern": false
   },
   {
@@ -321,33 +317,38 @@
    "extern": false
   },
   {
-   "text": "spiceboys",
-   "url": "https://www.spiceboys.shop/",
+   "text": "Wellturana",
+   "url": "https://www.wellturana.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/spiceboys-chai-latte-vibes-statt-kaesefuss.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wellturana-kuration-statt-code.html",
    "extern": false
   },
   {
-   "text": "Elvio Robotics",
-   "url": "https://www.elviorobotics.com/",
+   "text": "Order Right",
+   "url": "https://orderright.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/elvio-robotics-roboter-gegen-den-deutschen-klinik-kollaps.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-order-right-mit-ki-das-gastro-sterben-bekaempft.html",
    "extern": false
   },
   {
-   "text": "Biodiversity Credits",
-   "url": "https://initiatives.weforum.org/financing-for-nature/biodiversitycreditsinitiative",
+   "text": "Reflip",
+   "url": "https://www.reflip.net/",
+   "extern": true
+  },
+  {
+   "text": "TTI Technologie-Transfer-Initiative GmbH",
+   "url": "https://www.tti-stuttgart.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/trends/naturetech-start-ups-und-die-messbarkeits-illusion.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/reflip-die-europaeische-social-media-hoffnung.html",
    "extern": false
   },
   {
@@ -366,13 +367,13 @@
    "extern": false
   },
   {
-   "text": "Nomado24",
-   "url": "https://www.nomado24.de/de",
+   "text": "MeNotPause",
+   "url": "https://www.menotpause.com/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/nomado24-ki-gegen-fake-remote.html",
+   "url": "https://www.starting-up.de/ideen/unternehmer-typen/dr-saskia-appelhoff-reichweite-ist-nicht-wachstum.html",
    "extern": false
   },
   {
@@ -386,23 +387,28 @@
    "extern": false
   },
   {
-   "text": "Pfandpirat",
-   "url": "https://pfandpirat.com/",
+   "text": "ScanlyAI",
+   "url": "https://www.scanlyai.de/login",
+   "extern": true
+  },
+  {
+   "text": "SFP-IT",
+   "url": "https://www.sfp-it.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/pfandpirat-bootstrapping-auf-der-strasse.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/scanlyai-produkt-listings-neu-gedacht.html",
    "extern": false
   },
   {
-   "text": "CoTrainer",
-   "url": "https://www.cotrainer.com/",
+   "text": "Friday/Poppins",
+   "url": "https://www.fridaypoppins.de/",
    "extern": true
   },
   {
    "text": "Weiterlesen",
-   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/cotrainer-vom-ascheplatz-in-die-cloud.html",
+   "url": "https://www.starting-up.de/geschaeftsideen/gruenderstorys/wie-friday/poppins-im-hr-aufraeumen-will.html",
    "extern": false
   },
   {

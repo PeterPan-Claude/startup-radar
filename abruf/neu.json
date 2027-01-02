@@ -372,30 +372,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
- },
- {
   "titel": "IP Workshop: Searching with The Lens",
   "start": "2027-01-25",
   "ende": "2027-01-25",

@@ -1,28 +1,5 @@
 [
  {
-  "titel": "Winter Funland - Day 27",
-  "start": "2026-12-31",
-  "ende": "2026-12-31",
-  "ort": "The NEC",
-  "land": "",
-  "online": false,
-  "url": "https://www.thenec.co.uk/events/winter-funland/",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "messe-nec",
-  "quelle_name": "NEC Birmingham – What's on",
-  "region_hinweis": "Europa",
-  "branchen_vorschlag": [],
-  "schluessel": "2026-12-31|thenec.co.uk/events/winter-funland",
-  "quellen": [
-   "messe-nec"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
- },
- {
   "titel": "Winter Funland - Day 28",
   "start": "2027-01-01",
   "ende": "2027-01-01",
@@ -657,30 +634,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Freizeit)"
  },
  {
-  "titel": "Pixel Zoo Ocean - eine immersive Reise durch den Ozean",
-  "start": "2027-01-10",
-  "ende": "2027-01-10",
-  "ort": "llwirkergasse 4, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/616228",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-10|regensburg.de/veranstaltungen/detail/616228",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Freizeit)"
- },
- {
   "titel": "Start?Zuschuss!",
   "start": "2027-01-10",
   "ende": "2027-01-10",
@@ -1087,32 +1040,6 @@
   "zuerst_gesehen": "2026-11-26",
   "erfasst_als": "hardware-luzern-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Businessplan Wettbewerb 2027 | Phase 1: Q&A-Session",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
-  "ort": "eu01web.zoom.us/meeting/register/i_bxz9oDTJCYxknhi1QMJQ",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-3937f63f021d40ad8461ee14e2e14d28?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-12|baystartup.de/termine/detailview/event-3937f63f021d40ad8461ee14e2e14d28",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "hardware-luzern-2027",
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
  },
  {
   "titel": "C!Print Madrid",
@@ -1545,31 +1472,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
   "start": "2027-01-12",
   "ende": "2027-01-12",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
-  "start": "2027-01-12",
-  "ende": "2027-01-12",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -1592,6 +1494,31 @@
   "zuerst_gesehen": "2026-12-05",
   "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Finanzierung, Finanzgespräch, Fördermittel und Roundtable",
+  "start": "2027-01-12",
+  "ende": "2027-01-12",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-12|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "startup-xpress-curriculum-advanced-finanzierung-finanzgespra-2027",
+  "entscheidung": ""
  },
  {
   "titel": "Selbstführung first: Dein wichtigster Mitarbeiter bist Du selbst",
@@ -1944,31 +1871,6 @@
   "ort": "IHK Region Stuttgart, Stuttgart",
   "land": "",
   "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
-  "veranstalter": "",
-  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-10",
-  "erfasst_als": "hardware-luzern-2027",
-  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
- },
- {
-  "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
-  "start": "2027-01-13",
-  "ende": "2027-01-13",
-  "ort": "IHK Region Stuttgart, Stuttgart",
-  "land": "",
-  "online": false,
   "url": "https://it.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
   "veranstalter": "IT Region Stuttgart",
   "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
@@ -1987,6 +1889,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "hardware-luzern-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Cybersecurity Region Stuttgart Meetup | 2027.01 @ IHK Region Stuttgart",
+  "start": "2027-01-13",
+  "ende": "2027-01-13",
+  "ort": "IHK Region Stuttgart, Stuttgart",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2/",
+  "veranstalter": "",
+  "kurz": "Regelmäßiges Netzwerktreffen zum Thema Cybersicherheit.",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-13|wrs.region-stuttgart.de/termine/cybersecurity-region-stuttgart-meetup-2026-11-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-10",
+  "erfasst_als": "hardware-luzern-2027",
+  "entscheidung": "aufgenommen: cybersecurity-region-stuttgart-meetup-bei-der-ihk-stuttgart-2027"
  },
  {
   "titel": "Digitale Medien – Fluch oder Segen? Haltung finden statt Verbote erteilen!",
@@ -2830,31 +2757,6 @@
   "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
   "start": "2027-01-15",
   "ende": "2027-01-15",
-  "ort": "Ostbayerische Technische Hochschule Regensburg, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html?eve=1858",
-  "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-15|hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-11-27",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
- },
- {
-  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
-  "start": "2027-01-15",
-  "ende": "2027-01-15",
   "ort": "",
   "land": "",
   "online": false,
@@ -2874,6 +2776,31 @@
    "oth-regensburg"
   ],
   "zuerst_gesehen": "2026-11-26",
+  "erfasst_als": null,
+  "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
+ },
+ {
+  "titel": "Berufsbegleitendes Hochschulzertifikat KI-tech",
+  "start": "2027-01-15",
+  "ende": "2027-01-15",
+  "ort": "Ostbayerische Technische Hochschule Regensburg, Regensburg",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html?eve=1858",
+  "veranstalter": "Ostbayerische Technische Hochschule Regensburg (OTH)",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-15|hwkno.de/termine/berufsbegleitendes-hochschulzertifikat-ki-tech-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2026-11-27",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Studien- oder Weiterbildungsangebot, kein Veranstaltungstermin"
  },
@@ -3824,6 +3751,29 @@
   "entscheidung": "abgelehnt: Einzelberatung bzw. Recruiting-Format ohne Branchenbezug"
  },
  {
+  "titel": "LES JOURNÉES OTP – PARIS 2027",
+  "start": "2027-01-19",
+  "ende": "2027-01-20",
+  "ort": "Espace Champerret, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/les-journees-otp-paris-2027-1",
+  "veranstalter": "",
+  "kurz": "Celebrating their 5th anniversary, Les Journées OTP will bring together professionals from the promotional products, promotional textiles and print industri...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-19|viparis.com/en/news-events/events/les-journees-otp-paris-2027-1",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "hyvolution-paris-2027",
+  "entscheidung": ""
+ },
+ {
   "titel": "Lessons Learned from Coaching 250+ Life Sciences Startups",
   "start": "2027-01-19",
   "ende": "2027-01-19",
@@ -3877,31 +3827,6 @@
   "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "AI xpress",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
-  "veranstalter": "",
-  "kurz": "Präsenz-Workshop für Startups",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
-  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
- },
- {
-  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "AI xpress, 71032 Böblingen",
   "land": "",
   "online": false,
@@ -3924,6 +3849,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
   "entscheidung": "aufgenommen: startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027"
+ },
+ {
+  "titel": "STARTUP xpress CURRICULUM Advanced: Steuerfragen und Roundtable",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "AI xpress",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2/",
+  "veranstalter": "",
+  "kurz": "Präsenz-Workshop für Startups",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Gründung & Innovation"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/startup-xpress-curriculum-advanced-finanzplanung26-2-2-2",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "startup-xpress-curriculum-advanced-steuerfragen-und-roundtab-2027",
+  "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
  },
  {
   "titel": "Steuerfragen – Roundtable – STARTUP xpress CURRICULUM Advanced",
@@ -3954,31 +3904,6 @@
   "titel": "Women of Tech im Ländle @ Thieme Verlag",
   "start": "2027-01-19",
   "ende": "2027-01-19",
-  "ort": "men of Tech im Ländle @ Thieme Verlag",
-  "land": "",
-  "online": false,
-  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
-  "veranstalter": "",
-  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
-  "methode": "json-ld",
-  "quelle_id": "wrs-termine",
-  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
-  "region_hinweis": "Deutschland",
-  "branchen_vorschlag": [
-   "Software, KI & Daten"
-  ],
-  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
-  "quellen": [
-   "wrs-termine"
-  ],
-  "zuerst_gesehen": "2026-12-11",
-  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
-  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
- },
- {
-  "titel": "Women of Tech im Ländle @ Thieme Verlag",
-  "start": "2027-01-19",
-  "ende": "2027-01-19",
   "ort": "men of Tech im ...Women ...",
   "land": "",
   "online": false,
@@ -4000,6 +3925,31 @@
   "zuerst_gesehen": "2026-12-09",
   "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
   "entscheidung": "abgelehnt: Dublette eines anderen Kandidaten"
+ },
+ {
+  "titel": "Women of Tech im Ländle @ Thieme Verlag",
+  "start": "2027-01-19",
+  "ende": "2027-01-19",
+  "ort": "men of Tech im Ländle @ Thieme Verlag",
+  "land": "",
+  "online": false,
+  "url": "https://wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027/",
+  "veranstalter": "",
+  "kurz": "Regionales Netzwerkformat für Frauen im IT-Umfeld in der Region Stuttgart",
+  "methode": "json-ld",
+  "quelle_id": "wrs-termine",
+  "quelle_name": "Wirtschaftsförderung Region Stuttgart – Termine",
+  "region_hinweis": "Deutschland",
+  "branchen_vorschlag": [
+   "Software, KI & Daten"
+  ],
+  "schluessel": "2027-01-19|wrs.region-stuttgart.de/termine/women-of-tech-im-laendle_jan2027",
+  "quellen": [
+   "wrs-termine"
+  ],
+  "zuerst_gesehen": "2026-12-11",
+  "erfasst_als": "women-of-tech-im-laendle-thieme-verlag-2027",
+  "entscheidung": "aufgenommen: women-of-tech-im-laendle-thieme-verlag-2027"
  },
  {
   "titel": "AI IS CHANGING STARTUPS. WHAT ABOUT THEIR BOARDS?",
@@ -4631,6 +4581,29 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
+ },
+ {
+  "titel": "HR TECHNOLOGIES FRANCE 2027",
+  "start": "2027-01-20",
+  "ende": "2027-01-21",
+  "ort": "Paris Expo Porte de Versailles, Paris",
+  "land": "FR",
+  "online": false,
+  "url": "https://www.viparis.com/en/news-events/events/hr-technologies-france-2027-1",
+  "veranstalter": "",
+  "kurz": "HR Technologies France is the leading event for Human Resources, talent management, recruitment and HR technology professionals. Co-organised with Parlons R...",
+  "methode": "json-ld",
+  "quelle_id": "messe-viparis",
+  "quelle_name": "Viparis Paris (Porte de Versailles, Paris Nord Villepinte) – Agenda",
+  "region_hinweis": "Europa",
+  "branchen_vorschlag": [],
+  "schluessel": "2027-01-20|viparis.com/en/news-events/events/hr-technologies-france-2027-1",
+  "quellen": [
+   "messe-viparis"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "baumag-2027",
+  "entscheidung": ""
  },
  {
   "titel": "LAMMA - Day 1",
@@ -6043,30 +6016,6 @@
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "valve-world-expo-2026",
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars"
- },
- {
-  "titel": "Ausstellung \"gefährdet leben. Queere Menschen 1933-1945\"",
-  "start": "2027-01-24",
-  "ende": "2027-01-24",
-  "ort": "Besucherzentrum Welterbe im Salzstadel, Regensburg",
-  "land": "",
-  "online": false,
-  "url": "https://www.regensburg.de/veranstaltungen/detail/622576",
-  "veranstalter": "",
-  "kurz": "",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "regensburg-wirtschaft",
-  "quelle_name": "Stadt Regensburg – Wirtschaft und Wissenschaft, Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [],
-  "schluessel": "2027-01-24|regensburg.de/veranstaltungen/detail/622576",
-  "quellen": [
-   "regensburg-wirtschaft"
-  ],
-  "zuerst_gesehen": "2026-12-24",
-  "erfasst_als": null,
-  "entscheidung": ""
  },
  {
   "titel": "Grüne Woche 2027",
@@ -7776,32 +7725,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Founders Circle \"Next-Gen Industrial Tech\"",
-  "start": "2027-02-04",
-  "ende": "2027-02-04",
-  "ort": "Experience Center || Friedenstraße 22b, 81671 Munich (Werksviertel)",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-04|baystartup.de/termine/detailview/event-1ffaadd30b6b457d9aa8fec3af44d058",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": "founders-circle-next-gen-industrial-tech-2027",
-  "entscheidung": "aufgenommen: founders-circle-next-gen-industrial-tech-2027"
- },
- {
   "titel": "MOMAD",
   "start": "2027-02-04",
   "ende": "2027-02-06",
@@ -8182,32 +8105,6 @@
   "zuerst_gesehen": "2026-12-22",
   "erfasst_als": "betontage-2027",
   "entscheidung": ""
- },
- {
-  "titel": "IdeenPitch Mittelfranken - IHK Nürnberg und ANDERS GRÜNDEN",
-  "start": "2027-02-10",
-  "ende": "2027-02-10",
-  "ort": "Marktvorstehersaal, Nürnberg",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-10|baystartup.de/termine/detailview/event-7a4f64f371c74c3a8cdd35f5ad37b1d4",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-12-22",
-  "erfasst_als": "ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027",
-  "entscheidung": "aufgenommen: ideenpitch-mittelfranken-ihk-nuernberg-und-anders-gruenden-2027"
  },
  {
   "titel": "Spring Fair - Day 4",
@@ -9093,32 +8990,6 @@
   "entscheidung": ""
  },
  {
-  "titel": "Angel-Akademie 2027 - Track A: In Startups investieren",
-  "start": "2027-02-19",
-  "ende": "2027-02-19",
-  "ort": "Kloster Holzen, Allmannshofen",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-b5e88c4b47f043e1aac1b43849892a78?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-b5e88c4b47f043e1aac1b43849892a78",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "elektrotechnik-dortmund-2027",
-  "entscheidung": "aufgenommen: angel-akademie-2027"
- },
- {
   "titel": "Angel-Akademie 2027 - Track B: Portfolio-Startups weiterentwickeln",
   "start": "2027-02-19",
   "ende": "2027-02-19",
@@ -9137,32 +9008,6 @@
    "Gründung & Innovation"
   ],
   "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-026e28c184b346c2953b8b9f94ef73b5",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "elektrotechnik-dortmund-2027",
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
-  "titel": "Angel-Akademie 2027 - Track C: Der Expert-Track",
-  "start": "2027-02-19",
-  "ende": "2027-02-19",
-  "ort": "Kloster Holzen, Allmannshofen",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-b14733ec0cc54ad3a9fc3b4f99195722?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-02-19|baystartup.de/termine/detailview/event-b14733ec0cc54ad3a9fc3b4f99195722",
   "quellen": [
    "baystartup"
   ],
@@ -10159,32 +10004,6 @@
   "zuerst_gesehen": "2026-11-05",
   "erfasst_als": "getec-2027",
   "entscheidung": ""
- },
- {
-  "titel": "Founders Circle \"Tissue Restoration\" (MedTech)",
-  "start": "2027-03-01",
-  "ende": "2027-03-01",
-  "ort": "BayStartUP Eventspace, Agnes-Pockels-Bogen 1, 80992 München-Moosach",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-03-01|baystartup.de/termine/detailview/event-a31355bae1a2438da08a8dfbde059f60",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-12-23",
-  "erfasst_als": null,
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen (Medizintechnik)"
  },
  {
   "titel": "HIP - Horeca Profesional Expo",
@@ -13349,32 +13168,6 @@
   "entscheidung": "aufgenommen: buildtech-week-2027"
  },
  {
-  "titel": "Businessplan Wettbewerb 2027 | Phase 2: Q&A-Session",
-  "start": "2027-04-06",
-  "ende": "2027-04-06",
-  "ort": "eu01web.zoom.us/meeting/register/JBZzijuTSlG8OPBXgAC-Ag",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-3f1af284b3494bd395980413b8c7c1ea?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-04-06|baystartup.de/termine/detailview/event-3f1af284b3494bd395980413b8c7c1ea",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "siliconpv-2027",
-  "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars, Dublette oder kein öffentlicher Termin"
- },
- {
   "titel": "Digitale Kaffeepause: Fördermittel 1x1 - was sollten Sie beachten?",
   "start": "2027-04-06",
   "ende": "2027-04-06",
@@ -15012,31 +14805,6 @@
   "entscheidung": "abgelehnt: Publikums- oder Fremdbranchenveranstaltung bzw. nicht im Europa-Umfang (nur wichtige Messen, Kongresse, Start-up-Events)"
  },
  {
-  "titel": "Unternehmerreise nach Norditalien mit Staatssekretär Tobias Gotthardt",
-  "start": "2027-04-27",
-  "ende": "2027-04-30",
-  "ort": "Norditalien",
-  "land": "",
-  "online": false,
-  "url": "https://www.hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html?eve=1854",
-  "veranstalter": "Bayern International, Bayern Handwerk International",
-  "kurz": "",
-  "methode": "json-ld",
-  "quelle_id": "hwkno",
-  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
-  "region_hinweis": "Ostbayern",
-  "branchen_vorschlag": [
-   "Handwerk"
-  ],
-  "schluessel": "2027-04-27|hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html",
-  "quellen": [
-   "hwkno"
-  ],
-  "zuerst_gesehen": "2026-11-19",
-  "erfasst_als": "unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027",
-  "entscheidung": "aufgenommen: unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027"
- },
- {
   "titel": "National Cyber Security Show - Day 2",
   "start": "2027-04-28",
   "ende": "2027-04-28",
@@ -15488,6 +15256,31 @@
   "zuerst_gesehen": "2026-11-17",
   "erfasst_als": null,
   "entscheidung": "abgelehnt: kleineres Format außerhalb DACH"
+ },
+ {
+  "titel": "Unternehmerreise nach Norditalien mit Staatssekretär Tobias Gotthardt",
+  "start": "2027-05-04",
+  "ende": "2027-05-07",
+  "ort": "Norditalien",
+  "land": "",
+  "online": false,
+  "url": "https://www.hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html?eve=1854",
+  "veranstalter": "Bayern International, Bayern Handwerk International",
+  "kurz": "",
+  "methode": "json-ld",
+  "quelle_id": "hwkno",
+  "quelle_name": "Handwerkskammer Niederbayern-Oberpfalz – Veranstaltungen",
+  "region_hinweis": "Ostbayern",
+  "branchen_vorschlag": [
+   "Handwerk"
+  ],
+  "schluessel": "2027-05-04|hwkno.de/termine/unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-gotthardt-76,0,evedetail.html",
+  "quellen": [
+   "hwkno"
+  ],
+  "zuerst_gesehen": "2027-01-02",
+  "erfasst_als": "unternehmerreise-nach-norditalien-mit-staatssekretaer-tobias-2027",
+  "entscheidung": ""
  },
  {
   "titel": "The Baby Show - Day 1",
@@ -16151,32 +15944,6 @@
   "entscheidung": "abgelehnt: kein Bezug zu den Branchen des Radars oder kleineres Format außerhalb DACH"
  },
  {
-  "titel": "Investorenkonferenz VentureCon Bioeconomy",
-  "start": "2027-06-01",
-  "ende": "2027-06-01",
-  "ort": "Werksviertel München",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-06-01|baystartup.de/termine/detailview/event-25582903dc9f4601ab212bfe4ede0276",
-  "quellen": [
-   "baystartup"
-  ],
-  "zuerst_gesehen": "2026-12-01",
-  "erfasst_als": "investorenkonferenz-venturecon-bioeconomy-2027",
-  "entscheidung": "aufgenommen: investorenkonferenz-venturecon-bioeconomy-2027"
- },
- {
   "titel": "LfA-Finanzierungssprechtag in Regensburg",
   "start": "2027-06-01",
   "ende": "2027-06-01",
@@ -16777,32 +16544,6 @@
   "schluessel": "2027-06-15|startbase.de/events/accelerate-tomorrow-ai-summit-2027-2027-06-estrel-berlin",
   "quellen": [
    "startbase-events"
-  ],
-  "zuerst_gesehen": "2026-11-04",
-  "erfasst_als": "achema-2027",
-  "entscheidung": ""
- },
- {
-  "titel": "Businessplan Wettbewerb 2027 | Phase 3: Q&A-Session",
-  "start": "2027-06-15",
-  "ende": "2027-06-15",
-  "ort": "eu01web.zoom.us/meeting/register/IqQ9iwqJSsWxGoWnCjXNyQ",
-  "land": "",
-  "online": true,
-  "url": "https://www.baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313?no_cache=1",
-  "veranstalter": "BayStartUP",
-  "kurz": "Die Angebote von BayStartUP ebnen den Weg in Bayerns innovativer Startup-Szene – ob als Gründer*in, wachsendes Unternehmen oder als Kapitalgeber!",
-  "methode": "detailseite-text",
-  "datum_aus_text": true,
-  "quelle_id": "baystartup",
-  "quelle_name": "BayStartUP – Events",
-  "region_hinweis": "Bayern",
-  "branchen_vorschlag": [
-   "Gründung & Innovation"
-  ],
-  "schluessel": "2027-06-15|baystartup.de/termine/detailview/event-a9b0e3bdc2914a8ebb9a841874199313",
-  "quellen": [
-   "baystartup"
   ],
   "zuerst_gesehen": "2026-11-04",
   "erfasst_als": "achema-2027",

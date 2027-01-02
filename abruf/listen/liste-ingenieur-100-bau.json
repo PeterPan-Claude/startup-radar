@@ -2,14 +2,14 @@
  "quelle": "liste-ingenieur-100-bau",
  "name": "ingenieur.de – 100 Bau-Start-ups, die Sie kennen sollten",
  "url": "https://www.ingenieur.de/fachmedien/bauingenieur/digitalisierung-bauingenieur/100-bau-start-ups-die-sie-kennen-sollten/",
- "abgerufen": "2027-01-01",
+ "abgerufen": "2027-01-02",
  "koepfe": [
   "Top Beiträge",
+  "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+  "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+  "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
   "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
   "Diese 12 Technikpioniere haben wir 2026 verloren",
-  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-  "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
-  "Lässt sich Lotto austricksen? Was Mathematiker herausgefunden haben",
   "Bautechnik und mehr",
   "1. Bauprojekt-Management",
   "2. Baustoffe und -elemente",
@@ -35,10 +35,10 @@
   "Weitere Artikel",
   "5-t-Baumaschine tanzt mit Hilfe von KI auf zwei Rädern, wofür ist das gut?",
   "Sie ist nur 23 cm groß und sucht selbstständig nach Rissen in Brücken",
+  "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+  "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+  "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
   "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
-  "Diese 12 Technikpioniere haben wir 2026 verloren",
-  "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-  "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
   "Das könnte Sie auch interessieren",
   "Millionen Tonnen Stein: So bauten die Ägypter ihre Pyramiden",
   "Notre Dame Paris heute: Tagebuch des Wiederaufbaus",
@@ -59,6 +59,36 @@
    "extern": false
   },
   {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+   "url": "https://www.ingenieur.de/die-laengsten-seilbahnen-der-welt-bis-zu-12-5-km-durch-die-luft-66fde64d-3f48-404d-af2f-1d1311577027/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+   "url": "https://www.ingenieur.de/290-menschen-an-bord-ostsee-faehre-berlin-laeuft-auf-grund-c48c35ba-b4a7-4418-9b21-eddd2c1a693d/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
+   "url": "https://www.ingenieur.de/ammoniak-statt-schwerol-das-sind-die-ersten-ammoniak-tanker-der-welt-8352a486-9023-4d3e-a116-c9bebc868686/",
+   "extern": false
+  },
+  {
    "text": "Raumfahrt",
    "url": "https://www.ingenieur.de/raumfahrt/",
    "extern": false
@@ -76,36 +106,6 @@
   {
    "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
    "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
-   "extern": false
-  },
-  {
-   "text": "Architektur",
-   "url": "https://www.ingenieur.de/architektur/",
-   "extern": false
-  },
-  {
-   "text": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
-   "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
-   "extern": false
-  },
-  {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
-   "extern": false
-  },
-  {
-   "text": "Lässt sich Lotto austricksen? Was Mathematiker herausgefunden haben",
-   "url": "https://www.ingenieur.de/strategie-oder-zufall-die-mathematik-hinter-den-lottozahlen-a5ce88ef-8ed7-4e88-80ee-105c700312cb/",
    "extern": false
   },
   {
@@ -314,6 +314,36 @@
    "extern": false
   },
   {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "Die längsten Seilbahnen der Welt: Bis zu 12,5 km durch die Luft",
+   "url": "https://www.ingenieur.de/die-laengsten-seilbahnen-der-welt-bis-zu-12-5-km-durch-die-luft-66fde64d-3f48-404d-af2f-1d1311577027/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "290 Menschen an Bord: Ostsee-Fähre „Berlin“ läuft auf Grund",
+   "url": "https://www.ingenieur.de/290-menschen-an-bord-ostsee-faehre-berlin-laeuft-auf-grund-c48c35ba-b4a7-4418-9b21-eddd2c1a693d/",
+   "extern": false
+  },
+  {
+   "text": "Mobilität",
+   "url": "https://www.ingenieur.de/mobilitaet/",
+   "extern": false
+  },
+  {
+   "text": "30.000 t Ammoniak an Bord: Dieser Tanker verbrennt seine eigene Ladung",
+   "url": "https://www.ingenieur.de/ammoniak-statt-schwerol-das-sind-die-ersten-ammoniak-tanker-der-welt-8352a486-9023-4d3e-a116-c9bebc868686/",
+   "extern": false
+  },
+  {
    "text": "Raumfahrt",
    "url": "https://www.ingenieur.de/raumfahrt/",
    "extern": false
@@ -321,36 +351,6 @@
   {
    "text": "Silvester auf der ISS: 16 Sonnenaufgänge und kein Sekt",
    "url": "https://www.ingenieur.de/silvester-auf-der-iss-16-sonnenaufgaenge-und-kein-sekt-18f5a74b-f793-4f01-99c1-6a5b8bdba0d8/",
-   "extern": false
-  },
-  {
-   "text": "Naturwissenschaften",
-   "url": "https://www.ingenieur.de/naturwissenschaften/",
-   "extern": false
-  },
-  {
-   "text": "Diese 12 Technikpioniere haben wir 2026 verloren",
-   "url": "https://www.ingenieur.de/diese-12-technikpioniere-haben-wir-2026-verloren-fc1f54bf-edf3-4501-81fc-b0b084be618a/",
-   "extern": false
-  },
-  {
-   "text": "Bau",
-   "url": "https://www.ingenieur.de/bau/",
-   "extern": false
-  },
-  {
-   "text": "Zwei deutsche Tunnelbohrer graben auf New York zu: So weit sind sie gekommen",
-   "url": "https://www.ingenieur.de/zwei-deutsche-tunnelbohrer-graben-auf-new-york-zu-so-weit-sind-sie-gekommen-eda4eb99-ef6f-4697-8e60-787def72cb3c/",
-   "extern": false
-  },
-  {
-   "text": "Architektur",
-   "url": "https://www.ingenieur.de/architektur/",
-   "extern": false
-  },
-  {
-   "text": "27.000 m³ Holz: Was aus dem größten Holzbau der Welt geworden ist",
-   "url": "https://www.ingenieur.de/27-000-m3-holz-was-aus-dem-groessten-holzbau-der-welt-geworden-ist-06d830c7-0c24-47b7-bce0-5a4beafb32a7/",
    "extern": false
   },
   {
@@ -399,38 +399,8 @@
    "extern": false
   },
   {
-   "text": "Bundesamt für Bauwesen und Raumordnung",
-   "url": "https://www.ingenieur.de/firmenprofile/bundesamt-fuer-bauwesen-und-raumordnung/",
-   "extern": false
-  },
-  {
-   "text": "Deutsche Energie-Agentur GmbH (dena)",
-   "url": "https://www.ingenieur.de/firmenprofile/deutsche-energie-agentur-gmbh-dena/",
-   "extern": false
-  },
-  {
-   "text": "ISCUE GmbH & Co. KG",
-   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
-   "extern": false
-  },
-  {
-   "text": "ZCC Cutting Tools Europe GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/zcc-cutting-tools-europe-gmbh/",
-   "extern": false
-  },
-  {
-   "text": "BG ETEM Energie Textil Elektro Medienerzeugnisse",
-   "url": "https://www.ingenieur.de/firmenprofile/bg-etem-energie-textil-elektro-medienerzeugnisse/",
-   "extern": false
-  },
-  {
-   "text": "Siemens Industry Software for Energy",
-   "url": "https://www.ingenieur.de/firmenprofile/siemens-industry-software-for-energy/",
-   "extern": false
-  },
-  {
-   "text": "Capgemini Engineering",
-   "url": "https://www.ingenieur.de/firmenprofile/capgemini-engineering/",
+   "text": "NUKEM Technologies Engineering Services GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/nukem-technologies-engineering-services-gmbh/",
    "extern": false
   },
   {
@@ -439,23 +409,53 @@
    "extern": false
   },
   {
-   "text": "Akkodis",
-   "url": "https://www.ingenieur.de/firmenprofile/akkodis/",
+   "text": "HTS TENTIQ GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/hts-tentiq-gmbh/",
    "extern": false
   },
   {
-   "text": "Baumüller Nürnberg GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/baumueller-nuernberg-gmbh/",
+   "text": "Micro-Epsilon Messtechnik GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/micro-epsilon-messtechnik-gmbh-co-kg/",
    "extern": false
   },
   {
-   "text": "Gebäudemanagement Schleswig-Holstein AöR (GMSH)",
-   "url": "https://www.ingenieur.de/firmenprofile/gebaeudemanagement-schleswig-holstein-aoer-gmsh/",
+   "text": "ENERCON GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/enercon-gmbh/",
    "extern": false
   },
   {
-   "text": "STILL GmbH",
-   "url": "https://www.ingenieur.de/firmenprofile/still-gmbh/",
+   "text": "Festo AG & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/festo-ag-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Region Mainfranken GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/region-mainfranken-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "ISCUE GmbH & Co. KG",
+   "url": "https://www.ingenieur.de/firmenprofile/iscue-gmbh-co-kg/",
+   "extern": false
+  },
+  {
+   "text": "Comsol Multiphysics GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/comsol-multiphysics-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "telent GmbH",
+   "url": "https://www.ingenieur.de/firmenprofile/telent-gmbh/",
+   "extern": false
+  },
+  {
+   "text": "Salzgitter AG",
+   "url": "https://www.ingenieur.de/firmenprofile/salzgitter-ag/",
+   "extern": false
+  },
+  {
+   "text": "ZEISS",
+   "url": "https://www.ingenieur.de/firmenprofile/zeiss/",
    "extern": false
   }
  ],
